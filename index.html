@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MONSTIEZ HUB</title>
 <meta name="claude:search" content="A fan hub app for the K-pop group BABYMONSTER, in Traditional Chinese. It shows the next tour show as a concert ticket with a countdown, the world tour schedule with region filters and official ticket links, releases, member birthdays, a ticket-buying guide and official links, and lets a fan mark shows, songs and a bias and keep a diary. Concert poster style: paper texture, heavy condensed type, wine red, pink and acid yellow.">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#f4f0e8">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
@@ -445,6 +449,7 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-usrc]");if
 fetch("data/updates.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&Array.isArray(j.items)){UPD=j.items.filter(x=>x&&x.title).sort((a,b)=>(b.date||"").localeCompare(a.date||""));const st=j.status||{},fmt=x=>{if(!x)return"";const d=new Date(x);return isNaN(d)?"":(d.getMonth()+1)+"/"+d.getDate()+" "+p2(d.getHours())+":"+p2(d.getMinutes())};
       const row=(name,x)=>!x?"":(x.ok===false?"⚠ "+name+" 更新失敗"+(x.last_ok?"（上次成功 "+fmt(x.last_ok)+"）":""):"✓ "+name+" "+fmt(x.at));
       $("updt").textContent=[row("YouTube",st.youtube),row("YG",st.yg),row("每日檢查",st.check)].filter(Boolean).join(" · ")||"每天自動更新";renderUpd()}}).catch(()=>{});
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
 const views=["home","tour","music","members","mine"];
 function route(){
   const v=views.includes(location.hash.slice(1))?location.hash.slice(1):"home";
