@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MONSTIEZ HUB</title>
+<meta name="claude:search" content="A fan hub app for the K-pop group BABYMONSTER, in Traditional Chinese. It shows the next tour show as a concert ticket with a countdown, the world tour schedule with region filters and official ticket links, releases, member birthdays, a ticket-buying guide and official links, and lets a fan mark shows, songs and a bias and keep a diary. Concert poster style: paper texture, heavy condensed type, wine red, pink and acid yellow.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--paper:light-dark(#f4f0e8,#171415);--deep:light-dark(#fffaf1,#221d1f);--ink:light-dark(#121212,#f4f0e8);--mute:light-dark(#6b665f,#aaa49b);--line:light-dark(rgba(18,18,18,.22),rgba(244,240,232,.2));--wine:light-dark(#8d1730,#c0284a);--pink:#ee4c82;--acid:#d9ff4f;--dot:light-dark(rgba(18,18,18,.05),rgba(244,240,232,.04))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip;background-image:radial-gradient(var(--dot) .7px,transparent .7px);background-size:5px 5px}
+h1,h2,h3{margin:0;line-height:1}
+.disp{font-family:Anton,Impact,"Noto Sans TC",sans-serif;font-weight:400;letter-spacing:-.01em}
+a{color:inherit}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none}
+:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.wrap{max-width:880px;margin:0 auto;padding:0 18px 120px}
+header{display:flex;align-items:center;justify-content:space-between;border-top:5px solid var(--ink);border-bottom:1px solid var(--ink);height:64px;margin:0 18px;max-width:880px}
+@media(min-width:916px){header{margin:0 auto}}
+.mark{font-family:Anton,Impact,sans-serif;font-size:28px;letter-spacing:-.01em;text-decoration:none}
+.mark span{color:var(--wine)}
+#sv{font-size:12px;color:var(--mute)}
+section{display:none;padding-top:26px}section.on{display:block}
+.hero h1{font-size:clamp(44px,12vw,84px);line-height:.95}
+.hero h1 em{color:var(--wine);font-style:normal}
+.lead{margin:14px 0 26px;max-width:560px}
+.ticket{background:var(--deep);border:1.5px solid var(--ink);box-shadow:12px 12px 0 var(--wine);transform:rotate(1deg);margin:6px 10px 34px 0}
+.stub{height:36px;border-bottom:1px dashed var(--ink);padding:0 14px;display:flex;align-items:center;justify-content:space-between;font-size:12px;font-weight:700;letter-spacing:.06em}
+.art{height:210px;position:relative;overflow:hidden;background:light-dark(#d9d5cc,#2d2829)}
+.art::after{content:"";position:absolute;inset:0;background-image:radial-gradient(currentColor 1px,transparent 1px);background-size:7px 7px;opacity:.12}
+.art b.k{position:absolute;left:6%;top:6%;font-size:150px;line-height:1;font-family:serif;transform:rotate(-7deg);z-index:3}
+.art i.p{position:absolute;width:80%;height:80px;background:var(--pink);left:22%;top:50%;transform:rotate(-8deg);opacity:.85;z-index:2}
+.art .c{position:absolute;right:7%;top:12%;width:104px;height:104px;border-radius:50%;background:var(--acid);color:#121212;display:grid;place-items:center;align-content:center;text-align:center;transform:rotate(8deg);z-index:4;line-height:1.05}
+.art .c b{font-family:Anton,Impact,sans-serif;font-size:36px;font-weight:400;display:block}
+.art .c small{font-size:11px;font-weight:900}
+.art .tag{position:absolute;left:14px;bottom:14px;background:#121212;color:#fff;padding:5px 9px;font-size:12px;font-weight:700;z-index:5}
+.tinfo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-top:1px solid var(--ink)}
+.tinfo>div{padding:14px 16px}.tinfo>div+div{border-left:1px solid var(--ink)}
+.tinfo small{display:block;font-size:12px;color:var(--mute);font-weight:700}
+.tinfo b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(22px,5vw,30px);line-height:1.1;display:block;overflow-wrap:anywhere}
+.tfoot{border-top:1px solid var(--ink);display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 14px;flex-wrap:wrap;font-size:14px}
+.tfoot .acts{display:flex;gap:6px;flex-wrap:wrap}
+.trail{display:flex;gap:3px;padding:10px 14px 12px;border-top:1px solid var(--ink)}
+.trail i{flex:1;height:8px;background:var(--line)}.trail i.f{background:var(--ink)}.trail i.n{background:var(--pink)}
+.ticker{background:var(--ink);color:var(--paper);height:38px;overflow:hidden;display:flex;align-items:center;white-space:nowrap;font-size:12px;font-weight:700;letter-spacing:.14em;margin:0 -18px}
+.ticker span{min-width:max-content;animation:tk 28s linear infinite}
+@keyframes tk{to{transform:translateX(-50%)}}
+.head{display:flex;align-items:end;justify-content:space-between;gap:16px;padding-bottom:14px;border-bottom:1px solid var(--ink);margin:40px 0 0;flex-wrap:wrap}
+.head h2{font-size:clamp(40px,10vw,68px)}
+.head p{margin:0;color:var(--mute);font-size:14px}
+section>.head:first-child{margin-top:0}
+.btn{min-height:44px;padding:0 16px;border:1px solid var(--ink);display:inline-flex;align-items:center;gap:8px;font-weight:900;font-size:14px;text-decoration:none}
+.btn.on,.btn.pri{background:var(--wine);border-color:var(--wine);color:#fff}
+.btn.sm{min-height:40px;padding:0 12px;font-size:13px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;padding:18px 0}
+.pill{border:1px solid var(--ink);border-radius:30px;padding:8px 16px;font-size:14px;font-weight:700;min-height:42px}
+.pill.on{background:var(--ink);color:var(--paper)}
+.ev{display:grid;grid-template-columns:76px minmax(0,1fr);gap:4px 14px;padding:18px 6px;border-bottom:1px solid var(--line)}
+.ev.past{opacity:.55}
+.ev.home{background:var(--wine);color:#fff;border-color:var(--wine);padding:18px 12px}
+.ev .dt b{display:block;font-size:19px;font-weight:900;line-height:1.1}
+.ev .dt small{font-size:12px;color:var(--mute);font-weight:700}
+.ev.home .dt small,.ev.home .pl p{color:rgba(255,255,255,.78)}
+.ev .pl h3{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(26px,6vw,36px);letter-spacing:0}
+.ev .pl h3.zh{font-family:"Noto Sans TC",sans-serif;font-weight:900;font-size:20px}
+.ev .pl p{margin:2px 0 0;color:var(--mute);font-size:14px}
+.ev .pl .lab{display:inline-block;font-size:12px;font-weight:900;border:1px solid currentColor;padding:0 7px;margin-left:8px;vertical-align:6px;font-family:"Noto Sans TC",sans-serif}
+.ev .acts{grid-column:2;display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.sq{min-width:44px;height:42px;border:1px solid currentColor;display:inline-grid;place-items:center;padding:0 10px;font-size:13px;font-weight:900;text-decoration:none}
+.sq.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.ev.home .sq.on{background:#fff;color:var(--wine);border-color:#fff}
+.empty{padding:40px 10px;text-align:center;color:var(--mute)}
+.rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin-top:20px}
+.card{border:1px solid var(--ink);background:var(--paper);display:flex;flex-direction:column}
+.card .top{height:36px;padding:0 12px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--ink);font-size:12px;font-weight:700}
+.card .cv{height:130px;position:relative;overflow:hidden;background-color:var(--wine);background-image:linear-gradient(135deg,transparent 45%,rgba(255,255,255,.16) 45% 47%,transparent 47%),radial-gradient(rgba(255,255,255,.22) 1px,transparent 1px);background-size:auto,8px 8px;color:#fff;border-bottom:1px solid var(--ink)}
+.card.a1 .cv{background-color:var(--pink)}.card.a2 .cv{background-color:var(--acid);color:#121212}.card.a3 .cv{background-color:#121212}
+.card .cv strong{position:absolute;left:14px;bottom:-34px;font-family:Georgia,serif;font-size:130px;line-height:1;opacity:.85;transform:rotate(-9deg)}
+.card .cv small{position:absolute;right:12px;top:12px;border:1px solid currentColor;padding:3px 7px;font-size:11px;font-weight:700}
+.card .bd{padding:14px 14px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:28px;line-height:1.05;overflow-wrap:anywhere}
+.card p{margin:0;color:var(--mute);font-size:13px}
+.card .acts{display:flex;gap:6px;margin-top:auto;padding-top:8px}
+.mem{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px;margin-top:20px}
+.m{border:1px solid var(--ink);background:var(--deep);text-align:left;padding:0;display:flex;flex-direction:column}
+.m .ph{height:120px;position:relative;overflow:hidden;border-bottom:1px solid var(--ink);width:100%}
+.m .ph b{position:absolute;left:10px;bottom:-26px;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:120px;line-height:1;color:rgba(255,255,255,.9)}
+.m .ph small{position:absolute;right:10px;top:10px;background:#121212;color:#fff;font-size:11px;font-weight:700;padding:3px 7px}
+.m .bd{padding:12px}
+.m h3{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:26px}
+.m p{margin:2px 0 0;font-size:13px;color:var(--mute)}
+.m .cd{color:var(--wine);font-weight:900;font-size:14px;margin-top:6px}
+.m.bias{box-shadow:7px 7px 0 var(--wine);border-color:var(--wine)}
+.m.bias .bd::after{content:"♥ 我的本命";display:block;margin-top:6px;font-weight:900;color:var(--pink);font-size:13px}
+.guide{background:#121212;color:#f4f0e8;margin:44px -18px 0;padding:40px 18px 44px}
+.guide h2{font-size:clamp(40px,10vw,64px);color:#fff}
+.guide>p{color:#aaa49b;max-width:520px}
+.guide ol{list-style:none;padding:0;margin:20px 0}
+.guide li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;padding:16px 0;border-top:1px solid rgba(255,255,255,.2)}
+.guide li span{color:var(--pink);font-weight:900}
+.guide li p{color:#aaa49b;margin:4px 0 0;font-size:14px}
+.note{background:var(--acid);color:#121212;padding:20px;transform:rotate(1deg);box-shadow:8px 8px 0 #8d1730;max-width:520px}
+.note p{margin:6px 0 10px;font-size:14px}
+.note a{font-weight:900}
+.links{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));border-left:1px solid var(--ink);border-top:1px solid var(--ink);margin-top:20px}
+.links a{min-height:120px;padding:16px;border-right:1px solid var(--ink);border-bottom:1px solid var(--ink);display:flex;flex-direction:column;text-decoration:none}
+.links a span{font-size:12px;font-weight:700;color:var(--mute)}
+.links a b{margin-top:auto;font-size:17px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--ink);margin-top:20px}
+.stats div{padding:12px 14px}.stats div+div{border-left:1px solid var(--ink)}
+.stats b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(24px,7vw,34px);line-height:1.1;overflow-wrap:anywhere}
+.stats span{font-size:12px;color:var(--mute);font-weight:700}
+.box{border:1px solid var(--ink);background:var(--deep);padding:16px;margin-top:16px}
+.box h3{font-size:18px;font-weight:900;margin-bottom:10px}
+form{display:grid;gap:8px;grid-template-columns:minmax(0,1fr) minmax(0,2fr)}
+form .full{grid-column:1/-1}
+input,textarea{background:var(--paper);border:1px solid var(--ink);padding:10px 12px;font-size:16px;min-height:46px;width:100%;border-radius:0}
+textarea{min-height:120px;resize:vertical}
+.src{font-size:12px;color:var(--mute);margin-top:14px}
+.ugrid{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 14px;margin-right:-18px;padding-right:18px}
+.uc{flex:0 0 min(78vw,300px);scroll-snap-align:start;border:1px solid var(--ink);background:var(--paper);display:flex;flex-direction:column;text-decoration:none}
+.uc .top{height:34px;padding:0 12px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--ink);font-size:12px;font-weight:700}
+.uc .cv{height:150px;position:relative;overflow:hidden;background:var(--wine);color:#fff;border-bottom:1px solid var(--ink)}
+.uc.yt .cv{background:#121212}.uc.ig .cv{background:var(--pink)}.uc.wv .cv{background:var(--acid);color:#121212}
+.uc .cv img{width:100%;height:100%;object-fit:cover;display:block}
+.uc .cv strong{position:absolute;left:12px;bottom:-30px;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:110px;line-height:1;opacity:.85}
+.uc .cv i{position:absolute;right:12px;bottom:12px;width:40px;height:40px;border-radius:50%;background:#fff;color:#121212;display:grid;place-items:center;font-style:normal}
+.uc .bd{padding:12px 14px 16px}
+.uc h3{font-size:16px;font-weight:900;line-height:1.35;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.uc p{margin:6px 0 0;font-size:13px;color:var(--mute)}
+.toast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%);background:#121212;color:#fff;padding:12px 18px;font-size:14px;box-shadow:5px 5px 0 var(--pink);z-index:20;max-width:90vw}
+.toast[hidden]{display:none}
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--paper);border-top:2px solid var(--ink);z-index:10;padding-bottom:env(safe-area-inset-bottom)}
+nav div{max-width:880px;margin:0 auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav a{text-decoration:none;text-align:center;padding:9px 2px 10px;font-size:13px;font-weight:900;min-height:56px;color:var(--mute)}
+nav a b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:18px;line-height:1.2;letter-spacing:.02em}
+nav a.on{color:var(--ink);box-shadow:inset 0 4px 0 var(--wine)}
+nav a.on b{color:var(--wine)}
+@media(max-width:520px){form{grid-template-columns:1fr}.ev{grid-template-columns:64px minmax(0,1fr)}.art b.k{font-size:120px}nav a b{font-size:15px}}
+@media(prefers-reduced-motion:reduce){.ticker span{animation:none}}
+</style>
+</head>
+<body>
+<header><a class="mark" href="#home">MONSTIEZ <span>HUB</span></a><span id="sv">已存在這台裝置</span></header>
+<div class="wrap">
+
+<section id="home">
+  <div class="hero">
+    <h1 class="disp">追上每一個<br><em>MONSTER</em> MOMENT.</h1>
+    <p class="lead">巡演、新歌、成員生日和你自己的行程，一個地方全部記下來。</p>
+  </div>
+  <article class="ticket" id="ticket"></article>
+  <div class="ticker" aria-hidden="true"><span>CHOOM WORLD TOUR · DESERVE · NEW ALBUM 2027 · MONSTIEZ · CHOOM WORLD TOUR · DESERVE · NEW ALBUM 2027 · MONSTIEZ · </span></div>
+  <div class="stats" id="stats"></div>
+  <div id="upd" hidden>
+    <div class="head"><h2 class="disp">最新動態</h2><p id="updt">每天自動更新</p></div>
+    <div class="filters" id="uf"></div>
+    <div class="ugrid" id="ulist"></div>
+  </div>
+  <div class="head"><h2 class="disp">接下來</h2><p>巡演、生日和你加的行程</p></div>
+  <div id="soon"></div>
+  <div class="guide">
+    <h2 class="disp">買票前，<br>先走對入口。</h2>
+    <p>只從官方公告進入售票頁，避免買錯場次或遇到假票。</p>
+    <ol>
+      <li><span>01</span><div><b>先看 YG 巡演頁</b><p>確認城市、日期與場館是否已正式公布。</p></div></li>
+      <li><span>02</span><div><b>閱讀 Weverse 公告</b><p>會員預售通常要提前申請，不是有會員就自動有票。</p></div></li>
+      <li><span>03</span><div><b>前往指定售票商</b><p>只用公告裡的官方連結，付款前再核對一次場次。</p></div></li>
+    </ol>
+    <div class="note"><b>台北場紀錄</b><p>會員預售 2026/10/12 12:00–23:59，一般開賣 10/14 12:00（台灣時間），平台 Ticket Plus 遠大售票。</p><a href="https://weverse.io/babymonster/notice/39064">Weverse 官方公告 ↗</a></div>
+  </div>
+  <div class="head"><h2 class="disp">官方入口</h2><p>付款只在官方指定平台完成</p></div>
+  <div class="links">
+    <a href="https://ygfamily.com/en/artists/babymonster/concert"><span>YG ENTERTAINMENT</span><b>巡演日期與場館 ↗</b></a>
+    <a href="https://weverse.io/babymonster/notice"><span>WEVERSE</span><b>預售與活動公告 ↗</b></a>
+    <a href="https://yg-babymonster-official.jp/"><span>JAPAN OFFICIAL</span><b>日本活動與購票 ↗</b></a>
+    <a href="https://www.youtube.com/@BABYMONSTER"><span>YOUTUBE</span><b>官方影片與直播 ↗</b></a>
+    <a href="https://www.instagram.com/babymonster_ygofficial/"><span>INSTAGRAM</span><b>官方 IG ↗</b></a>
+  </div>
+</section>
+
+<section id="tour">
+  <div class="head"><h2 class="disp">演唱會行程</h2><p>時間皆為當地時間</p></div>
+  <div class="filters" id="rf"></div>
+  <div id="tourlist"></div>
+  <p class="src">資料來源：YG、Weverse、各地售票商與 <a href="https://en.wikipedia.org/wiki/Choom_World_Tour">Wikipedia</a>，2026/12/12 核對。北美、南美、歐洲場次尚未公布。</p>
+</section>
+
+<section id="music">
+  <div class="head"><h2 class="disp">音樂</h2><p>標記聽過的，愛心收藏最愛</p></div>
+  <div class="rel" id="rel"></div>
+  <p class="src">資料來源：<a href="https://kpopofficial.com/albums/babymonster/">kpopofficial.com</a>、<a href="https://www.koreatimes.co.kr/entertainment/k-pop/20261014/babymonster-to-return-with-slow-tempo-single-deserve">Korea Times</a>。2025 年以前的作品依一般資料整理，請再確認。</p>
+</section>
+
+<section id="members">
+  <div class="head"><h2 class="disp">成員</h2><p>點一下選你的本命</p></div>
+  <div class="mem" id="mems"></div>
+</section>
+
+<section id="mine">
+  <div class="head"><h2 class="disp">我的</h2><p>自己的行程和筆記</p></div>
+  <div class="box">
+    <h3>新增行程</h3>
+    <form id="addf">
+      <input id="fd" type="date" required aria-label="日期">
+      <input id="ft" type="text" required placeholder="例如：快閃店、開賣日、應援活動" aria-label="內容">
+      <input id="fn" class="full" type="text" placeholder="地點或備註（可不填）" aria-label="備註">
+      <button class="btn pri full" type="submit" style="justify-content:center">加入</button>
+    </form>
+  </div>
+  <div id="mylist"></div>
+  <div class="box">
+    <h3>筆記</h3>
+    <textarea id="notes" placeholder="想要的小卡、歌單、要記得的事…"></textarea>
+  </div>
+  <details class="box">
+    <summary style="font-weight:900;cursor:pointer;min-height:28px">備份資料</summary>
+    <p style="font-size:14px;color:var(--mute)">複製資料到別支手機，或貼上備份還原。</p>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <button class="btn sm" id="cp" type="button">複製我的資料</button>
+      <button class="btn sm" id="rs" type="button">貼上還原</button>
+    </div>
+    <textarea id="bk" style="margin-top:10px;display:none" placeholder="把備份貼在這裡，再按一次貼上還原"></textarea>
+    <p id="bkmsg" style="font-size:13px;color:var(--mute)"></p>
+  </details>
+</section>
+</div>
+
+<nav><div>
+  <a href="#home" data-v="home"><b>HOME</b>首頁</a>
+  <a href="#tour" data-v="tour"><b>LIVE</b>演唱會</a>
+  <a href="#music" data-v="music"><b>MUSIC</b>音樂</a>
+  <a href="#members" data-v="members"><b>MEMBER</b>成員</a>
+  <a href="#mine" data-v="mine"><b>MY</b>我的</a>
+</div></nav>
+<div id="toast" class="toast" hidden></div>
+
+<script>
+{
+const W="https://weverse.io/babymonster/notice/",JP="https://yg-babymonster-official.jp/live/2026-2027_worldtour_in_japan/";
+const TOUR=[
+ ["2026-06-26","2026-06-28","Seoul","韓國・首爾","亞洲","Jamsil Indoor Stadium","06.26 8PM / 06.27 6PM / 06.28 5PM",W+"34281",""],
+ ["2026-07-08","2026-07-09","Kobe","日本・神戶","亞洲","Glion Arena Kobe","07.08 6PM / 07.09 6PM",JP,""],
+ ["2026-07-28","2026-07-29","Fukuoka","日本・福岡","亞洲","Marine Messe Fukuoka Hall A","07.28 6PM / 07.29 6PM",JP,""],
+ ["2026-08-01","2026-08-02","Yokohama","日本・橫濱","亞洲","Pia Arena MM","08.01 6PM / 08.02 4PM",JP,""],
+ ["2026-08-11","2026-08-12","Chiba","日本・千葉","亞洲","LaLa arena TOKYO-BAY","08.11 6PM / 08.12 6PM",JP,""],
+ ["2026-08-16","2026-08-16","Nagoya","日本・名古屋","亞洲","IG Arena","08.16 6PM",JP,""],
+ ["2026-09-05","2026-09-05","Manila","菲律賓・馬尼拉","亞洲","SM Mall of Asia Arena","09.05 7PM",W+"35645",""],
+ ["2026-09-11","2026-09-12","Macau","澳門","亞洲","The Venetian Arena","09.11 8PM / 09.12 6PM",W+"36275",""],
+ ["2026-09-22","2026-09-23","Osaka","日本・大阪","亞洲","Kyocera Dome Osaka","09.22 7PM / 09.23 3PM",JP,""],
+ ["2026-10-17","2026-10-17","Jakarta","印尼・雅加達","亞洲","Indonesia Arena","10.17 6:30PM",W+"35647","https://babymonsterinjakarta2026.com/#tickets"],
+ ["2026-11-07","2026-11-08","Bangkok","泰國・曼谷","亞洲","Impact Arena","11.07 6PM / 11.08 6PM",W+"35646","https://www.thaiticketmajor.com/concert/2026-27-babymonster-world-tour-choom-in-bangkok.html"],
+ ["2026-11-14","2026-11-14","Kuala Lumpur","馬來西亞・吉隆坡","亞洲","Unifi Arena","11.14 5PM",W+"36312","https://www.livenation.my/event/2026-27-babymonster-world-tour-%EC%B6%A4-choom-in-kuala-lumpur-kuala-lumpur-tickets-edp1682916"],
+ ["2026-11-21","2026-11-22","Taipei","台灣・台北","台灣","Taipei Arena 台北小巨蛋","11.21 7:30PM / 11.22 6PM",W+"39064",""],
+ ["2026-11-28","2026-11-29","Singapore","新加坡","亞洲","Singapore Indoor Stadium","11.28 6PM / 11.29 6PM",W+"35648","https://www.livenation.sg/event/2026-27-babymonster-world-tour-%EC%B6%A4-choom-in-singapore-singapore-tickets-edp1680505"],
+ ["2026-12-08","2026-12-08","Auckland","紐西蘭・奧克蘭","大洋洲","Spark Arena","",W+"36314","https://www.ticketmaster.co.nz/event/240064CCB1982C83?did=lna"],
+ ["2026-12-11","2026-12-11","Melbourne","澳洲・墨爾本","大洋洲","Rod Laver Arena","",W+"36314","https://www.axs.com/au/events/1518714/babymonster-tickets"],
+ ["2026-12-13","2026-12-13","Sydney","澳洲・雪梨","大洋洲","Qudos Bank Arena","",W+"36314","https://premier.ticketek.com.au/shows/show.aspx?sh=LVMBRLYS26"],
+ ["2027-01-08","2027-01-10","Hong Kong","香港","亞洲","AsiaWorld-Arena","01.09 6PM（其他場次時間見公告）",W+"36313","https://www.livenation.hk/event/2026-27-babymonster-world-tour-%ec%b6%a4-choom-in-hong-kong-hong-kong-tickets-edp1696758"]
+].map(([s,e,c,zh,r,v,tm,info,tix])=>({id:"t-"+s+"-"+c.replace(/\W/g,""),s,e,c,zh,r,v,tm,info,tix}));
+
+const REL=[
+ {id:"r-full2",d:"2027",tba:1,n:"NEW ALBUM",k:"第二張正規專輯",x:"YG 預告 2027 年初發行"},
+ {id:"r-deserve",d:"2026-10-23",n:"DESERVE",k:"數位單曲",x:"慢板抒情曲"},
+ {id:"r-shit",d:"2026-06-08",n:"SUGAR HONEY ICE TEA",k:"單曲"},
+ {id:"r-choom",d:"2026-05-04",n:"CHOOM",k:"第三張迷你專輯",x:"Moon · CHOOM · I Like It · Locked In"},
+ {id:"r-wegoup",d:"2025-10-10",n:"WE GO UP",k:"第二張迷你專輯"},
+ {id:"r-hotsauce",d:"2025-07-01",n:"HOT SAUCE",k:"數位單曲"},
+ {id:"r-drip",d:"2024-11-01",n:"DRIP",k:"第一張正規專輯"},
+ {id:"r-forever",d:"2024-07-01",n:"FOREVER",k:"數位單曲"},
+ {id:"r-sheesh",d:"2024-04-01",n:"BABYMONS7ER",k:"第一張迷你專輯",x:"主打歌 SHEESH"},
+ {id:"r-batterup",d:"2023-11-27",n:"BATTER UP",k:"出道單曲"}
+];
+
+const MEM=[
+ {id:"ruka",n:"RUKA",b:"2002-03-20",k:"日本",c:"#8d1730"},
+ {id:"pharita",n:"PHARITA",b:"2005-08-26",k:"泰國",c:"#ee4c82"},
+ {id:"asa",n:"ASA",b:"2006-04-17",k:"日本",c:"#2a2a2a"},
+ {id:"ahyeon",n:"AHYEON",b:"2007-04-11",k:"韓國",c:"#c0284a"},
+ {id:"rami",n:"RAMI",b:"2007-10-17",k:"韓國",c:"#5b4a8a"},
+ {id:"rora",n:"RORA",b:"2008-08-14",k:"韓國",c:"#2e7d5b"},
+ {id:"chiquita",n:"CHIQUITA",b:"2009-02-17",k:"泰國",c:"#d4568a"}
+];
+
+const KEY="bm-tracker-v1";
+const blank=()=>({going:{},went:{},heard:{},star:{},bias:"",mine:[],notes:""});
+let S=blank();
+try{const r=localStorage.getItem(KEY);if(r)S=Object.assign(blank(),JSON.parse(r))}catch(e){}
+let region="全部",onlyMine=false;
+let db=null,docRef=null,ready=false,timer=null,dl=null;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const pd=s=>{const[y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)};
+const today=()=>{const n=new Date();return new Date(n.getFullYear(),n.getMonth(),n.getDate())};
+const days=d=>Math.round((d-today())/864e5);
+const p2=n=>String(n).padStart(2,"0");
+const md=s=>{const d=pd(s);return p2(d.getMonth()+1)+"."+p2(d.getDate())};
+const WK="日一二三四五六";
+const range=t=>t.s===t.e?md(t.s):md(t.s)+"—"+(pd(t.s).getMonth()===pd(t.e).getMonth()?p2(pd(t.e).getDate()):md(t.e));
+const wk=t=>{const o=[];for(let d=pd(t.s);d<=pd(t.e);d.setDate(d.getDate()+1))o.push(WK[d.getDay()]);return o.join(" / ")};
+const inDays=n=>n===0?"就是今天":n===1?"明天":n<0?(-n)+" 天前":n+" 天後";
+function toast(m){const t=$("toast");t.textContent=m;t.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>t.hidden=true,2400)}
+
+function save(){
+  try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
+  if(db&&docRef&&ready){
+    clearTimeout(timer);$("sv").textContent="儲存中…";
+    timer=setTimeout(()=>docRef.set(JSON.parse(JSON.stringify(S))).then(()=>$("sv").textContent="已同步到帳號").catch(()=>$("sv").textContent="只存在這台裝置"),500);
+  }
+}
+
+function nextBday(m){const b=pd(m.b),t=today();let n=new Date(t.getFullYear(),b.getMonth(),b.getDate());if(n<t)n.setFullYear(t.getFullYear()+1);return{date:n,age:n.getFullYear()-b.getFullYear(),in:days(n)}}
+
+function ics(t){
+  const f=s=>s.replace(/-/g,"");const e=pd(t.e);e.setDate(e.getDate()+1);
+  const end=e.getFullYear()+p2(e.getMonth()+1)+p2(e.getDate());
+  return ["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//MONSTIEZ HUB//ZH-TW","BEGIN:VEVENT","UID:"+t.id+"@monstiez-hub","DTSTAMP:20261212T000000Z","DTSTART;VALUE=DATE:"+f(t.s),"DTEND;VALUE=DATE:"+end,"SUMMARY:BABYMONSTER CHOOM WORLD TOUR - "+t.c.toUpperCase(),"LOCATION:"+t.v,"DESCRIPTION:"+t.info,"END:VEVENT","END:VCALENDAR"].join("\r\n");
+}
+async function addCal(id){
+  const t=TOUR.find(x=>x.id===id);if(!t||!dl)return;
+  try{await dl.save({filename:t.c.toLowerCase().replace(/\W/g,"-")+"-babymonster.ics",data:ics(t)});toast("已下載行事曆檔案")}catch(e){toast("沒有下載")}
+}
+
+function ticketHTML(nx){
+  const n=days(pd(nx.s)),done=TOUR.filter(t=>pd(t.e)<today()).length;
+  const cd=n<=0?'<b>LIVE</b><small>演出中</small>':'<b>D-'+n+'</b><small>'+(n===1?"就是明天":"倒數")+'</small>';
+  const trail=TOUR.map(t=>'<i class="'+(pd(t.e)<today()?"f":t===nx?"n":"")+'"></i>').join("");
+  const going=S.going[nx.id];
+  return '<div class="stub"><span>NEXT SHOW · CHOOM 2026—27</span><span>NO. '+nx.s.slice(5).replace("-","")+'</span></div>'+
+   '<div class="art"><b class="k">춤</b><i class="p"></i><div class="c">'+cd+'</div><span class="tag">'+esc(nx.zh)+'</span></div>'+
+   '<div class="tinfo"><div><small>'+nx.s.slice(0,4)+' / 日期</small><b>'+range(nx)+'</b></div><div><small>城市 / 場館</small><b>'+esc(nx.c.toUpperCase())+'</b><small style="margin-top:2px">'+esc(nx.v)+'</small></div></div>'+
+   '<div class="trail" title="巡演進度">'+trail+'</div>'+
+   '<div class="tfoot"><span>已完成 '+done+' / '+TOUR.length+' 城</span><span class="acts">'+
+   '<button class="btn sm'+(going?" on":"")+'" data-going="'+nx.id+'">'+(going?"♥ 我會去":"我會去")+'</button>'+
+   (dl?'<button class="btn sm" data-cal="'+nx.id+'">＋ 行事曆</button>':"")+
+   '<a class="btn sm" href="'+esc(nx.tix||nx.info)+'">'+(nx.tix?"售票頁":"官方資訊")+' ↗</a></span></div>';
+}
+
+function renderHome(){
+  const nx=TOUR.find(t=>pd(t.e)>=today());
+  $("ticket").innerHTML=nx?ticketHTML(nx):'<div class="stub"><span>CHOOM 2026—27</span><span>FIN</span></div><div class="art"><b class="k">춤</b><i class="p"></i><div class="c"><b>FIN</b><small>巡演結束</small></div></div>';
+  const heard=REL.filter(r=>S.heard[r.id]).length,rel=REL.filter(r=>!r.tba).length;
+  const shows=TOUR.filter(t=>S.went[t.id]||S.going[t.id]).length;
+  const bias=MEM.find(m=>m.id===S.bias);
+  $("stats").innerHTML='<div><b>'+heard+'/'+rel+'</b><span>聽過的作品</span></div><div><b>'+shows+'</b><span>我的場次</span></div><div><b>'+(bias?esc(bias.n):"—")+'</b><span>我的本命</span></div>';
+  const ev=[];
+  TOUR.forEach(t=>ev.push({d:pd(t.s),e:pd(t.e),t:t.c.toUpperCase(),s:t.v+" · 巡演"}));
+  MEM.forEach(m=>{const b=nextBday(m);ev.push({d:b.date,e:b.date,t:m.n+" 生日",s:"滿 "+b.age+" 歲"})});
+  S.mine.forEach(x=>ev.push({d:pd(x.d),e:pd(x.d),t:x.t,s:(x.n?x.n+" · ":"")+"我的行程",zh:1}));
+  $("soon").innerHTML=ev.filter(x=>x.e>=today()).sort((a,b)=>a.d-b.d).slice(0,5).map(x=>'<div class="ev"><div class="dt"><b>'+p2(x.d.getMonth()+1)+"."+p2(x.d.getDate())+'</b><small>'+x.d.getFullYear()+'</small></div><div class="pl"><h3'+(x.zh?' class="zh"':"")+'>'+esc(x.t)+'</h3><p>'+esc(x.s)+' · '+inDays(days(x.d))+'</p></div></div>').join("");
+}
+
+function renderTour(){
+  $("rf").innerHTML=["全部","台灣","亞洲","大洋洲"].map(r=>'<button class="pill'+(region===r&&!onlyMine?" on":"")+'" data-region="'+r+'">'+r+'</button>').join("")+'<button class="pill'+(onlyMine?" on":"")+'" data-only="1">♥ 只看我的</button>';
+  const list=TOUR.filter(t=>(region==="全部"||t.r===region)&&(!onlyMine||S.going[t.id]||S.went[t.id]));
+  $("tourlist").innerHTML=list.length?list.map(t=>{
+    const past=pd(t.e)<today(),home=t.r==="台灣";
+    const mark=past?'<button class="sq'+(S.went[t.id]?" on":"")+'" data-went="'+t.id+'">'+(S.went[t.id]?"✓ 我去過":"我去過")+'</button>':'<button class="sq'+(S.going[t.id]?" on":"")+'" data-going="'+t.id+'">'+(S.going[t.id]?"♥ 我會去":"♡ 我會去")+'</button>';
+    return '<article class="ev'+(past?" past":"")+(home?" home":"")+'"><div class="dt"><b>'+range(t)+'</b><small>'+t.s.slice(0,4)+' · '+wk(t)+'</small></div><div class="pl"><h3>'+esc(t.c.toUpperCase())+(past?'<span class="lab">已結束</span>':"")+(home?'<span class="lab">主場</span>':"")+'</h3><p>'+esc(t.zh)+' · '+esc(t.v)+(t.tm?' · '+esc(t.tm):"")+'</p></div><div class="acts">'+mark+
+    (!past&&dl?'<button class="sq" data-cal="'+t.id+'">CAL</button>':"")+
+    (t.tix&&!past?'<a class="sq" href="'+esc(t.tix)+'">售票 ↗</a>':"")+
+    '<a class="sq" href="'+esc(t.info)+'">公告 ↗</a></div></article>'}).join(""):'<p class="empty">還沒有標記的場次。點「我會去」或「我去過」。</p>';
+}
+
+function renderMusic(){
+  $("rel").innerHTML=REL.map((r,i)=>'<div class="card a'+(i%4)+'"><div class="top"><span>'+esc(r.k)+'</span><span>'+(r.tba?"TBA":r.d.replace(/-/g,"."))+'</span></div><div class="cv"><small>'+(r.tba?"COMING":r.d.slice(0,4))+'</small><strong>'+esc(r.n[0])+'</strong></div><div class="bd"><h3>'+esc(r.n)+'</h3>'+(r.x?'<p>'+esc(r.x)+'</p>':"")+
+   (r.tba?"":'<div class="acts"><button class="sq'+(S.heard[r.id]?" on":"")+'" data-heard="'+r.id+'">'+(S.heard[r.id]?"✓ 聽過":"聽過")+'</button><button class="sq'+(S.star[r.id]?" on":"")+'" data-star="'+r.id+'" aria-label="最愛">'+(S.star[r.id]?"♥":"♡")+'</button></div>')+'</div></div>').join("");
+}
+
+function renderMembers(){
+  $("mems").innerHTML=MEM.map(m=>{const b=nextBday(m);return '<button class="m'+(S.bias===m.id?" bias":"")+'" data-bias="'+m.id+'"><div class="ph" style="background:'+m.c+'"><b>'+m.n[0]+'</b><small>'+esc(m.k)+'</small></div><div class="bd"><h3>'+esc(m.n)+'</h3><p>'+m.b.replace(/-/g,".")+'</p><div class="cd">'+(b.in===0?"今天生日！":"生日倒數 "+b.in+" 天")+'</div></div></button>'}).join("");
+}
+
+function renderMine(){
+  const l=S.mine.slice().sort((a,b)=>a.d<b.d?-1:1);
+  $("mylist").innerHTML=l.map(x=>'<div class="ev'+(pd(x.d)<today()?" past":"")+'"><div class="dt"><b>'+md(x.d)+'</b><small>'+x.d.slice(0,4)+'</small></div><div class="pl"><h3 class="zh">'+esc(x.t)+'</h3><p>'+(x.n?esc(x.n)+" · ":"")+inDays(days(pd(x.d)))+'</p></div><div class="acts"><button class="sq" data-del="'+esc(x.id)+'">刪除</button></div></div>').join("");
+  if(document.activeElement!==$("notes"))$("notes").value=S.notes||"";
+}
+
+function renderAll(){renderHome();renderTour();renderMusic();renderMembers();renderMine()}
+
+document.addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;
+  const d=b.dataset;
+  const tog=(k,id,msg)=>{S[k][id]=!S[k][id];save();renderAll();if(S[k][id]&&msg)toast(msg)};
+  if(d.going)tog("going",d.going,"已加入我的場次");
+  else if(d.went)tog("went",d.went,"已記錄");
+  else if(d.heard)tog("heard",d.heard);
+  else if(d.star)tog("star",d.star,"已加入最愛");
+  else if(d.bias){S.bias=S.bias===d.bias?"":d.bias;save();renderAll()}
+  else if(d.del){S.mine=S.mine.filter(x=>x.id!==d.del);save();renderAll()}
+  else if(d.region){region=d.region;onlyMine=false;renderTour()}
+  else if(d.only){onlyMine=!onlyMine;renderTour()}
+  else if(d.cal)addCal(d.cal);
+});
+
+$("addf").addEventListener("submit",e=>{
+  e.preventDefault();
+  S.mine.push({id:"m"+Date.now(),d:$("fd").value,t:$("ft").value.trim(),n:$("fn").value.trim()});
+  $("ft").value="";$("fn").value="";save();renderAll();toast("已加入");
+});
+$("notes").addEventListener("input",()=>{S.notes=$("notes").value;save()});
+$("cp").addEventListener("click",async()=>{
+  const txt=JSON.stringify(S);
+  try{await navigator.clipboard.writeText(txt);$("bkmsg").textContent="已複製，貼到筆記裡保存。"}
+  catch(e){$("bk").style.display="block";$("bk").value=txt;$("bk").select();$("bkmsg").textContent="請手動複製上面的文字。"}
+});
+$("rs").addEventListener("click",()=>{
+  const box=$("bk");
+  if(box.style.display!=="block"||!box.value.trim()){box.style.display="block";box.value="";box.focus();$("bkmsg").textContent="貼上備份後，再按一次貼上還原。";return}
+  try{const o=JSON.parse(box.value);if(typeof o!=="object"||!o)throw 0;S=Object.assign(blank(),o);save();renderAll();box.value="";box.style.display="none";$("bkmsg").textContent="已還原。"}
+  catch(e){$("bkmsg").textContent="這段文字不是這個 App 的備份。"}
+});
+
+
+const SRC={youtube:["YOUTUBE","yt","▶"],weverse:["WEVERSE","wv","W"],instagram:["INSTAGRAM","ig","◎"],news:["NEWS","nw","N"]};
+let UPD=[],usrc="all";
+function renderUpd(){
+  if(!UPD.length)return;
+  $("upd").hidden=false;
+  const have=["all",...Object.keys(SRC).filter(k=>UPD.some(u=>u.source===k))];
+  $("uf").innerHTML=have.map(k=>'<button class="pill'+(usrc===k?" on":"")+'" data-usrc="'+k+'">'+(k==="all"?"全部":SRC[k][0])+'</button>').join("");
+  const list=UPD.filter(u=>usrc==="all"||u.source===usrc).slice(0,20);
+  $("ulist").innerHTML=list.map(u=>{const s=SRC[u.source]||SRC.news;const url=/^https:\/\//.test(u.url||"")?u.url:"#";const img=/^https:\/\//.test(u.image||"")?'<img src="'+esc(u.image)+'" alt="" loading="lazy" onerror="this.remove()">':"";
+    return '<a class="uc '+s[1]+'" href="'+esc(url)+'" target="_blank" rel="noreferrer"><div class="top"><span>'+s[0]+'</span><span>'+esc((u.date||"").slice(0,10).replace(/-/g,"."))+'</span></div><div class="cv"><strong>'+s[2]+'</strong>'+img+'<i>↗</i></div><div class="bd"><h3>'+esc(u.title||"")+'</h3>'+(u.summary?'<p>'+esc(u.summary)+'</p>':"")+'</div></a>'}).join("");
+}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-usrc]");if(b){usrc=b.dataset.usrc;renderUpd()}});
+fetch("data/updates.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&Array.isArray(j.items)){UPD=j.items.filter(x=>x&&x.title).sort((a,b)=>(b.date||"").localeCompare(a.date||""));if(j.updated)$("updt").textContent="每天自動更新 · 最後更新 "+String(j.updated).slice(0,10).replace(/-/g,".");renderUpd()}}).catch(()=>{});
+const views=["home","tour","music","members","mine"];
+function route(){
+  const v=views.includes(location.hash.slice(1))?location.hash.slice(1):"home";
+  views.forEach(x=>$(x).classList.toggle("on",x===v));
+  document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("on",a.dataset.v===v));
+  window.scrollTo(0,0);
+}
+window.addEventListener("hashchange",route);
+route();renderAll();
+setInterval(()=>{const a=document.activeElement.tagName;if(a!=="INPUT"&&a!=="TEXTAREA")renderAll()},60000);
+
+(async()=>{
+  try{
+    if(!window.claude||!claude.use)return;
+    claude.use("downloads").then(x=>{if(x){dl=x;renderHome();renderTour()}}).catch(()=>{});
+    const [d,u]=await Promise.all([claude.use("db"),claude.use("user")]);
+    if(!d||!u)return;
+    const id=await u.id();if(!id)return;
+    db=d;docRef=db.doc("data/users/"+id+"/state/me");
+    const snap=await docRef.get();
+    if(snap.exists){S=Object.assign(blank(),JSON.parse(JSON.stringify(snap.data())));try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}renderAll()}
+    ready=true;$("sv").textContent="已同步到帳號";
+    if(!snap.exists&&!snap.metadata?.fromCache)save();
+  }catch(e){$("sv").textContent="已存在這台裝置"}
+})();
+}
+</script>
+</body>
+</html>
