@@ -187,7 +187,7 @@ nav a.on b{color:var(--wine)}
   <div class="head"><h2 class="disp">演唱會行程</h2><p>時間皆為當地時間</p></div>
   <div class="filters" id="rf"></div>
   <div id="tourlist"></div>
-  <p class="src">資料來源：YG、Weverse、各地售票商與 <a href="https://en.wikipedia.org/wiki/Choom_World_Tour">Wikipedia</a>，2026/12/12 核對。北美、南美、歐洲場次尚未公布。</p>
+  <p class="src">資料來源：YG、Weverse、各地售票商與 <a href="https://en.wikipedia.org/wiki/Choom_World_Tour">Wikipedia</a>，2026/12/12 核對。2027 年拉丁美洲、歐洲與安可場於 12/3 公布，售票資訊見官方公告。</p>
 </section>
 
 <section id="music">
@@ -241,6 +241,7 @@ nav a.on b{color:var(--wine)}
 
 <script>
 {
+const TN="https://www.ticketnews.com/2026/12/babymonster-choom-world-tour-latin-america-europe/",JD="https://www.koreajoongangdaily.com/entertainment/babymonster-to-embark-on-first-european-latin-american-tour/13004256";
 const W="https://weverse.io/babymonster/notice/",JP="https://yg-babymonster-official.jp/live/2026-2027_worldtour_in_japan/";
 const TOUR=[
  ["2026-06-26","2026-06-28","Seoul","韓國・首爾","亞洲","Jamsil Indoor Stadium","06.26 8PM / 06.27 6PM / 06.28 5PM",W+"34281",""],
@@ -260,7 +261,16 @@ const TOUR=[
  ["2026-12-08","2026-12-08","Auckland","紐西蘭・奧克蘭","大洋洲","Spark Arena","",W+"36314","https://www.ticketmaster.co.nz/event/240064CCB1982C83?did=lna"],
  ["2026-12-11","2026-12-11","Melbourne","澳洲・墨爾本","大洋洲","Rod Laver Arena","",W+"36314","https://www.axs.com/au/events/1518714/babymonster-tickets"],
  ["2026-12-13","2026-12-13","Sydney","澳洲・雪梨","大洋洲","Qudos Bank Arena","",W+"36314","https://premier.ticketek.com.au/shows/show.aspx?sh=LVMBRLYS26"],
- ["2027-01-08","2027-01-10","Hong Kong","香港","亞洲","AsiaWorld-Arena","01.09 6PM（其他場次時間見公告）",W+"36313","https://www.livenation.hk/event/2026-27-babymonster-world-tour-%ec%b6%a4-choom-in-hong-kong-hong-kong-tickets-edp1696758"]
+ ["2027-01-08","2027-01-10","Hong Kong","香港","亞洲","AsiaWorld-Arena","01.09 6PM（其他場次時間見公告）",W+"36313","https://www.livenation.hk/event/2026-27-babymonster-world-tour-%ec%b6%a4-choom-in-hong-kong-hong-kong-tickets-edp1696758"],
+ ["2027-03-11","2027-03-11","Mexico City","墨西哥・墨西哥城","美洲","Palacio de los Deportes","",TN,""],
+ ["2027-03-14","2027-03-14","Bogota","哥倫比亞・波哥大","美洲","El Corazón de Bogotá Arena","",TN,""],
+ ["2027-03-16","2027-03-16","Santiago","智利・聖地牙哥","美洲","Santander Arena","",TN,""],
+ ["2027-03-18","2027-03-18","Sao Paulo","巴西・聖保羅","美洲","Suhai Music Hall","",TN,""],
+ ["2027-03-31","2027-03-31","London","英國・倫敦","歐洲","OVO Arena Wembley","",TN,""],
+ ["2027-04-02","2027-04-02","Brussels","比利時・布魯塞爾","歐洲","Forest National","",TN,""],
+ ["2027-04-04","2027-04-04","Amsterdam","荷蘭・阿姆斯特丹","歐洲","AFAS Live","",TN,""],
+ ["2027-04-24","2027-04-25","Saitama","日本・埼玉","亞洲","場館待公布","安可場",JD,""],
+ ["2027-05-07","2027-05-09","Seoul Finale","韓國・首爾","亞洲","KSPO Dome","安可場・巡演終場",JD,""]
 ].map(([s,e,c,zh,r,v,tm,info,tix])=>({id:"t-"+s+"-"+c.replace(/\W/g,""),s,e,c,zh,r,v,tm,info,tix}));
 
 const REL=[
@@ -355,7 +365,7 @@ function renderHome(){
 }
 
 function renderTour(){
-  $("rf").innerHTML=["全部","台灣","亞洲","大洋洲"].map(r=>'<button class="pill'+(region===r&&!onlyMine?" on":"")+'" data-region="'+r+'">'+r+'</button>').join("")+'<button class="pill'+(onlyMine?" on":"")+'" data-only="1">♥ 只看我的</button>';
+  $("rf").innerHTML=["全部","台灣","亞洲","大洋洲","美洲","歐洲"].map(r=>'<button class="pill'+(region===r&&!onlyMine?" on":"")+'" data-region="'+r+'">'+r+'</button>').join("")+'<button class="pill'+(onlyMine?" on":"")+'" data-only="1">♥ 只看我的</button>';
   const list=TOUR.filter(t=>(region==="全部"||t.r===region)&&(!onlyMine||S.going[t.id]||S.went[t.id]));
   $("tourlist").innerHTML=list.length?list.map(t=>{
     const past=pd(t.e)<today(),home=t.r==="台灣";
