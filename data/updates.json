@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:14:00+00:00",
+ "updated": "2026-12-12T09:19:58+00:00",
  "items": [
   {
    "id": "yt-IumPOuh3ltc",
@@ -16,6 +16,14 @@
    "date": "2026-12-11T06:00:34+00:00",
    "url": "https://www.youtube.com/watch?v=xo3P6ApixTE",
    "image": "https://i.ytimg.com/vi/xo3P6ApixTE/hqdefault.jpg"
+  },
+  {
+   "id": "news-20261211-mama",
+   "source": "news",
+   "title": "2026 MAMA 舞台影片破千萬觀看",
+   "date": "2026-12-11",
+   "url": "https://www.allkpop.com/article/2026/12/babymonster-pass-10-million-views-with-2026-mama-stage-most-viewed-for-second-straight-year",
+   "summary": "連續第二年成為 MAMA 觀看次數最高的舞台。"
   },
   {
    "id": "yt-hxn6J9-QOf4",
@@ -58,12 +66,27 @@
    "image": "https://i.ytimg.com/vi/8OvnZI8MXtI/hqdefault.jpg"
   },
   {
+   "id": "news-20261203-tour2027",
+   "source": "news",
+   "title": "CHOOM 巡演加開拉丁美洲、歐洲與安可場",
+   "date": "2026-12-03",
+   "url": "https://www.koreajoongangdaily.com/entertainment/babymonster-to-embark-on-first-european-latin-american-tour/13004256",
+   "summary": "2027 年 3–4 月首度前往拉美與歐洲，5/7–9 首爾 KSPO Dome 終場。"
+  },
+  {
    "id": "yt-sey5Cgr_9eA",
    "source": "youtube",
    "title": "Huss Huss 💨",
    "date": "2026-12-02T08:00:22+00:00",
    "url": "https://www.youtube.com/watch?v=sey5Cgr_9eA",
    "image": "https://i.ytimg.com/vi/sey5Cgr_9eA/hqdefault.jpg"
+  },
+  {
+   "id": "news-20261202-fns",
+   "source": "news",
+   "title": "出演日本 FNS 歌謠祭",
+   "date": "2026-12-02",
+   "url": "https://x.com/forbabymonster/status/2117407858249904429"
   },
   {
    "id": "yt-7jxo_eKD65c",
