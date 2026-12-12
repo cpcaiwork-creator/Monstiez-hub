@@ -1,7 +1,8 @@
 """Daily update for MONSTIEZ HUB.
 
 Fetches the newest videos from the official BABYMONSTER YouTube channel
-(public RSS feed, no API key) and merges them with hand-added or
+(public RSS feed, no API key) and the official YG Japan site news
+(RSS), and merges them with hand-added or
 Claude-added items in data/manual.json. Writes data/updates.json.
 """
 import json, re, sys, urllib.request, xml.etree.ElementTree as ET
@@ -53,6 +54,37 @@ def youtube():
     return items
 
 
+YG_JP_FEEDS = ["https://yg-babymonster-official.jp/news/feed/", "https://yg-babymonster-official.jp/feed/"]
+
+
+def yg_japan():
+    """Official Japanese site (WordPress): read its RSS feed."""
+    from email.utils import parsedate_to_datetime
+    last = None
+    for url in YG_JP_FEEDS:
+        try:
+            root = ET.fromstring(get(url).encode("utf-8"))
+        except Exception as err:
+            last = err
+            continue
+        items = []
+        for it in root.iter("item"):
+            link = (it.findtext("link") or "").strip()
+            title = (it.findtext("title") or "").strip()
+            if not link.startswith("https://") or not title:
+                continue
+            try:
+                date = parsedate_to_datetime(it.findtext("pubDate")).isoformat()
+            except Exception:
+                date = ""
+            m = re.search(r"/(\d+)/?$", link)
+            items.append({"id": "ygjp-" + (m.group(1) if m else link), "source": "yg",
+                          "title": title, "date": date, "url": link, "summary": "YG 日本官網"})
+        if items:
+            return items
+    raise RuntimeError(f"no YG Japan feed: {last}")
+
+
 def load(path, default):
     try:
         return json.loads(path.read_text(encoding="utf-8"))
@@ -70,8 +102,15 @@ def main():
         print(f"youtube failed: {err}", file=sys.stderr)
         yt = [i for i in old if i.get("source") == "youtube"]
 
+    try:
+        yg = yg_japan()[:15]
+        print(f"yg japan: {len(yg)} posts")
+    except Exception as err:
+        print(f"yg japan failed: {err}", file=sys.stderr)
+        yg = [i for i in old if i.get("source") == "yg"]
+
     merged = {}
-    for item in old + yt + manual:
+    for item in old + yt + yg + manual:
         if item.get("id") and item.get("title"):
             merged[item["id"]] = item
     items = sorted(merged.values(), key=lambda i: i.get("date", ""), reverse=True)[:KEEP]

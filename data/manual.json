@@ -1,5 +1,5 @@
 {
- "note": "Add Weverse, Instagram or news items here. Each needs id, source (weverse, instagram or news), title, date (YYYY-MM-DD) and an https url.",
+ "note": "Add Weverse, Instagram or news items here. Each needs id, source (weverse, instagram, yg or news), title, date (YYYY-MM-DD) and an https url.",
  "items": [
   {
    "id": "news-20261211-mama",

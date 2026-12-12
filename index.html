@@ -125,7 +125,7 @@ textarea{min-height:120px;resize:vertical}
 .uc{flex:0 0 min(78vw,300px);scroll-snap-align:start;border:1px solid var(--ink);background:var(--paper);display:flex;flex-direction:column;text-decoration:none}
 .uc .top{height:34px;padding:0 12px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--ink);font-size:12px;font-weight:700}
 .uc .cv{height:150px;position:relative;overflow:hidden;background:var(--wine);color:#fff;border-bottom:1px solid var(--ink)}
-.uc.yt .cv{background:#121212}.uc.ig .cv{background:var(--pink)}.uc.wv .cv{background:var(--acid);color:#121212}
+.uc.yt .cv{background:#121212}.uc.yg .cv{background:#8d1730}.uc.ig .cv{background:var(--pink)}.uc.wv .cv{background:var(--acid);color:#121212}
 .uc .cv img{width:100%;height:100%;object-fit:cover;display:block}
 .uc .cv strong{position:absolute;left:12px;bottom:-30px;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:110px;line-height:1;opacity:.85}
 .uc .cv i{position:absolute;right:12px;bottom:12px;width:40px;height:40px;border-radius:50%;background:#fff;color:#121212;display:grid;place-items:center;font-style:normal}
@@ -175,7 +175,7 @@ nav a.on b{color:var(--wine)}
   </div>
   <div class="head"><h2 class="disp">官方入口</h2><p>付款只在官方指定平台完成</p></div>
   <div class="links">
-    <a href="https://ygfamily.com/en/artists/babymonster/concert"><span>YG ENTERTAINMENT</span><b>巡演日期與場館 ↗</b></a>
+    <a href="https://yg-babymonster.com/concert/worldtourchoom"><span>YG ENTERTAINMENT</span><b>巡演日期與場館 ↗</b></a>
     <a href="https://weverse.io/babymonster/notice"><span>WEVERSE</span><b>預售與活動公告 ↗</b></a>
     <a href="https://yg-babymonster-official.jp/"><span>JAPAN OFFICIAL</span><b>日本活動與購票 ↗</b></a>
     <a href="https://www.youtube.com/@BABYMONSTER"><span>YOUTUBE</span><b>官方影片與直播 ↗</b></a>
@@ -187,7 +187,7 @@ nav a.on b{color:var(--wine)}
   <div class="head"><h2 class="disp">演唱會行程</h2><p>時間皆為當地時間</p></div>
   <div class="filters" id="rf"></div>
   <div id="tourlist"></div>
-  <p class="src">資料來源：YG、Weverse、各地售票商與 <a href="https://en.wikipedia.org/wiki/Choom_World_Tour">Wikipedia</a>，2026/12/12 核對。2027 年拉丁美洲、歐洲與安可場於 12/3 公布，售票資訊見官方公告。</p>
+  <p class="src">資料來源：<a href="https://yg-babymonster.com/concert/worldtourchoom">YG 官方巡演頁</a>、Weverse、各地售票商與 <a href="https://en.wikipedia.org/wiki/Choom_World_Tour">Wikipedia</a>，2026/12/12 核對。2027 年拉丁美洲、歐洲、Coachella 與安可場已公布，售票資訊見官方公告。</p>
 </section>
 
 <section id="music">
@@ -241,8 +241,9 @@ nav a.on b{color:var(--wine)}
 
 <script>
 {
-const TN="https://www.ticketnews.com/2026/12/babymonster-choom-world-tour-latin-america-europe/",JD="https://www.koreajoongangdaily.com/entertainment/babymonster-to-embark-on-first-european-latin-american-tour/13004256";
+const YGT="https://yg-babymonster.com/concert/worldtourchoom",TN="https://www.ticketnews.com/2026/12/babymonster-choom-world-tour-latin-america-europe/",JD="https://www.koreajoongangdaily.com/entertainment/babymonster-to-embark-on-first-european-latin-american-tour/13004256";
 const W="https://weverse.io/babymonster/notice/",JP="https://yg-babymonster-official.jp/live/2026-2027_worldtour_in_japan/";
+const SOLD=["Seoul","Kobe","Fukuoka","Yokohama","Chiba","Nagoya","Manila","Macau","Osaka","Jakarta","Bangkok","Kuala Lumpur","Taipei","Singapore","Auckland"];
 const TOUR=[
  ["2026-06-26","2026-06-28","Seoul","韓國・首爾","亞洲","Jamsil Indoor Stadium","06.26 8PM / 06.27 6PM / 06.28 5PM",W+"34281",""],
  ["2026-07-08","2026-07-09","Kobe","日本・神戶","亞洲","Glion Arena Kobe","07.08 6PM / 07.09 6PM",JP,""],
@@ -260,18 +261,20 @@ const TOUR=[
  ["2026-11-28","2026-11-29","Singapore","新加坡","亞洲","Singapore Indoor Stadium","11.28 6PM / 11.29 6PM",W+"35648","https://www.livenation.sg/event/2026-27-babymonster-world-tour-%EC%B6%A4-choom-in-singapore-singapore-tickets-edp1680505"],
  ["2026-12-08","2026-12-08","Auckland","紐西蘭・奧克蘭","大洋洲","Spark Arena","",W+"36314","https://www.ticketmaster.co.nz/event/240064CCB1982C83?did=lna"],
  ["2026-12-11","2026-12-11","Melbourne","澳洲・墨爾本","大洋洲","Rod Laver Arena","",W+"36314","https://www.axs.com/au/events/1518714/babymonster-tickets"],
- ["2026-12-13","2026-12-13","Sydney","澳洲・雪梨","大洋洲","Qudos Bank Arena","",W+"36314","https://premier.ticketek.com.au/shows/show.aspx?sh=LVMBRLYS26"],
+ ["2026-12-13","2026-12-13","Sydney","澳洲・雪梨","大洋洲","Afterpay Arena","",W+"36314","https://premier.ticketek.com.au/shows/show.aspx?sh=LVMBRLYS26"],
  ["2027-01-08","2027-01-10","Hong Kong","香港","亞洲","AsiaWorld-Arena","01.09 6PM（其他場次時間見公告）",W+"36313","https://www.livenation.hk/event/2026-27-babymonster-world-tour-%ec%b6%a4-choom-in-hong-kong-hong-kong-tickets-edp1696758"],
- ["2027-03-11","2027-03-11","Mexico City","墨西哥・墨西哥城","美洲","Palacio de los Deportes","",TN,""],
- ["2027-03-14","2027-03-14","Bogota","哥倫比亞・波哥大","美洲","El Corazón de Bogotá Arena","",TN,""],
- ["2027-03-16","2027-03-16","Santiago","智利・聖地牙哥","美洲","Santander Arena","",TN,""],
- ["2027-03-18","2027-03-18","Sao Paulo","巴西・聖保羅","美洲","Suhai Music Hall","",TN,""],
- ["2027-03-31","2027-03-31","London","英國・倫敦","歐洲","OVO Arena Wembley","",TN,""],
- ["2027-04-02","2027-04-02","Brussels","比利時・布魯塞爾","歐洲","Forest National","",TN,""],
- ["2027-04-04","2027-04-04","Amsterdam","荷蘭・阿姆斯特丹","歐洲","AFAS Live","",TN,""],
- ["2027-04-24","2027-04-25","Saitama","日本・埼玉","亞洲","場館待公布","安可場",JD,""],
- ["2027-05-07","2027-05-09","Seoul Finale","韓國・首爾","亞洲","KSPO Dome","安可場・巡演終場",JD,""]
-].map(([s,e,c,zh,r,v,tm,info,tix])=>({id:"t-"+s+"-"+c.replace(/\W/g,""),s,e,c,zh,r,v,tm,info,tix}));
+ ["2027-03-11","2027-03-11","Mexico City","墨西哥・墨西哥城","美洲","Palacio de los Deportes","",W+"41430",""],
+ ["2027-03-14","2027-03-14","Bogota","哥倫比亞・波哥大","美洲","El Corazón de Bogotá Arena","",W+"41430",""],
+ ["2027-03-16","2027-03-16","Santiago","智利・聖地牙哥","美洲","Santander Arena","",W+"41430",""],
+ ["2027-03-18","2027-03-18","Sao Paulo","巴西・聖保羅","美洲","Suhai Music Hall","",W+"41430",""],
+ ["2027-03-31","2027-03-31","London","英國・倫敦","歐洲","OVO Arena Wembley","",W+"41432",""],
+ ["2027-04-02","2027-04-02","Brussels","比利時・布魯塞爾","歐洲","Forest National","",W+"41432",""],
+ ["2027-04-04","2027-04-04","Amsterdam","荷蘭・阿姆斯特丹","歐洲","AFAS Live","",W+"41432",""],
+ ["2027-04-11","2027-04-11","Coachella W1","美國・印第奧","美洲","Coachella Valley Music and Arts Festival","音樂節",YGT,"https://www.coachella.com/"],
+ ["2027-04-18","2027-04-18","Coachella W2","美國・印第奧","美洲","Coachella Valley Music and Arts Festival","音樂節",YGT,"https://www.coachella.com/"],
+ ["2027-04-24","2027-04-25","Saitama","日本・埼玉","亞洲","GMO Arena Saitama","安可場","https://yg-babymonster-official.jp/live/2027_worldtour_in_japan/",""],
+ ["2027-05-07","2027-05-09","Seoul Finale","韓國・首爾","亞洲","KSPO Dome","安可場・巡演終場・Coming soon",YGT,""]
+].map(([s,e,c,zh,r,v,tm,info,tix])=>({id:"t-"+s+"-"+c.replace(/\W/g,""),s,e,c,zh,r,v,tm,info,tix,so:SOLD.includes(c)}));
 
 const REL=[
  {id:"r-full2",d:"2027",tba:1,n:"NEW ALBUM",k:"第二張正規專輯",x:"YG 預告 2027 年初發行"},
@@ -370,7 +373,7 @@ function renderTour(){
   $("tourlist").innerHTML=list.length?list.map(t=>{
     const past=pd(t.e)<today(),home=t.r==="台灣";
     const mark=past?'<button class="sq'+(S.went[t.id]?" on":"")+'" data-went="'+t.id+'">'+(S.went[t.id]?"✓ 我去過":"我去過")+'</button>':'<button class="sq'+(S.going[t.id]?" on":"")+'" data-going="'+t.id+'">'+(S.going[t.id]?"♥ 我會去":"♡ 我會去")+'</button>';
-    return '<article class="ev'+(past?" past":"")+(home?" home":"")+'"><div class="dt"><b>'+range(t)+'</b><small>'+t.s.slice(0,4)+' · '+wk(t)+'</small></div><div class="pl"><h3>'+esc(t.c.toUpperCase())+(past?'<span class="lab">已結束</span>':"")+(home?'<span class="lab">主場</span>':"")+'</h3><p>'+esc(t.zh)+' · '+esc(t.v)+(t.tm?' · '+esc(t.tm):"")+'</p></div><div class="acts">'+mark+
+    return '<article class="ev'+(past?" past":"")+(home?" home":"")+'"><div class="dt"><b>'+range(t)+'</b><small>'+t.s.slice(0,4)+' · '+wk(t)+'</small></div><div class="pl"><h3>'+esc(t.c.toUpperCase())+(past?'<span class="lab">已結束</span>':"")+(t.so?'<span class="lab">完售</span>':"")+(home?'<span class="lab">主場</span>':"")+'</h3><p>'+esc(t.zh)+' · '+esc(t.v)+(t.tm?' · '+esc(t.tm):"")+'</p></div><div class="acts">'+mark+
     (!past&&dl?'<button class="sq" data-cal="'+t.id+'">CAL</button>':"")+
     (t.tix&&!past?'<a class="sq" href="'+esc(t.tix)+'">售票 ↗</a>':"")+
     '<a class="sq" href="'+esc(t.info)+'">公告 ↗</a></div></article>'}).join(""):'<p class="empty">還沒有標記的場次。點「我會去」或「我去過」。</p>';
@@ -427,7 +430,7 @@ $("rs").addEventListener("click",()=>{
 });
 
 
-const SRC={youtube:["YOUTUBE","yt","▶"],weverse:["WEVERSE","wv","W"],instagram:["INSTAGRAM","ig","◎"],news:["NEWS","nw","N"]};
+const SRC={youtube:["YOUTUBE","yt","▶"],weverse:["WEVERSE","wv","W"],instagram:["INSTAGRAM","ig","◎"],yg:["YG OFFICIAL","yg","Y"],news:["NEWS","nw","N"]};
 let UPD=[],usrc="all";
 function renderUpd(){
   if(!UPD.length)return;
