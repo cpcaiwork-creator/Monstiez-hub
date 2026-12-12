@@ -93,20 +93,29 @@ def load(path, default):
 
 
 def main():
-    old = load(OUT, {"items": []}).get("items", [])
+    prev = load(OUT, {"items": []})
+    old = prev.get("items", [])
+    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    status = prev.get("status", {})
     manual = load(MANUAL, {"items": []}).get("items", [])
     try:
         yt = youtube()
         print(f"youtube: {len(yt)} videos")
+        status["youtube"] = {"ok": True, "at": now, "count": len(yt)}
     except Exception as err:  # keep yesterday's videos if YouTube fails
         print(f"youtube failed: {err}", file=sys.stderr)
+        status["youtube"] = {"ok": False, "at": now, "error": str(err)[:200],
+                             "last_ok": status.get("youtube", {}).get("at") if status.get("youtube", {}).get("ok") else status.get("youtube", {}).get("last_ok")}
         yt = [i for i in old if i.get("source") == "youtube"]
 
     try:
         yg = yg_japan()[:15]
         print(f"yg japan: {len(yg)} posts")
+        status["yg"] = {"ok": True, "at": now, "count": len(yg)}
     except Exception as err:
         print(f"yg japan failed: {err}", file=sys.stderr)
+        status["yg"] = {"ok": False, "at": now, "error": str(err)[:200],
+                        "last_ok": status.get("yg", {}).get("at") if status.get("yg", {}).get("ok") else status.get("yg", {}).get("last_ok")}
         yg = [i for i in old if i.get("source") == "yg"]
 
     merged = {}
@@ -115,12 +124,14 @@ def main():
             merged[item["id"]] = item
     items = sorted(merged.values(), key=lambda i: i.get("date", ""), reverse=True)[:KEEP]
 
-    new = {"updated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "items": items}
-    if [i["id"] for i in items] == [i.get("id") for i in old] and items == old:
-        print("no changes")
-        return
+    mstat = load(MANUAL, {}).get("checked")
+    if mstat:
+        status["check"] = mstat
+    new = {"updated": now, "status": status, "items": items}
     OUT.write_text(json.dumps(new, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"wrote {len(items)} items")
+    failed = [k for k in ("youtube", "yg") if not status.get(k, {}).get("ok")]
+    (ROOT / "data" / ".failed").write_text(" ".join(failed))
 
 
 if __name__ == "__main__":

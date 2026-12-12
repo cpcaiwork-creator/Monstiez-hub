@@ -26,3 +26,7 @@ jobs:
           git add data/updates.json
           git diff --cached --quiet || git commit -m "Daily update $(date -u +%F)"
           git push
+      - name: Report failed sources
+        run: |
+          f=$(cat data/.failed 2>/dev/null)
+          if [ -n "$f" ]; then echo "::error::These sources failed today: $f"; exit 1; fi

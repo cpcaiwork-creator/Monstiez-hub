@@ -1,5 +1,10 @@
 {
  "note": "Add Weverse, Instagram or news items here. Each needs id, source (weverse, instagram, yg or news), title, date (YYYY-MM-DD) and an https url.",
+ "checked": {
+  "ok": true,
+  "at": "2026-12-12T09:20:00+00:00",
+  "count": 3
+ },
  "items": [
   {
    "id": "news-20261211-mama",

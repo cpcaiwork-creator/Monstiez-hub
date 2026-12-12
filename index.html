@@ -442,7 +442,9 @@ function renderUpd(){
     return '<a class="uc '+s[1]+'" href="'+esc(url)+'" target="_blank" rel="noreferrer"><div class="top"><span>'+s[0]+'</span><span>'+esc((u.date||"").slice(0,10).replace(/-/g,"."))+'</span></div><div class="cv"><strong>'+s[2]+'</strong>'+img+'<i>↗</i></div><div class="bd"><h3>'+esc(u.title||"")+'</h3>'+(u.summary?'<p>'+esc(u.summary)+'</p>':"")+'</div></a>'}).join("");
 }
 document.addEventListener("click",e=>{const b=e.target.closest("[data-usrc]");if(b){usrc=b.dataset.usrc;renderUpd()}});
-fetch("data/updates.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&Array.isArray(j.items)){UPD=j.items.filter(x=>x&&x.title).sort((a,b)=>(b.date||"").localeCompare(a.date||""));if(j.updated)$("updt").textContent="每天自動更新 · 最後更新 "+String(j.updated).slice(0,10).replace(/-/g,".");renderUpd()}}).catch(()=>{});
+fetch("data/updates.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&Array.isArray(j.items)){UPD=j.items.filter(x=>x&&x.title).sort((a,b)=>(b.date||"").localeCompare(a.date||""));const st=j.status||{},fmt=x=>{if(!x)return"";const d=new Date(x);return isNaN(d)?"":(d.getMonth()+1)+"/"+d.getDate()+" "+p2(d.getHours())+":"+p2(d.getMinutes())};
+      const row=(name,x)=>!x?"":(x.ok===false?"⚠ "+name+" 更新失敗"+(x.last_ok?"（上次成功 "+fmt(x.last_ok)+"）":""):"✓ "+name+" "+fmt(x.at));
+      $("updt").textContent=[row("YouTube",st.youtube),row("YG",st.yg),row("每日檢查",st.check)].filter(Boolean).join(" · ")||"每天自動更新";renderUpd()}}).catch(()=>{});
 const views=["home","tour","music","members","mine"];
 function route(){
   const v=views.includes(location.hash.slice(1))?location.hash.slice(1):"home";
