@@ -1,23 +1,31 @@
 {
- "updated": "2026-12-13T01:35:30+00:00",
+ "updated": "2026-12-13T23:37:53+00:00",
  "status": {
   "youtube": {
    "ok": true,
-   "at": "2026-12-13T01:35:30+00:00",
+   "at": "2026-12-13T23:37:53+00:00",
    "count": 15
   },
   "yg": {
    "ok": true,
-   "at": "2026-12-13T01:35:30+00:00",
+   "at": "2026-12-13T23:37:53+00:00",
    "count": 10
   },
   "check": {
    "ok": true,
-   "at": "2026-12-12T23:40:00+00:00",
-   "count": 0
+   "at": "2026-12-13T23:37:44+00:00",
+   "count": 1
   }
  },
  "items": [
+  {
+   "id": "yt-nlq1JeyKZ0w",
+   "source": "youtube",
+   "title": "All set for the stage ✌️*˚",
+   "date": "2026-12-13T04:00:18+00:00",
+   "url": "https://www.youtube.com/watch?v=nlq1JeyKZ0w",
+   "image": "https://i.ytimg.com/vi/nlq1JeyKZ0w/hqdefault.jpg"
+  },
   {
    "id": "ygjp-2923",
    "source": "yg",
@@ -57,6 +65,14 @@
    "date": "2026-12-11",
    "url": "https://www.allkpop.com/article/2026/12/babymonster-pass-10-million-views-with-2026-mama-stage-most-viewed-for-second-straight-year",
    "summary": "連續第二年成為 MAMA 觀看次數最高的舞台。"
+  },
+  {
+   "id": "news-20261211-mexico-sale",
+   "source": "news",
+   "title": "墨西哥城場 12/11 開放一般售票",
+   "date": "2026-12-11",
+   "url": "https://www.infobae.com/mexico/2026/12/09/babymonster-en-mexico-precios-y-paquetes-vip-para-el-concierto-de-k-pop-en-el-palacio-de-los-deportes/",
+   "summary": "2027/3/11 Palacio de los Deportes，Ticketmaster 開賣，票價 1,141–5,258 披索。"
   },
   {
    "id": "yt-hxn6J9-QOf4",
