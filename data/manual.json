@@ -2,10 +2,18 @@
  "note": "Add Weverse, Instagram or news items here. Each needs id, source (weverse, instagram, yg or news), title, date (YYYY-MM-DD) and an https url.",
  "checked": {
   "ok": true,
-  "at": "2026-12-13T23:37:44+00:00",
+  "at": "2026-12-14T23:37:27+00:00",
   "count": 1
  },
  "items": [
+  {
+   "id": "news-20261214-oceania-return",
+   "source": "news",
+   "title": "結束澳紐巡演，12/14 返回韓國",
+   "date": "2026-12-14",
+   "url": "https://www.starnewskorea.com/music/2026/12/14/2026121420040479666",
+   "summary": "奧克蘭、墨爾本、雪梨三場結束後，成員於 12/14 下午經仁川機場返韓。"
+  },
   {
    "id": "news-20261211-mexico-sale",
    "source": "news",
