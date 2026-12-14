@@ -1,23 +1,39 @@
 {
- "updated": "2026-12-14T01:29:53+00:00",
+ "updated": "2026-12-14T23:37:38+00:00",
  "status": {
   "youtube": {
    "ok": true,
-   "at": "2026-12-14T01:29:53+00:00",
+   "at": "2026-12-14T23:37:38+00:00",
    "count": 15
   },
   "yg": {
    "ok": true,
-   "at": "2026-12-14T01:29:53+00:00",
+   "at": "2026-12-14T23:37:38+00:00",
    "count": 10
   },
   "check": {
    "ok": true,
-   "at": "2026-12-13T23:37:44+00:00",
+   "at": "2026-12-14T23:37:27+00:00",
    "count": 1
   }
  },
  "items": [
+  {
+   "id": "yt-84lEPUZFEfA",
+   "source": "youtube",
+   "title": "BABYMONSTER - 2026 MAMA AWARDS BEHIND",
+   "date": "2026-12-14T09:00:13+00:00",
+   "url": "https://www.youtube.com/watch?v=84lEPUZFEfA",
+   "image": "https://i.ytimg.com/vi/84lEPUZFEfA/hqdefault.jpg"
+  },
+  {
+   "id": "news-20261214-oceania-return",
+   "source": "news",
+   "title": "結束澳紐巡演，12/14 返回韓國",
+   "date": "2026-12-14",
+   "url": "https://www.starnewskorea.com/music/2026/12/14/2026121420040479666",
+   "summary": "奧克蘭、墨爾本、雪梨三場結束後，成員於 12/14 下午經仁川機場返韓。"
+  },
   {
    "id": "yt-nlq1JeyKZ0w",
    "source": "youtube",
