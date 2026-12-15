@@ -1,23 +1,47 @@
 {
- "updated": "2026-12-15T01:30:07+00:00",
+ "updated": "2026-12-15T23:37:30+00:00",
  "status": {
   "youtube": {
    "ok": true,
-   "at": "2026-12-15T01:30:07+00:00",
+   "at": "2026-12-15T23:37:30+00:00",
    "count": 15
   },
   "yg": {
    "ok": true,
-   "at": "2026-12-15T01:30:07+00:00",
+   "at": "2026-12-15T23:37:30+00:00",
    "count": 10
   },
   "check": {
    "ok": true,
-   "at": "2026-12-14T23:37:27+00:00",
+   "at": "2026-12-15T23:37:21+00:00",
    "count": 1
   }
  },
  "items": [
+  {
+   "id": "yt-nfGnbrOa_24",
+   "source": "youtube",
+   "title": "Remember 🤍",
+   "date": "2026-12-15T06:00:02+00:00",
+   "url": "https://www.youtube.com/watch?v=nfGnbrOa_24",
+   "image": "https://i.ytimg.com/vi/nfGnbrOa_24/hqdefault.jpg"
+  },
+  {
+   "id": "ygjp-2938",
+   "source": "yg",
+   "title": "MTVにてBABYMONSTERのMV特集「今年の主役！BEST ARTIST COLLECTIONː BABYMONSTER」のリピート放送が決定！",
+   "date": "2026-12-15T03:00:00+00:00",
+   "url": "https://yg-babymonster-official.jp/news/media/2938/",
+   "summary": "YG 日本官網"
+  },
+  {
+   "id": "news-20261215-saopaulo-added",
+   "source": "news",
+   "title": "聖保羅場完售，加開 2027/3/19 第二場",
+   "date": "2026-12-15",
+   "url": "https://www.tenasia.co.kr/article/2026121500864",
+   "summary": "首場巴西演出 3/18 一週內售罄，加場 12/15 當地時間上午 10 點開賣。"
+  },
   {
    "id": "yt-84lEPUZFEfA",
    "source": "youtube",
