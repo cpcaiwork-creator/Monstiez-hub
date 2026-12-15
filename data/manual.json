@@ -2,10 +2,18 @@
  "note": "Add Weverse, Instagram or news items here. Each needs id, source (weverse, instagram, yg or news), title, date (YYYY-MM-DD) and an https url.",
  "checked": {
   "ok": true,
-  "at": "2026-12-14T23:37:27+00:00",
+  "at": "2026-12-15T23:37:21+00:00",
   "count": 1
  },
  "items": [
+  {
+   "id": "news-20261215-saopaulo-added",
+   "source": "news",
+   "title": "聖保羅場完售，加開 2027/3/19 第二場",
+   "date": "2026-12-15",
+   "url": "https://www.tenasia.co.kr/article/2026121500864",
+   "summary": "首場巴西演出 3/18 一週內售罄，加場 12/15 當地時間上午 10 點開賣。"
+  },
   {
    "id": "news-20261214-oceania-return",
    "source": "news",
