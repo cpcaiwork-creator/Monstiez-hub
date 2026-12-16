@@ -2,10 +2,18 @@
  "note": "Add Weverse, Instagram or news items here. Each needs id, source (weverse, instagram, yg or news), title, date (YYYY-MM-DD) and an https url.",
  "checked": {
   "ok": true,
-  "at": "2026-12-15T23:37:21+00:00",
+  "at": "2026-12-16T23:37:26+00:00",
   "count": 1
  },
  "items": [
+  {
+   "id": "news-20261216-europe-soldout",
+   "source": "news",
+   "title": "聖保羅、布魯塞爾、阿姆斯特丹場全數完售",
+   "date": "2026-12-16",
+   "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025421",
+   "summary": "YG 表示首度造訪的三座城市門票售罄，CHOOM 巡演擴大至 26 城 44 場。"
+  },
   {
    "id": "news-20261215-saopaulo-added",
    "source": "news",
