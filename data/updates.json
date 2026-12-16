@@ -1,23 +1,47 @@
 {
- "updated": "2026-12-16T01:05:09+00:00",
+ "updated": "2026-12-16T23:37:36+00:00",
  "status": {
   "youtube": {
    "ok": true,
-   "at": "2026-12-16T01:05:09+00:00",
+   "at": "2026-12-16T23:37:36+00:00",
    "count": 15
   },
   "yg": {
    "ok": true,
-   "at": "2026-12-16T01:05:09+00:00",
+   "at": "2026-12-16T23:37:36+00:00",
    "count": 10
   },
   "check": {
    "ok": true,
-   "at": "2026-12-15T23:37:21+00:00",
+   "at": "2026-12-16T23:37:26+00:00",
    "count": 1
   }
  },
  "items": [
+  {
+   "id": "yt-h8WcREdQdrc",
+   "source": "youtube",
+   "title": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] SPOT VIDEO #2",
+   "date": "2026-12-16T13:00:02+00:00",
+   "url": "https://www.youtube.com/watch?v=h8WcREdQdrc",
+   "image": "https://i.ytimg.com/vi/h8WcREdQdrc/hqdefault.jpg"
+  },
+  {
+   "id": "ygjp-2942",
+   "source": "yg",
+   "title": "『2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] ENCORE IN JAPAN』MONSTIEZ (JP) 会員による先行抽選受付は本日まで！",
+   "date": "2026-12-16T03:00:00+00:00",
+   "url": "https://yg-babymonster-official.jp/news/live-event/2942/",
+   "summary": "YG 日本官網"
+  },
+  {
+   "id": "news-20261216-europe-soldout",
+   "source": "news",
+   "title": "聖保羅、布魯塞爾、阿姆斯特丹場全數完售",
+   "date": "2026-12-16",
+   "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025421",
+   "summary": "YG 表示首度造訪的三座城市門票售罄，CHOOM 巡演擴大至 26 城 44 場。"
+  },
   {
    "id": "yt-nfGnbrOa_24",
    "source": "youtube",
