@@ -1,23 +1,39 @@
 {
- "updated": "2026-12-17T00:51:33+00:00",
+ "updated": "2026-12-17T23:37:37+00:00",
  "status": {
   "youtube": {
    "ok": true,
-   "at": "2026-12-17T00:51:33+00:00",
+   "at": "2026-12-17T23:37:37+00:00",
    "count": 15
   },
   "yg": {
    "ok": true,
-   "at": "2026-12-17T00:51:33+00:00",
+   "at": "2026-12-17T23:37:37+00:00",
    "count": 10
   },
   "check": {
    "ok": true,
-   "at": "2026-12-16T23:37:26+00:00",
+   "at": "2026-12-17T23:37:28+00:00",
    "count": 1
   }
  },
  "items": [
+  {
+   "id": "yt-_jJreY3Pl1Q",
+   "source": "youtube",
+   "title": "AHYEON’s mini-log .•♥",
+   "date": "2026-12-17T06:00:22+00:00",
+   "url": "https://www.youtube.com/watch?v=_jJreY3Pl1Q",
+   "image": "https://i.ytimg.com/vi/_jJreY3Pl1Q/hqdefault.jpg"
+  },
+  {
+   "id": "news-20261217-saopaulo2-soldout",
+   "source": "news",
+   "title": "聖保羅加開第二場（3/19）也全數完售",
+   "date": "2026-12-17",
+   "url": "https://www.newspim.com/news/view/20261217000306",
+   "summary": "YG 表示加場開賣即售罄，聖保羅兩場、布魯塞爾、阿姆斯特丹皆已完售。"
+  },
   {
    "id": "yt-h8WcREdQdrc",
    "source": "youtube",
