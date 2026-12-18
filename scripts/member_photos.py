@@ -4,7 +4,7 @@ Saves a small copy to img/members/<id>.jpg and the photo credits to
 data/members.json. Only Creative Commons / public domain photos are used,
 and the credit (author + license + link) is shown on the site.
 """
-import json, re, sys, urllib.parse, urllib.request
+import json, re, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -19,8 +19,20 @@ OK_LICENSE = re.compile(r"^(CC BY|CC0|Public domain|PD)", re.I)
 def api(**params):
     params.update(format="json", formatversion="2")
     url = API + "?" + urllib.parse.urlencode(params)
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
-        data = json.load(r)
+    for attempt in range(5):
+        time.sleep(1.5)
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
+                data = json.load(r)
+        except urllib.error.HTTPError as err:
+            if err.code == 429:
+                time.sleep(10 * (attempt + 1))
+                continue
+            raise
+        if "too-busy" in json.dumps(data.get("error", {})):
+            time.sleep(10 * (attempt + 1))
+            continue
+        break
     if "query" not in data:
         raise RuntimeError(json.dumps(data)[:300])
     return data
@@ -30,21 +42,57 @@ def strip(html):
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", html or "")).strip()
 
 
+def cat_members(cat, kind):
+    out, cont = [], {}
+    while True:
+        res = api(action="query", list="categorymembers", cmtitle=cat, cmtype=kind,
+                  cmlimit=500, **cont)
+        out += [m["title"] for m in res["query"]["categorymembers"]]
+        if "continue" not in res:
+            return out
+        cont = {"cmcontinue": res["continue"]["cmcontinue"]}
+
+
+_ALL = None
+
+
+def all_files():
+    """Every image in Category:Babymonster and its subcategories (2 levels)."""
+    global _ALL
+    if _ALL is None:
+        files, cats, seen = {}, ["Category:Babymonster"], set()
+        for depth in range(3):
+            nxt = []
+            for c in cats:
+                if c in seen:
+                    continue
+                seen.add(c)
+                for f in cat_members(c, "file"):
+                    files.setdefault(f, set()).add(c)
+                if depth < 2:
+                    nxt += cat_members(c, "subcat")
+            cats = nxt
+        _ALL = files
+        print(f"found {len(files)} files in {len(seen)} categories")
+    return _ALL
+
+
 def candidates(name):
-    seen = []
-    for q in (f'intitle:"{name}" Babymonster', f'"{name}" Babymonster', f'"{name}" BABYMONSTER'):
-        res = api(action="query", list="search", srsearch=q, srnamespace=6, srlimit=30)
-        for hit in res["query"].get("search", []):
-            t = hit["title"]
-            if t not in seen and re.search(r"\.(jpe?g|png|webp)$", t, re.I):
-                seen.append(t)
-    return seen
+    out = []
+    for f, cats in all_files().items():
+        if not re.search(r"\.(jpe?g|png|webp)$", f, re.I):
+            continue
+        in_cat = any(name.lower() in c.lower() for c in cats)
+        if in_cat or name.lower() in f.lower():
+            out.append((f, in_cat))
+    return out
 
 
-def score(title, name):
+def score(item, name):
+    title, in_cat = item
     t = title.lower()
     s = 0
-    if name.lower() in t:
+    if name.lower() in t or in_cat:
         s += 10
     s -= 6 * sum(1 for o in OTHERS if o != name and o.lower() in t)  # group shots
     if "babymonster" in t.replace(" ", ""):
@@ -53,10 +101,11 @@ def score(title, name):
 
 
 def pick(name):
-    titles = sorted(candidates(name), key=lambda t: -score(t, name))
-    for title in titles[:12]:
-        if score(title, name) < 10:
+    items = sorted(candidates(name), key=lambda t: -score(t, name))
+    for item in items[:12]:
+        if score(item, name) < 10:
             break
+        title = item[0]
         info = api(action="query", titles=title, prop="imageinfo",
                    iiprop="url|extmetadata|size", iiurlwidth=480)["query"]["pages"][0]
         ii = (info.get("imageinfo") or [None])[0]
