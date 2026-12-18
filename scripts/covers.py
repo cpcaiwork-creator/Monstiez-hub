@@ -41,6 +41,7 @@ def search(title):
 def main():
     out = ROOT / "data" / "covers.json"
     covers = json.loads(out.read_text()) if out.exists() else {}
+    (ROOT / "img" / "covers").mkdir(parents=True, exist_ok=True)
     for rid, title in RELEASES.items():
         path = f"img/covers/{rid}.jpg"
         if rid in covers and (ROOT / path).exists():
