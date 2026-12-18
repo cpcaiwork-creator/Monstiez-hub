@@ -91,7 +91,8 @@ section>.head:first-child{margin-top:0}
 .card .acts{display:flex;gap:6px;margin-top:auto;padding-top:8px}
 .mem{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px;margin-top:20px}
 .m{border:1px solid var(--ink);background:var(--deep);text-align:left;padding:0;display:flex;flex-direction:column}
-.m .ph{height:120px;position:relative;overflow:hidden;border-bottom:1px solid var(--ink);width:100%}
+.m .ph{height:180px;position:relative;overflow:hidden;border-bottom:1px solid var(--ink);width:100%}
+.m .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
 .m .ph b{position:absolute;left:10px;bottom:-26px;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:120px;line-height:1;color:rgba(255,255,255,.9)}
 .m .ph small{position:absolute;right:10px;top:10px;background:#121212;color:#fff;font-size:11px;font-weight:700;padding:3px 7px}
 .m .bd{padding:12px}
@@ -203,6 +204,7 @@ nav a.on b{color:var(--wine)}
 <section id="members">
   <div class="head"><h2 class="disp">成員</h2><p>點一下選你的本命</p></div>
   <div class="mem" id="mems"></div>
+  <p class="src" id="credits"></p>
 </section>
 
 <section id="mine">
@@ -304,6 +306,8 @@ const MEM=[
 ];
 
 const KEY="bm-tracker-v1";
+let PH={};
+fetch("data/members.json",{cache:"no-store"}).then(r=>r.ok?r.json():{}).then(j=>{if(j&&typeof j==="object"){PH=j;renderMembers()}}).catch(()=>{});
 const blank=()=>({going:{},went:{},heard:{},star:{},bias:"",mine:[],notes:""});
 let S=blank();
 try{const r=localStorage.getItem(KEY);if(r)S=Object.assign(blank(),JSON.parse(r))}catch(e){}
@@ -389,7 +393,9 @@ function renderMusic(){
 }
 
 function renderMembers(){
-  $("mems").innerHTML=MEM.map(m=>{const b=nextBday(m);return '<button class="m'+(S.bias===m.id?" bias":"")+'" data-bias="'+m.id+'"><div class="ph" style="background:'+m.c+'"><b>'+m.n[0]+'</b><small>'+esc(m.k)+'</small></div><div class="bd"><h3>'+esc(m.n)+'</h3><p>'+m.b.replace(/-/g,".")+'</p><div class="cd">'+(b.in===0?"今天生日！":"生日倒數 "+b.in+" 天")+'</div></div></button>'}).join("");
+  $("mems").innerHTML=MEM.map(m=>{const b=nextBday(m);return '<button class="m'+(S.bias===m.id?" bias":"")+'" data-bias="'+m.id+'"><div class="ph" style="background:'+m.c+'">'+(PH[m.id]?'<img src="'+esc(PH[m.id].img)+'" alt="'+esc(m.n)+'" loading="lazy" onerror="this.remove()">':'<b>'+m.n[0]+'</b>')+'<small>'+esc(m.k)+'</small></div><div class="bd"><h3>'+esc(m.n)+'</h3><p>'+m.b.replace(/-/g,".")+'</p><div class="cd">'+(b.in===0?"今天生日！":"生日倒數 "+b.in+" 天")+'</div></div></button>'}).join("");
+  const cr=MEM.filter(m=>PH[m.id]).map(m=>{const p=PH[m.id];return esc(m.n)+'：<a href="'+esc(/^https:\/\//.test(p.source||"")?p.source:"#")+'">'+esc(p.author)+'</a>（'+esc(p.license)+'）'}).join("、");
+  $("credits").innerHTML=cr?"照片來源 Wikimedia Commons："+cr:"";
 }
 
 function renderMine(){
