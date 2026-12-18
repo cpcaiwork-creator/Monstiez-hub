@@ -1,0 +1,12 @@
+{
+ "note": "Design of the ticket on the home page. Change it when a new album, single or tour starts. Keep it simple: one big word or letter, plain colours, no photos.",
+ "name": "CHOOM",
+ "stub": "CHOOM 2026—27",
+ "glyph": "춤",
+ "glyph_font": "serif",
+ "art": "#d9d5cc",
+ "glyph_color": "#121212",
+ "band": "#ee4c82",
+ "circle": "#d9ff4f",
+ "since": "2026-05-04"
+}
