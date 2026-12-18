@@ -11,14 +11,15 @@
   "author": "Asalover2004",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Adidas_Orchard_Ignition_Event_X_Babymonster_-_Ruka_30082026.jpg",
-  "file": "File:Adidas Orchard Ignition Event X Babymonster - Ruka 30082026.jpg"
+  "file": "File:Adidas Orchard Ignition Event X Babymonster - Ruka 30082026.jpg",
+  "manual": true
  },
  "pharita": {
   "img": "img/members/pharita.jpg",
-  "author": "Asalover2004",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Adidas_Orchard_Ignition_Event_X_Babymonster_-_Pharita_30082026.jpg",
-  "file": "File:Adidas Orchard Ignition Event X Babymonster - Pharita 30082026.jpg"
+  "author": "YG Entertainment",
+  "license": "官方照片",
+  "source": "",
+  "manual": true
  },
  "asa": {
   "img": "img/members/asa.jpg",
