@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-18T13:24:57+00:00",
+ "updated": "2026-12-18T23:37:52+00:00",
  "status": {
   "youtube": {
    "ok": true,
-   "at": "2026-12-18T13:24:57+00:00",
+   "at": "2026-12-18T23:37:52+00:00",
    "count": 15
   },
   "yg": {
    "ok": true,
-   "at": "2026-12-18T13:24:57+00:00",
+   "at": "2026-12-18T23:37:52+00:00",
    "count": 10
   },
   "check": {
    "ok": true,
-   "at": "2026-12-17T23:37:28+00:00",
+   "at": "2026-12-18T23:37:31+00:00",
    "count": 1
   }
  },
@@ -57,6 +57,14 @@
    "date": "2026-12-16",
    "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025421",
    "summary": "YG 表示首度造訪的三座城市門票售罄，CHOOM 巡演擴大至 26 城 44 場。"
+  },
+  {
+   "id": "news-20261216-gayo-daejeon",
+   "source": "news",
+   "title": "12/25 將出演 SBS 歌謠大戰",
+   "date": "2026-12-16",
+   "url": "https://www.tenasia.co.kr/article/2026121637914",
+   "summary": "澳紐巡演圓滿落幕，接下來是歌謠大戰、1/8–10 香港場與 4 月 Coachella。"
   },
   {
    "id": "yt-nfGnbrOa_24",
