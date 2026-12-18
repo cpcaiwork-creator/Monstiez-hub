@@ -20,7 +20,10 @@ def api(**params):
     params.update(format="json", formatversion="2")
     url = API + "?" + urllib.parse.urlencode(params)
     with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
-        return json.load(r)
+        data = json.load(r)
+    if "query" not in data:
+        raise RuntimeError(json.dumps(data)[:300])
+    return data
 
 
 def strip(html):
@@ -31,7 +34,7 @@ def candidates(name):
     seen = []
     for q in (f'intitle:"{name}" Babymonster', f'"{name}" Babymonster', f'"{name}" BABYMONSTER'):
         res = api(action="query", list="search", srsearch=q, srnamespace=6, srlimit=30)
-        for hit in res["query"]["search"]:
+        for hit in res["query"].get("search", []):
             t = hit["title"]
             if t not in seen and re.search(r"\.(jpe?g|png|webp)$", t, re.I):
                 seen.append(t)
