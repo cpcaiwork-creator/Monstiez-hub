@@ -126,6 +126,9 @@ def main():
     old = json.loads(out.read_text()) if out.exists() else {}
     credits = dict(old)
     for mid, name in MEMBERS.items():
+        if credits.get(mid, {}).get("manual"):
+            print(f"{name}: keeping the photo chosen by the site owner")
+            continue
         try:
             p = pick(name)
         except Exception as err:

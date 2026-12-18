@@ -394,8 +394,8 @@ function renderMusic(){
 
 function renderMembers(){
   $("mems").innerHTML=MEM.map(m=>{const b=nextBday(m);return '<button class="m'+(S.bias===m.id?" bias":"")+'" data-bias="'+m.id+'"><div class="ph" style="background:'+m.c+'">'+(PH[m.id]?'<img src="'+esc(PH[m.id].img)+'" alt="'+esc(m.n)+'" loading="lazy" style="object-position:'+(m.x||"50%")+' 15%" onerror="this.remove()">':'<b>'+m.n[0]+'</b>')+'<small>'+esc(m.k)+'</small></div><div class="bd"><h3>'+esc(m.n)+'</h3><p>'+m.b.replace(/-/g,".")+'</p><div class="cd">'+(b.in===0?"今天生日！":"生日倒數 "+b.in+" 天")+'</div></div></button>'}).join("");
-  const cr=MEM.filter(m=>PH[m.id]).map(m=>{const p=PH[m.id];return esc(m.n)+'：<a href="'+esc(/^https:\/\//.test(p.source||"")?p.source:"#")+'">'+esc(p.author)+'</a>（'+esc(p.license)+'）'}).join("、");
-  $("credits").innerHTML=cr?"照片來源 Wikimedia Commons："+cr:"";
+  const cr=MEM.filter(m=>PH[m.id]).map(m=>{const p=PH[m.id];return esc(m.n)+'：'+(/^https:\/\//.test(p.source||"")?'<a href="'+esc(p.source)+'">'+esc(p.author)+'</a>':esc(p.author))+'（'+esc(p.license)+'）'}).join("、");
+  $("credits").innerHTML=cr?"照片來源："+cr:"";
 }
 
 function renderMine(){
