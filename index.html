@@ -93,6 +93,9 @@ section>.head:first-child{margin-top:0}
 .card h3{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:28px;line-height:1.05;overflow-wrap:anywhere}
 .card p{margin:0;color:var(--mute);font-size:13px}
 .card .acts{display:flex;gap:6px;margin-top:auto;padding-top:8px}
+.card[data-yt]{cursor:pointer}.card[data-yt]:hover h3{color:var(--wine)}
+.card .cv .play{position:absolute;right:12px;bottom:12px;z-index:2;width:44px;height:44px;border-radius:50%;background:#fff;color:#121212;border:1px solid #121212;display:grid;place-items:center;font-style:normal;font-size:16px;box-shadow:3px 3px 0 var(--wine)}
+.card .ytl{font-size:12px;font-weight:700;color:var(--wine)}
 .mem{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px;margin-top:20px}
 .m{border:1px solid var(--ink);background:var(--deep);text-align:left;padding:0;display:flex;flex-direction:column}
 .m .ph{height:180px;position:relative;overflow:hidden;border-bottom:1px solid var(--ink);width:100%}
@@ -295,7 +298,7 @@ const REL=[
  {id:"r-hotsauce",d:"2025-07-01",n:"HOT SAUCE",k:"數位單曲"},
  {id:"r-drip",d:"2024-11-01",n:"DRIP",k:"第一張正規專輯"},
  {id:"r-forever",d:"2024-07-01",n:"FOREVER",k:"數位單曲"},
- {id:"r-sheesh",d:"2024-04-01",n:"BABYMONS7ER",k:"第一張迷你專輯",x:"主打歌 SHEESH"},
+ {id:"r-sheesh",song:"SHEESH",d:"2024-04-01",n:"BABYMONS7ER",k:"第一張迷你專輯",x:"主打歌 SHEESH"},
  {id:"r-batterup",d:"2023-11-27",n:"BATTER UP",k:"出道單曲"}
 ];
 
@@ -313,6 +316,7 @@ const KEY="bm-tracker-v1";
 let PH={},CV={},TH={stub:"CHOOM 2026—27",glyph:"춤",glyph_font:"serif",art:"",glyph_color:"",band:"",circle:""};
 const okc=c=>/^#[0-9a-fA-F]{3,8}$/.test(c||"")?c:"";
 fetch("data/theme.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&typeof j==="object"){TH=Object.assign(TH,j);renderHome()}}).catch(()=>{});
+let LK={};fetch("data/links.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&typeof j==="object"){LK=j;renderMusic()}}).catch(()=>{});
 fetch("data/covers.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&typeof j==="object"){CV=j;renderMusic()}}).catch(()=>{});
 fetch("data/members.json",{cache:"no-store"}).then(r=>r.ok?r.json():{}).then(j=>{if(j&&typeof j==="object"){PH=j;renderMembers()}}).catch(()=>{});
 const blank=()=>({going:{},went:{},heard:{},star:{},bias:"",mine:[],notes:""});
@@ -394,9 +398,10 @@ function renderTour(){
     '<a class="sq" href="'+esc(t.info)+'">公告 ↗</a></div></article>'}).join(""):'<p class="empty">還沒有標記的場次。點「我會去」或「我去過」。</p>';
 }
 
+const ytURL=r=>r.tba?"https://www.youtube.com/@BABYMONSTER":(LK[r.id]&&/^https:\/\/www\.youtube\.com\//.test(LK[r.id].url)?LK[r.id].url:"https://www.youtube.com/results?search_query="+encodeURIComponent("BABYMONSTER "+(r.song||r.n)+" M/V"));
 function renderMusic(){
-  $("rel").innerHTML=REL.map((r,i)=>'<div class="card a'+(i%4)+'"><div class="top"><span>'+esc(r.k)+'</span><span>'+(r.tba?"TBA":r.d.replace(/-/g,"."))+'</span></div><div class="cv">'+(CV[r.id]?'<img src="'+esc(CV[r.id])+'" alt="'+esc(r.n)+' 封面" loading="lazy" onerror="this.remove()">':'<strong>'+esc(r.n[0])+'</strong>')+'<small>'+(r.tba?"COMING":r.d.slice(0,4))+'</small></div><div class="bd"><h3>'+esc(r.n)+'</h3>'+(r.x?'<p>'+esc(r.x)+'</p>':"")+
-   (r.tba?"":'<div class="acts"><button class="sq'+(S.heard[r.id]?" on":"")+'" data-heard="'+r.id+'">'+(S.heard[r.id]?"✓ 聽過":"聽過")+'</button><button class="sq'+(S.star[r.id]?" on":"")+'" data-star="'+r.id+'" aria-label="最愛">'+(S.star[r.id]?"♥":"♡")+'</button></div>')+'</div></div>').join("");
+  $("rel").innerHTML=REL.map((r,i)=>'<div class="card a'+(i%4)+'" data-yt="'+esc(ytURL(r))+'" role="link" tabindex="0" title="在 YouTube 看"><div class="top"><span>'+esc(r.k)+'</span><span>'+(r.tba?"TBA":r.d.replace(/-/g,"."))+'</span></div><div class="cv">'+(CV[r.id]?'<img src="'+esc(CV[r.id])+'" alt="'+esc(r.n)+' 封面" loading="lazy" onerror="this.remove()">':'<strong>'+esc(r.n[0])+'</strong>')+'<small>'+(r.tba?"COMING":r.d.slice(0,4))+'</small><i class="play" aria-hidden="true">▶</i></div><div class="bd"><h3>'+esc(r.n)+'</h3>'+(r.x?'<p>'+esc(r.x)+'</p>':"")+
+   (r.tba?"":'<div class="acts"><button class="sq'+(S.heard[r.id]?" on":"")+'" data-heard="'+r.id+'">'+(S.heard[r.id]?"✓ 聽過":"聽過")+'</button><button class="sq'+(S.star[r.id]?" on":"")+'" data-star="'+r.id+'" aria-label="最愛">'+(S.star[r.id]?"♥":"♡")+'</button></div>')+'<span class="ytl">▶ '+(r.tba?"YouTube 頻道":"YouTube 看 MV")+'</span></div></div>').join("");
 }
 
 function renderMembers(){
@@ -413,8 +418,11 @@ function renderMine(){
 
 function renderAll(){renderHome();renderTour();renderMusic();renderMembers();renderMine()}
 
+function openYT(c){window.open(c.dataset.yt,"_blank","noopener")}
+document.addEventListener("keydown",e=>{const c=e.target.closest&&e.target.closest(".card[data-yt]");if(c&&e.target===c&&e.key==="Enter")openYT(c)});
 document.addEventListener("click",e=>{
-  const b=e.target.closest("button");if(!b)return;
+  const b=e.target.closest("button");
+  if(!b){const c=e.target.closest(".card[data-yt]");if(c&&!e.target.closest("a"))openYT(c);return}
   const d=b.dataset;
   const tog=(k,id,msg)=>{S[k][id]=!S[k][id];save();renderAll();if(S[k][id]&&msg)toast(msg)};
   if(d.going)tog("going",d.going,"已加入我的場次");
