@@ -148,8 +148,8 @@ textarea{min-height:120px;resize:vertical}
 .toast[hidden]{display:none}
 .card[data-album]{cursor:pointer}.card[data-album]:hover h3{color:var(--wine)}.card .cv .play.alb{font-size:20px}
 body.noscroll{overflow:hidden}
-.album{position:fixed;inset:0;z-index:30;overflow-y:auto;background:#fafaf8;padding:0 16px 40px;color:#121212}
-.abar{position:sticky;top:0;z-index:3;display:grid;grid-template-columns:44px 1fr 44px;align-items:center;background:#fafaf8;border-bottom:1.5px solid #121212;margin:0 -16px;padding:10px 12px}
+.album{position:fixed;inset:0;z-index:30;overflow-y:auto;background-color:var(--paper);background-image:radial-gradient(var(--dot) .7px,transparent .7px);background-size:5px 5px;padding:0 16px 40px;color:#121212}
+.abar{position:sticky;top:0;z-index:3;display:grid;grid-template-columns:44px 1fr 44px;align-items:center;background:var(--paper);border-bottom:1.5px solid #121212;margin:0 -16px;padding:10px 12px}
 .abar .back{background:none;border:0;font-size:28px;line-height:1;cursor:pointer;color:#121212}
 .abar span{text-align:center;font:400 22px Anton,Impact,sans-serif;letter-spacing:.3em}
 .ahd{display:flex;gap:16px;align-items:center;margin:22px 0 22px}
@@ -161,9 +161,9 @@ body.noscroll{overflow:hidden}
 .ainf p{margin:0;font:400 12px Anton,"Noto Sans TC",sans-serif;letter-spacing:.14em;color:#8a8a8a}
 .aheart{margin-top:12px;width:42px;height:42px;border-radius:50%;border:1.5px solid #121212;background:none;font-size:20px;cursor:pointer;color:#121212}.aheart.on{background:#121212;color:#fff}
 .tl{border-top:2px solid #121212;margin-top:6px}
-.tlh{display:flex;justify-content:space-between;padding:12px 2px;font:400 12px Anton,Impact,sans-serif;letter-spacing:.3em;color:#8a8a8a;border-bottom:1px solid #d9d9d9}
-.tr{display:flex;align-items:center;gap:14px;padding:16px 2px;border-bottom:1px solid #e2e2e2;text-decoration:none;color:#121212}
-.tr:active,.tr:hover{background:#f0efea}
+.tlh{display:flex;justify-content:space-between;padding:12px 2px;font:400 12px Anton,Impact,sans-serif;letter-spacing:.3em;color:#8a8a8a;border-bottom:1px solid rgba(18,18,18,.18)}
+.tr{display:flex;align-items:center;gap:14px;padding:16px 2px;border-bottom:1px solid rgba(18,18,18,.14);text-decoration:none;color:#121212}
+.tr:active,.tr:hover{background:rgba(18,18,18,.05)}
 .tr b{flex:0 0 30px;font:400 18px Anton,Impact,sans-serif;color:#b0b0b0}
 .tr span{flex:1;min-width:0;font:400 20px/1.15 Anton,"Noto Sans TC",Impact,sans-serif;text-transform:uppercase;letter-spacing:.02em}
 .tr em{font:400 10px Anton,Impact,sans-serif;font-style:normal;letter-spacing:.15em;background:#121212;color:#fff;padding:3px 6px}
@@ -337,7 +337,7 @@ const MEM=[
  {id:"chiquita",n:"CHIQUITA",b:"2009-02-17",k:"泰國",c:"#d4568a"}
 ];
 
-const APP_VERSION="v13",APP_DATE="2026.12.19"; // bump together with VERSION in sw.js
+const APP_VERSION="v14",APP_DATE="2026.12.19"; // bump together with VERSION in sw.js
 const KEY="bm-tracker-v1";
 let PH={},CV={},TH={stub:"CHOOM 2026—27",glyph:"춤",glyph_font:"serif",art:"",glyph_color:"",band:"",circle:""};
 const okc=c=>/^#[0-9a-fA-F]{3,8}$/.test(c||"")?c:"";
