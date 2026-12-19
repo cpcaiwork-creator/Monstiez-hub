@@ -146,6 +146,7 @@ textarea{min-height:120px;resize:vertical}
 .uc p{margin:6px 0 0;font-size:13px;color:var(--mute)}
 .toast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%);background:#121212;color:#fff;padding:12px 18px;font-size:14px;box-shadow:5px 5px 0 var(--pink);z-index:20;max-width:90vw}
 .toast[hidden]{display:none}
+.ver{margin:28px 0 8px;text-align:center;font-size:12px;letter-spacing:.06em;color:var(--mute)}.ver b{color:var(--wine)}
 nav{position:fixed;left:0;right:0;bottom:0;background:var(--paper);border-top:2px solid var(--ink);z-index:10;padding-bottom:env(safe-area-inset-bottom)}
 nav div{max-width:880px;margin:0 auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
 nav a{text-decoration:none;text-align:center;padding:9px 2px 10px;font-size:13px;font-weight:900;min-height:56px;color:var(--mute)}
@@ -193,6 +194,7 @@ nav a.on b{color:var(--wine)}
     <a href="https://www.youtube.com/@BABYMONSTER"><span>YOUTUBE</span><b>官方影片與直播 ↗</b></a>
     <a href="https://www.instagram.com/babymonster_ygofficial/"><span>INSTAGRAM</span><b>官方 IG ↗</b></a>
   </div>
+<p class="ver" id="ver"></p>
 </section>
 
 <section id="tour">
@@ -312,6 +314,7 @@ const MEM=[
  {id:"chiquita",n:"CHIQUITA",b:"2009-02-17",k:"泰國",c:"#d4568a"}
 ];
 
+const APP_VERSION="v8",APP_DATE="2026.12.19"; // bump together with VERSION in sw.js
 const KEY="bm-tracker-v1";
 let PH={},CV={},TH={stub:"CHOOM 2026—27",glyph:"춤",glyph_font:"serif",art:"",glyph_color:"",band:"",circle:""};
 const okc=c=>/^#[0-9a-fA-F]{3,8}$/.test(c||"")?c:"";
@@ -416,6 +419,7 @@ function renderMine(){
   if(document.activeElement!==$("notes"))$("notes").value=S.notes||"";
 }
 
+document.getElementById("ver").innerHTML="MONSTIEZ HUB · 版本 <b>"+APP_VERSION+"</b> · "+APP_DATE;
 function renderAll(){renderHome();renderTour();renderMusic();renderMembers();renderMine()}
 
 function openYT(c){window.open(c.dataset.yt,"_blank","noopener")}

@@ -1,7 +1,7 @@
 // Lets MONSTIEZ HUB install as an app and open without internet.
 // The page and the daily news are fetched fresh when online (so daily updates show),
 // and the saved copy is used only when offline.
-const VERSION = 'mh-v7';
+const VERSION = 'mh-v8';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'data/updates.json',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-192.png',
   'icons/maskable-512.png', 'icons/apple-touch-icon.png'];
