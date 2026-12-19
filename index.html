@@ -10,7 +10,7 @@
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Rubik+Wet+Paint&family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--paper:light-dark(#f4f0e8,#171415);--deep:light-dark(#fffaf1,#221d1f);--ink:light-dark(#121212,#f4f0e8);--mute:light-dark(#6b665f,#aaa49b);--line:light-dark(rgba(18,18,18,.22),rgba(244,240,232,.2));--wine:light-dark(#8d1730,#c0284a);--pink:#ee4c82;--acid:#d9ff4f;--dot:light-dark(rgba(18,18,18,.05),rgba(244,240,232,.04))}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -31,6 +31,8 @@ header{display:flex;align-items:center;justify-content:space-between;border-top:
 section{display:none;padding-top:26px}section.on{display:block}
 .hero h1{font-size:clamp(44px,12vw,84px);line-height:.95}
 .hero h1 em{color:var(--wine);font-style:normal}
+.hero h1.sheesh{font-size:clamp(48px,13vw,96px);line-height:.95}
+.hero h1.sheesh em{display:inline-block;font-family:"Rubik Wet Paint",Anton,Impact,sans-serif;color:#d1121f;font-size:1.08em;letter-spacing:.01em;transform:rotate(-2deg);margin-top:4px}
 .lead{margin:14px 0 26px;max-width:560px}
 .ticket{background:var(--deep);border:1.5px solid var(--ink);box-shadow:12px 12px 0 var(--wine);transform:rotate(1deg);margin:6px 10px 34px 0}
 .stub{height:36px;border-bottom:1px dashed var(--ink);padding:0 14px;display:flex;align-items:center;justify-content:space-between;font-size:12px;font-weight:700;letter-spacing:.06em}
@@ -157,7 +159,7 @@ nav a.on b{color:var(--wine)}
 
 <section id="home">
   <div class="hero">
-    <h1 class="disp">追上每一個<br><em>MONSTER</em> MOMENT.</h1>
+    <h1 class="disp sheesh">BABY I'M A<br><em>MONSTER</em></h1>
     <p class="lead">巡演、新歌、成員生日和你自己的行程，一個地方全部記下來。</p>
   </div>
   <article class="ticket" id="ticket"></article>
