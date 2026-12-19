@@ -156,19 +156,21 @@ body.noscroll{overflow:hidden}
 .ahd .acv{flex:0 0 112px;height:112px;border:1px solid var(--ink);box-shadow:6px 6px 0 var(--wine);background:var(--wine);color:#fff;display:grid;place-items:center;overflow:hidden}
 .ahd .acv img{width:100%;height:100%;object-fit:cover}.ahd .acv strong{font:400 60px Georgia,serif}
 .ahd small{font-size:12px;font-weight:700;color:var(--mute)}.ahd h2{font-size:40px;line-height:1;margin:4px 0 6px;overflow-wrap:anywhere}.ahd p{margin:0;font-size:13px;color:var(--mute)}
-.shelf{display:flex;flex-wrap:wrap;align-items:flex-end;gap:0 5px;padding:0 10px;background:repeating-linear-gradient(to bottom,transparent 0 252px,#5b3a24 252px 266px,rgba(18,18,18,.18) 266px 272px);border-left:8px solid #5b3a24;border-right:8px solid #5b3a24}
-.bk{height:272px;width:54px;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:20px;text-decoration:none;color:inherit;box-sizing:border-box;background:none;transition:transform .15s}
-.bk::before{content:none}
-.bk b,.bk span,.bk em{display:block}
-.bk{position:relative}
-.bk>*{position:relative;z-index:1}
-.bk::after{content:"";position:absolute;left:0;right:0;bottom:20px;height:var(--h);background:var(--c);border:1.5px solid #121212;box-shadow:inset 5px 0 0 rgba(255,255,255,.18),inset -5px 0 0 rgba(0,0,0,.18)}
-.bk b{position:absolute;bottom:calc(var(--h) - 12px);left:50%;transform:translateX(-50%);width:28px;height:28px;border-radius:50%;background:#fff;color:#121212;border:1.5px solid #121212;display:grid;place-items:center;font:400 14px Anton,Impact,sans-serif}
-.bk span{position:absolute;bottom:42px;left:0;right:0;margin:auto;max-height:calc(var(--h) - 76px);overflow:hidden;writing-mode:vertical-rl;font:400 19px/1 Anton,"Noto Sans TC",sans-serif;letter-spacing:.04em;white-space:nowrap;text-overflow:ellipsis}
-.bk span.lg{white-space:normal;font-size:15px;line-height:1.1;text-overflow:clip}
-.bk em{position:absolute;bottom:26px;left:0;right:0;text-align:center;font:700 9px "Noto Sans TC",sans-serif;font-style:normal;letter-spacing:.05em}
-.bk:hover,.bk:focus-visible{transform:translateY(-10px)}
-.bk.mv::after{border-top:6px solid #121212}
+.stage{background:#121212;background-image:radial-gradient(ellipse at 50% -10%,rgba(238,76,130,.45),transparent 60%),radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);background-size:auto,7px 7px;border:2px solid #121212;box-shadow:8px 8px 0 var(--wine);padding:14px 12px 10px;color:#fff}
+.stg{display:flex;align-items:baseline;gap:10px;margin:0 2px 14px;border-bottom:1px dashed rgba(255,255,255,.35);padding-bottom:10px}
+.stg b{font:400 34px/1 "Rubik Wet Paint",Anton,sans-serif;color:#d1121f;transform:rotate(-3deg);text-shadow:2px 2px 0 rgba(0,0,0,.6)}
+.stg span{font:400 14px Anton,Impact,sans-serif;letter-spacing:.14em;color:#d9ff4f;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.stf{margin-top:8px;font:400 11px Anton,Impact,sans-serif;letter-spacing:.3em;color:rgba(255,255,255,.45);text-align:center}
+.shelf{display:flex;flex-wrap:wrap;align-items:flex-end;gap:0 6px;padding:0 6px;background:repeating-linear-gradient(to bottom,transparent 0 252px,#d9ff4f 252px 255px,#2b2b2b 255px 266px,rgba(0,0,0,.6) 266px 272px)}
+.bk{position:relative;height:272px;width:52px;display:block;text-decoration:none;transition:transform .15s}
+.bk>*{position:absolute;z-index:1}
+.bk::after{content:"";position:absolute;left:0;right:0;bottom:17px;height:var(--h);background:var(--c,#8d1730);border:2px solid #000;outline:1px solid rgba(255,255,255,.28);background-image:linear-gradient(to bottom,transparent 14px,rgba(0,0,0,.35) 14px 17px,transparent 17px calc(100% - 17px),rgba(0,0,0,.35) calc(100% - 17px) calc(100% - 14px),transparent calc(100% - 14px)),linear-gradient(to right,rgba(255,255,255,.22) 0 4px,transparent 4px calc(100% - 5px),rgba(0,0,0,.3) calc(100% - 5px))}
+.bk b{bottom:calc(17px + var(--h) - 46px);left:6px;background:#121212;color:#d9ff4f;padding:2px 4px;font:400 13px/1.1 Anton,Impact,sans-serif;letter-spacing:.04em}
+.bk span{bottom:40px;left:0;right:0;margin:auto;max-height:calc(var(--h) - 92px);overflow:hidden;writing-mode:vertical-rl;font:400 20px/1 Anton,"Noto Sans TC",sans-serif;letter-spacing:.05em;white-space:nowrap;text-overflow:ellipsis;text-transform:uppercase;width:max-content}
+.bk span.lg{white-space:normal;font-size:15px;line-height:1.1;text-overflow:clip;width:auto}
+.bk em{bottom:calc(17px + var(--h) - 26px);right:-14px;z-index:2;width:34px;height:34px;border-radius:50%;background:#d1121f;color:#fff;border:2px solid #121212;display:grid;place-items:center;font:400 13px "Rubik Wet Paint",Anton,sans-serif;font-style:normal;transform:rotate(-14deg);box-shadow:2px 2px 0 rgba(0,0,0,.5)}
+.bk.lean{transform:rotate(8deg);transform-origin:100% 255px;margin-left:2px}
+.bk:hover,.bk:focus-visible{transform:translateY(-10px)}.bk.lean:hover{transform:rotate(8deg) translateY(-10px)}
 .anote{font-size:12px;color:var(--mute);margin:18px 0 0;text-align:center}
 .ver{margin:28px 0 8px;text-align:center;font-size:12px;letter-spacing:.06em;color:var(--mute)}.ver b{color:var(--wine)}
 nav{position:fixed;left:0;right:0;bottom:0;background:var(--paper);border-top:2px solid var(--ink);z-index:10;padding-bottom:env(safe-area-inset-bottom)}
@@ -339,7 +341,7 @@ const MEM=[
  {id:"chiquita",n:"CHIQUITA",b:"2009-02-17",k:"泰國",c:"#d4568a"}
 ];
 
-const APP_VERSION="v9",APP_DATE="2026.12.19"; // bump together with VERSION in sw.js
+const APP_VERSION="v10",APP_DATE="2026.12.19"; // bump together with VERSION in sw.js
 const KEY="bm-tracker-v1";
 let PH={},CV={},TH={stub:"CHOOM 2026—27",glyph:"춤",glyph_font:"serif",art:"",glyph_color:"",band:"",circle:""};
 const okc=c=>/^#[0-9a-fA-F]{3,8}$/.test(c||"")?c:"";
@@ -437,12 +439,31 @@ function renderMusic(){
 
 function renderAlbum(id){
   const r=REL.find(x=>x.id===id),t=TR[id];if(!r||!Array.isArray(t))return false;
-  const C=["#8d1730","#ee4c82","#d9ff4f","#121212","#f4f0e8","#3b3a8f","#c9b79c"],H=[226,200,214,190,230,206,196,220];
+  const H=[226,200,214,190,230,206,196,220];
   $("album").innerHTML='<div class="abar"><button class="back" data-back="1">← 返回音樂</button><span>ALBUM</span></div>'+
    '<div class="ahd"><div class="acv">'+(CV[id]?'<img src="'+esc(CV[id])+'" alt="'+esc(r.n)+' 封面">':'<strong>'+esc(r.n[0])+'</strong>')+'</div><div><small>'+esc(r.k)+' · '+r.d.replace(/-/g,".")+'</small><h2 class="disp">'+esc(r.n)+'</h2><p>'+t.length+' 首歌 · 點一本書就去 YouTube 聽</p></div></div>'+
-   '<div class="shelf">'+t.map((x,i)=>{const c=C[(i+REL.indexOf(r))%C.length],dark=c!=="#d9ff4f"&&c!=="#f4f0e8"&&c!=="#c9b79c";return '<a class="bk'+(x.mv?" mv":"")+'" href="'+esc(songURL(x,r))+'" target="_blank" rel="noopener" style="--c:'+c+';--h:'+H[(i*3+r.n.length)%H.length]+'px;color:'+(dark?"#fff":"#121212")+'"><b>'+(i+1)+'</b><span'+(x.n.length>11?' class="lg"':'')+'>'+esc(x.n)+'</span>'+(x.mv?'<em>MV</em>':'')+'</a>'}).join("")+'</div>'+
-   '<p class="anote">有 MV 的歌會打開官方 MV，其他歌打開 YouTube 上的歌曲。</p>';
+   '<div class="stage"><div class="stg"><b>MONSTER</b><span>SHELF · '+esc(r.n)+'</span></div><div class="shelf">'+t.map((x,i)=>'<a class="bk'+(x.mv?" mv":"")+(i===t.length-1&&t.length%5!==0?" lean":"")+'" href="'+esc(songURL(x,r))+'" target="_blank" rel="noopener" style="--h:'+H[(i*3+r.n.length)%H.length]+'px"><b>'+p2(i+1)+'</b><span'+(x.n.length>11?' class="lg"':'')+'>'+esc(x.n)+'</span>'+(x.mv?'<em>MV</em>':'')+'</a>').join("")+'</div><div class="stf">BABYMONSTER · YG ENTERTAINMENT</div></div>'+
+   '<p class="anote">貼著紅色 MV 貼紙的歌會打開官方 MV，其他歌打開 YouTube 上的歌曲。</p>';
+  paintShelf(id);
   return true;
+}
+// colour the books with colours picked from the album cover
+function paintShelf(id){
+  const base=["#8d1730","#ee4c82","#d9ff4f","#f4f0e8","#d1121f"];
+  const apply=cols=>document.querySelectorAll("#album .bk").forEach((b,i)=>{const c=cols[i%cols.length],[R,G,B]=c.match(/\w\w/g).map(h=>parseInt(h,16));b.style.setProperty("--c",c);b.style.color=(R*299+G*587+B*114)/1000>150?"#121212":"#fff"});
+  apply(base);
+  if(!CV[id])return;
+  const im=new Image();im.onload=()=>{try{
+    const cv=document.createElement("canvas");cv.width=cv.height=32;const x=cv.getContext("2d");x.drawImage(im,0,0,32,32);
+    const d=x.getImageData(0,0,32,32).data,cnt={};
+    for(let i=0;i<d.length;i+=4){const k=[d[i],d[i+1],d[i+2]].map(v=>Math.min(255,Math.round(v/32)*32+16));const key=k.join();cnt[key]=(cnt[key]||0)+1}
+    const sat=c=>Math.max(...c)-Math.min(...c);
+    const list=Object.entries(cnt).map(([k,n])=>[k.split(",").map(Number),n]).sort((a,b)=>b[1]*(1+sat(b[0])/80)-a[1]*(1+sat(a[0])/80));
+    const out=[];for(const[c]of list){if(out.every(o=>Math.abs(o[0]-c[0])+Math.abs(o[1]-c[1])+Math.abs(o[2]-c[2])>110))out.push(c);if(out.length>=4)break}
+    const hex=c=>"#"+c.map(v=>Math.min(255,v).toString(16).padStart(2,"0")).join("");
+    const cols=out.map(hex);if(cols.length<3)cols.push("#d1121f","#d9ff4f");
+    apply(cols);
+  }catch(e){}};im.src=CV[id];
 }
 
 function renderMembers(){
