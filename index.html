@@ -162,12 +162,13 @@ body.noscroll{overflow:hidden}
 .aheart{margin-top:12px;width:42px;height:42px;border-radius:50%;border:1.5px solid #121212;background:none;font-size:20px;cursor:pointer;color:#121212}.aheart.on{background:#121212;color:#fff}
 .tl{border-top:2px solid #121212;margin-top:6px}
 .tlh{display:flex;justify-content:space-between;padding:12px 2px;font:400 12px Anton,Impact,sans-serif;letter-spacing:.3em;color:#8a8a8a;border-bottom:1px solid rgba(18,18,18,.18)}
-.tr{display:flex;align-items:center;gap:14px;padding:16px 2px;border-bottom:1px solid rgba(18,18,18,.14);text-decoration:none;color:#121212}
-.tr:active,.tr:hover{background:rgba(18,18,18,.05)}
+.tr{display:flex;align-items:center;gap:10px;padding:12px 2px;border-bottom:1px solid rgba(18,18,18,.14);text-decoration:none;color:#121212}
+.tr .tt{flex:1;min-width:0;display:flex;align-items:center;gap:12px;padding:4px 0;text-decoration:none;color:inherit}.tr .tt:active,.tr .tt:hover{opacity:.7}
+.tr .hs{flex:0 0 auto;border:1.5px solid #121212;background:none;padding:6px 9px;font:700 12px "Noto Sans TC",sans-serif;cursor:pointer;color:#121212}.tr .hs.on{background:#121212;color:#fff}
+.tr .pl{flex:0 0 34px;height:34px;border-radius:50%;border:1.5px solid #121212;display:grid;place-items:center;text-decoration:none;color:#121212;font-size:12px}
 .tr b{flex:0 0 30px;font:400 18px Anton,Impact,sans-serif;color:#b0b0b0}
 .tr span{flex:1;min-width:0;font:400 20px/1.15 Anton,"Noto Sans TC",Impact,sans-serif;text-transform:uppercase;letter-spacing:.02em}
 .tr em{font:400 10px Anton,Impact,sans-serif;font-style:normal;letter-spacing:.15em;background:#121212;color:#fff;padding:3px 6px}
-.tr i{flex:0 0 34px;height:34px;border-radius:50%;border:1.5px solid #121212;display:grid;place-items:center;font-style:normal;font-size:12px}
 .ver{margin:28px 0 8px;text-align:center;font-size:12px;letter-spacing:.06em;color:var(--mute)}.ver b{color:var(--wine)}
 nav{position:fixed;left:0;right:0;bottom:0;background:var(--paper);border-top:2px solid var(--ink);z-index:10;padding-bottom:env(safe-area-inset-bottom)}
 nav div{max-width:880px;margin:0 auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
@@ -337,12 +338,12 @@ const MEM=[
  {id:"chiquita",n:"CHIQUITA",b:"2009-02-17",k:"泰國",c:"#d4568a"}
 ];
 
-const APP_VERSION="v14",APP_DATE="2026.12.19"; // bump together with VERSION in sw.js
+const APP_VERSION="v15",APP_DATE="2026.12.19"; // bump together with VERSION in sw.js
 const KEY="bm-tracker-v1";
 let PH={},CV={},TH={stub:"CHOOM 2026—27",glyph:"춤",glyph_font:"serif",art:"",glyph_color:"",band:"",circle:""};
 const okc=c=>/^#[0-9a-fA-F]{3,8}$/.test(c||"")?c:"";
 fetch("data/theme.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&typeof j==="object"){TH=Object.assign(TH,j);renderHome()}}).catch(()=>{});
-let LK={},TR={};fetch("data/tracks.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&typeof j==="object"){TR=j;renderMusic();route()}}).catch(()=>{});
+let LK={},TR={};fetch("data/tracks.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&typeof j==="object"){TR=j;migrateHeard();renderAll();route()}}).catch(()=>{});
 fetch("data/links.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&typeof j==="object"){LK=j;renderMusic()}}).catch(()=>{});
 fetch("data/covers.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&typeof j==="object"){CV=j;renderMusic()}}).catch(()=>{});
 fetch("data/members.json",{cache:"no-store"}).then(r=>r.ok?r.json():{}).then(j=>{if(j&&typeof j==="object"){PH=j;renderMembers()}}).catch(()=>{});
@@ -402,10 +403,10 @@ function ticketHTML(nx){
 function renderHome(){
   const nx=TOUR.find(t=>pd(t.e)>=today());
   $("ticket").innerHTML=nx?ticketHTML(nx):'<div class="stub"><span>CHOOM 2026—27</span><span>FIN</span></div><div class="art"><b class="k">춤</b><i class="p"></i><div class="c"><b>FIN</b><small>巡演結束</small></div></div>';
-  const heard=REL.filter(r=>S.heard[r.id]).length,rel=REL.filter(r=>!r.tba).length;
+  const AS=allSongs(),heard=AS.filter(k=>S.heard[k]).length,rel=AS.length;
   const shows=TOUR.filter(t=>S.went[t.id]||S.going[t.id]).length;
   const bias=MEM.find(m=>m.id===S.bias);
-  $("stats").innerHTML='<div><b>'+heard+'/'+rel+'</b><span>聽過的作品</span></div><div><b>'+shows+'</b><span>我的場次</span></div><div><b>'+(bias?esc(bias.n):"—")+'</b><span>我的本命</span></div>';
+  $("stats").innerHTML='<div><b>'+heard+'/'+rel+'</b><span>聽過的歌</span></div><div><b>'+shows+'</b><span>我的場次</span></div><div><b>'+(bias?esc(bias.n):"—")+'</b><span>我的本命</span></div>';
   const ev=[];
   TOUR.forEach(t=>ev.push({d:pd(t.s),e:pd(t.e),t:t.c.toUpperCase(),s:t.v+" · 巡演"}));
   MEM.forEach(m=>{const b=nextBday(m);ev.push({d:b.date,e:b.date,t:m.n+" 生日",s:"滿 "+b.age+" 歲"})});
@@ -426,11 +427,17 @@ function renderTour(){
 }
 
 const ytURL=r=>r.tba?"https://www.youtube.com/@BABYMONSTER":(LK[r.id]&&/^https:\/\/www\.youtube\.com\//.test(LK[r.id].url)?LK[r.id].url:"https://www.youtube.com/results?search_query="+encodeURIComponent("BABYMONSTER "+(r.song||r.n)+" M/V"));
+// songs: every song counted once (a "(7 ver.)" re-recording counts as the same song)
+const sKey=n=>"s:"+String(n).toLowerCase().replace(/\s*\([^)]*ver\.?\)/g,"").replace(/[^a-z0-9\uac00-\ud7a3]/g,"");
+const songsOf=r=>Array.isArray(TR[r.id])&&TR[r.id].length?TR[r.id].map(x=>x.n):[r.song||r.n];
+const relHeard=r=>songsOf(r).every(n=>S.heard[sKey(n)]);
+const allSongs=()=>[...new Set(REL.filter(r=>!r.tba).flatMap(r=>songsOf(r).map(sKey)))];
+function migrateHeard(){let ch=false;REL.forEach(r=>{if(S.heard[r.id]){songsOf(r).forEach(n=>S.heard[sKey(n)]=true);delete S.heard[r.id];ch=true}});if(ch)save()}
 const isAlbum=r=>Array.isArray(TR[r.id])&&TR[r.id].length>=3;
 const songURL=(t,r)=>t.url&&/^https:\/\/www\.youtube\.com\//.test(t.url)?t.url:"https://www.youtube.com/results?search_query="+encodeURIComponent("BABYMONSTER "+t.n);
 function renderMusic(){
   $("rel").innerHTML=REL.map((r,i)=>'<div class="card a'+(i%4)+'" '+(isAlbum(r)?'data-album="'+r.id+'" title="打開專輯"':'data-yt="'+esc(ytURL(r))+'" title="在 YouTube 看"')+' role="link" tabindex="0"><div class="top"><span>'+esc(r.k)+'</span><span>'+(r.tba?"TBA":r.d.replace(/-/g,"."))+'</span></div><div class="cv">'+(CV[r.id]?'<img src="'+esc(CV[r.id])+'" alt="'+esc(r.n)+' 封面" loading="lazy" onerror="this.remove()">':'<strong>'+esc(r.n[0])+'</strong>')+'<small>'+(r.tba?"COMING":r.d.slice(0,4))+'</small><i class="play'+(isAlbum(r)?" alb":"")+'" aria-hidden="true">'+(isAlbum(r)?"♫":"▶")+'</i></div><div class="bd"><h3>'+esc(r.n)+'</h3>'+(r.x?'<p>'+esc(r.x)+'</p>':"")+
-   (r.tba?"":'<div class="acts"><button class="sq'+(S.heard[r.id]?" on":"")+'" data-heard="'+r.id+'">'+(S.heard[r.id]?"✓ 聽過":"聽過")+'</button><button class="sq'+(S.star[r.id]?" on":"")+'" data-star="'+r.id+'" aria-label="最愛">'+(S.star[r.id]?"♥":"♡")+'</button></div>')+'<span class="ytl">'+(isAlbum(r)?"♫ 打開專輯 · "+TR[r.id].length+" 首歌":"▶ "+(r.tba?"YouTube 頻道":"YouTube 看 MV"))+'</span></div></div>').join("");
+   (r.tba?"":'<div class="acts"><button class="sq'+(relHeard(r)?" on":"")+'" data-heard="'+r.id+'">'+(relHeard(r)?"✓ 聽過":"聽過")+'</button><button class="sq'+(S.star[r.id]?" on":"")+'" data-star="'+r.id+'" aria-label="最愛">'+(S.star[r.id]?"♥":"♡")+'</button></div>')+'<span class="ytl">'+(isAlbum(r)?"♫ 打開專輯 · "+TR[r.id].length+" 首歌":"▶ "+(r.tba?"YouTube 頻道":"YouTube 看 MV"))+'</span></div></div>').join("");
 }
 
 function renderAlbum(id){
@@ -438,7 +445,7 @@ function renderAlbum(id){
   $("album").innerHTML='<div class="abar"><button class="back" data-back="1" aria-label="返回">←</button><span>DISCOGRAPHY</span><i></i></div>'+
    '<div class="ahd"><div class="acv">'+(CV[id]?'<img src="'+esc(CV[id])+'" alt="'+esc(r.n)+'">':'<strong>'+esc(r.n[0])+'</strong>')+'</div><div class="ainf"><small>BABYMONSTER</small><h2>'+esc(r.n)+'</h2><p>'+esc(r.k)+' / '+r.d.replace(/-/g,".")+'</p><button class="aheart'+(S.star[id]?" on":"")+'" data-star="'+id+'" aria-label="最愛">'+(S.star[id]?"♥":"♡")+'</button></div></div>'+
    '<div class="tl"><div class="tlh"><span>TRACKLIST</span><span>'+t.length+' SONGS</span></div>'+
-   t.map((x,i)=>'<a class="tr" href="'+esc(songURL(x,r))+'" target="_blank" rel="noopener"><b>'+p2(i+1)+'</b><span>'+esc(x.n)+'</span>'+(x.mv?'<em>MV</em>':'')+'<i>▶</i></a>').join("")+'</div>';
+   t.map((x,i)=>{const u=esc(songURL(x,r)),k=sKey(x.n),h=!!S.heard[k];return '<div class="tr"><a class="tt" href="'+u+'" target="_blank" rel="noopener"><b>'+p2(i+1)+'</b><span>'+esc(x.n)+'</span>'+(x.mv?'<em>MV</em>':'')+'</a><button class="hs'+(h?" on":"")+'" data-hs="'+k+'" aria-label="聽過">'+(h?"✓ 聽過":"聽過")+'</button><a class="pl" href="'+u+'" target="_blank" rel="noopener" aria-label="播放">▶</a></div>'}).join("")+'</div>';
   return true;
 }
 
@@ -467,7 +474,8 @@ document.addEventListener("click",e=>{
   const tog=(k,id,msg)=>{S[k][id]=!S[k][id];save();renderAll();if(S[k][id]&&msg)toast(msg)};
   if(d.going)tog("going",d.going,"已加入我的場次");
   else if(d.went)tog("went",d.went,"已記錄");
-  else if(d.heard)tog("heard",d.heard);
+  else if(d.heard){const r=REL.find(x=>x.id===d.heard);if(r){const on=!relHeard(r);songsOf(r).forEach(n=>{if(on)S.heard[sKey(n)]=true;else delete S.heard[sKey(n)]});save();renderAll();if(on)toast(isAlbum(r)?"整張專輯都聽過了":"已記錄")}}
+  else if(d.hs){if(S.heard[d.hs])delete S.heard[d.hs];else S.heard[d.hs]=true;save();renderAll();if(!$("album").hidden)renderAlbum(location.hash.slice(7))}
   else if(d.star){tog("star",d.star,"已加入最愛");if(!$("album").hidden)renderAlbum(location.hash.slice(7))}
   else if(d.bias){S.bias=S.bias===d.bias?"":d.bias;save();renderAll()}
   else if(d.del){S.mine=S.mine.filter(x=>x.id!==d.del);save();renderAll()}
