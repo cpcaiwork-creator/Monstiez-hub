@@ -1,23 +1,31 @@
 {
- "updated": "2026-12-21T09:44:31+00:00",
+ "updated": "2026-12-21T20:51:47+00:00",
  "status": {
   "youtube": {
    "ok": true,
-   "at": "2026-12-21T09:44:31+00:00",
+   "at": "2026-12-21T20:51:47+00:00",
    "count": 15
   },
   "yg": {
    "ok": true,
-   "at": "2026-12-21T09:44:31+00:00",
+   "at": "2026-12-21T20:51:47+00:00",
    "count": 10
   },
   "check": {
    "ok": true,
-   "at": "2026-12-21T08:50:54+00:00",
+   "at": "2026-12-21T20:51:33+00:00",
    "count": 0
   }
  },
  "items": [
+  {
+   "id": "ygjp-2944",
+   "source": "yg",
+   "title": "「2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN JAPAN」LIVE Blu-ray / LIVE ALBUM CDリリース記念 CD SHOPでのパネル展示が決定！",
+   "date": "2026-12-21T11:00:00+00:00",
+   "url": "https://yg-babymonster-official.jp/news/release/2944/",
+   "summary": "YG 日本官網"
+  },
   {
    "id": "news-20261218-baemoniez",
    "source": "news",
