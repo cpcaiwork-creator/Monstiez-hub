@@ -2,7 +2,7 @@ name: Daily update
 
 on:
   schedule:
-    - cron: "0 0 * * *"   # every day at 08:00 Taipei time
+    - cron: "0 21,4,9 * * *"   # 05:00, 12:00 and 17:00 Taipei time
   workflow_dispatch:      # lets you run it by hand from the Actions tab
   push:
     paths: ["data/manual.json", "scripts/update.py", "scripts/covers.py", "scripts/links.py", "scripts/tracks.py"]
