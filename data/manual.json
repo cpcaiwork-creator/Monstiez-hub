@@ -2,10 +2,18 @@
  "note": "Add Weverse, Instagram or news items here. Each needs id, source (weverse, instagram, yg or news), title, date (YYYY-MM-DD) and an https url.",
  "checked": {
   "ok": true,
-  "at": "2026-12-22T03:51:00+00:00",
-  "count": 0
+  "at": "2026-12-22T08:51:12+00:00",
+  "count": 1
  },
  "items": [
+  {
+   "id": "news-20261222-yg-newmusic",
+   "source": "news",
+   "title": "YG：梁鉉錫正親自製作 BABYMONSTER 新歌",
+   "date": "2026-12-22",
+   "url": "https://www.allkpop.com/article/2026/12/ygs-yang-hyun-suk-skips-year-end-announcement-to-focus-on-two-new-rookie-groups",
+   "summary": "今年不拍年末公告影片，專心在錄音室製作新歌並準備新人團，尚未公布發行日期。"
+  },
   {
    "id": "news-20261218-baemoniez",
    "source": "news",
