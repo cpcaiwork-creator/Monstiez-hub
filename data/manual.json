@@ -2,10 +2,18 @@
  "note": "Add Weverse, Instagram or news items here. Each needs id, source (weverse, instagram, yg or news), title, date (YYYY-MM-DD) and an https url.",
  "checked": {
   "ok": true,
-  "at": "2026-12-22T08:51:12+00:00",
+  "at": "2026-12-22T20:51:19+00:00",
   "count": 1
  },
  "items": [
+  {
+   "id": "news-20261222-youtube-2026",
+   "source": "news",
+   "title": "CHOOM 進入 2026 K-pop MV 觀看數前五",
+   "date": "2026-12-22",
+   "url": "https://www.ibtimes.sg/which-k-pop-artist-ruled-youtube-2026-blackpinks-lisa-bts-illit-babymonster-lead-97883",
+   "summary": "截至 12/19，CHOOM 約 2.2 億次排第 5，SUGAR HONEY ICE TEA 約 1.6 億次排第 10。"
+  },
   {
    "id": "news-20261222-yg-newmusic",
    "source": "news",
