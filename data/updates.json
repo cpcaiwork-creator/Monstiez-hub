@@ -1,24 +1,31 @@
 {
- "updated": "2026-12-22T04:37:53+00:00",
+ "updated": "2026-12-22T08:51:38+00:00",
  "status": {
   "youtube": {
-   "ok": false,
-   "at": "2026-12-22T04:37:53+00:00",
-   "error": "HTTP Error 503: Service Unavailable",
-   "last_ok": "2026-12-21T21:27:05+00:00"
+   "ok": true,
+   "at": "2026-12-22T08:51:38+00:00",
+   "count": 15
   },
   "yg": {
    "ok": true,
-   "at": "2026-12-22T04:37:53+00:00",
+   "at": "2026-12-22T08:51:38+00:00",
    "count": 10
   },
   "check": {
    "ok": true,
-   "at": "2026-12-22T03:51:00+00:00",
-   "count": 0
+   "at": "2026-12-22T08:51:12+00:00",
+   "count": 1
   }
  },
  "items": [
+  {
+   "id": "news-20261222-yg-newmusic",
+   "source": "news",
+   "title": "YG：梁鉉錫正親自製作 BABYMONSTER 新歌",
+   "date": "2026-12-22",
+   "url": "https://www.allkpop.com/article/2026/12/ygs-yang-hyun-suk-skips-year-end-announcement-to-focus-on-two-new-rookie-groups",
+   "summary": "今年不拍年末公告影片，專心在錄音室製作新歌並準備新人團，尚未公布發行日期。"
+  },
   {
    "id": "ygjp-2944",
    "source": "yg",
