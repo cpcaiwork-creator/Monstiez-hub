@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-23T08:51:30+00:00",
+ "updated": "2026-12-23T09:37:35+00:00",
  "status": {
   "youtube": {
    "ok": true,
-   "at": "2026-12-23T08:51:30+00:00",
+   "at": "2026-12-23T09:37:35+00:00",
    "count": 15
   },
   "yg": {
    "ok": true,
-   "at": "2026-12-23T08:51:30+00:00",
+   "at": "2026-12-23T09:37:35+00:00",
    "count": 10
   },
   "check": {
@@ -18,6 +18,14 @@
   }
  },
  "items": [
+  {
+   "id": "ygjp-2951",
+   "source": "yg",
+   "title": "『2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] ENCORE IN JAPAN』MONSTIEZ MOBILE (JP) 会員先行抽選受付スタート！",
+   "date": "2026-12-23T09:00:00+00:00",
+   "url": "https://yg-babymonster-official.jp/news/live-event/2951/",
+   "summary": "YG 日本官網"
+  },
   {
    "id": "ygjp-2948",
    "source": "yg",
