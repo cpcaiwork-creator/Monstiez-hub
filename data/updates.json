@@ -1,21 +1,20 @@
 {
- "updated": "2026-12-23T04:38:51+00:00",
+ "updated": "2026-12-23T08:51:30+00:00",
  "status": {
   "youtube": {
-   "ok": false,
-   "at": "2026-12-23T04:38:51+00:00",
-   "error": "HTTP Error 503: Service Unavailable",
-   "last_ok": "2026-12-23T03:51:27+00:00"
+   "ok": true,
+   "at": "2026-12-23T08:51:30+00:00",
+   "count": 15
   },
   "yg": {
    "ok": true,
-   "at": "2026-12-23T04:38:51+00:00",
+   "at": "2026-12-23T08:51:30+00:00",
    "count": 10
   },
   "check": {
    "ok": true,
-   "at": "2026-12-23T03:51:07+00:00",
-   "count": 0
+   "at": "2026-12-23T08:51:16+00:00",
+   "count": 1
   }
  },
  "items": [
@@ -26,6 +25,14 @@
    "date": "2026-12-23T03:30:00+00:00",
    "url": "https://yg-babymonster-official.jp/news/live-event/2948/",
    "summary": "YG 日本官網"
+  },
+  {
+   "id": "yg-20261223-japan-live-bluray",
+   "source": "yg",
+   "title": "CHOOM 日本巡演 LIVE Blu-ray／現場專輯 CD 發行",
+   "date": "2026-12-23",
+   "url": "https://yg-babymonster-official.jp/news/release/2820/",
+   "summary": "收錄 9/23 京瓷巨蛋大阪場，現場音源也同步數位上架。"
   },
   {
    "id": "news-20261222-yg-newmusic",
