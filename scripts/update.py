@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "updates.json"
 MANUAL = ROOT / "data" / "manual.json"
 HANDLE = "https://www.youtube.com/@BABYMONSTER"
-UA = {"User-Agent": "Mozilla/5.0 (monstiez-hub daily update)", "Accept-Language": "en"}
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36", "Accept-Language": "en-US,en;q=0.9"}
 KEEP = 60
 
 
@@ -59,33 +59,49 @@ def ago_to_date(text):
     return datetime.fromtimestamp(now.timestamp() - n * secs, timezone.utc).isoformat(timespec="seconds")
 
 
-def youtube_page():
-    html = get(HANDLE + "/videos")
+def page_videos(url):
+    """Videos listed in a YouTube page's ytInitialData (old and new layouts)."""
+    html = get(url)
     m = re.search(r"var ytInitialData = (\{.*?\});</script>", html)
     if not m:
-        raise RuntimeError("channel page had no video data")
-    vids = []
+        return []
+    out = []
 
     def walk(o):
         if isinstance(o, dict):
-            if "videoRenderer" in o:
-                vids.append(o["videoRenderer"])
-            for v in o.values():
-                walk(v)
+            if "videoRenderer" in o or "gridVideoRenderer" in o:
+                v = o.get("videoRenderer") or o.get("gridVideoRenderer")
+                title = "".join(r.get("text", "") for r in v.get("title", {}).get("runs", [])) or v.get("title", {}).get("simpleText", "")
+                owner = "".join(r.get("text", "") for r in (v.get("ownerText") or v.get("shortBylineText") or {}).get("runs", []))
+                out.append((v.get("videoId"), title, v.get("publishedTimeText", {}).get("simpleText", ""), owner))
+            elif "lockupViewModel" in o:
+                v = o["lockupViewModel"]
+                if v.get("contentType", "").endswith("VIDEO") or "contentId" in v:
+                    meta = v.get("metadata", {}).get("lockupMetadataViewModel", {})
+                    t = re.search(r"\d+\s+\w+\s+ago", json.dumps(meta))
+                    out.append((v.get("contentId"), meta.get("title", {}).get("content", ""), t.group(0) if t else "", ""))
+            for x in o.values():
+                walk(x)
         elif isinstance(o, list):
-            for v in o:
-                walk(v)
+            for x in o:
+                walk(x)
     walk(json.loads(m.group(1)))
+    return out
+
+
+def youtube_page():
+    found = page_videos(HANDLE + "/videos")
+    if not found:  # fall back to newest uploads in search, BABYMONSTER channel only
+        found = [v for v in page_videos("https://www.youtube.com/results?search_query=BABYMONSTER&sp=CAI%253D")
+                 if re.sub(r"[^a-z]", "", v[3].lower()) == "babymonster"]
     items, seen = [], set()
-    for v in vids:
-        vid = v.get("videoId")
-        if not vid or vid in seen:
+    for vid, title, ago, _ in found:
+        if not vid or len(vid) != 11 or vid in seen or not title:
             continue
         seen.add(vid)
-        title = "".join(r.get("text", "") for r in v.get("title", {}).get("runs", [])) or v.get("title", {}).get("simpleText", "")
         items.append({
             "id": "yt-" + vid, "source": "youtube", "title": title.strip(),
-            "date": ago_to_date(v.get("publishedTimeText", {}).get("simpleText", "")),
+            "date": ago_to_date(ago),
             "url": f"https://www.youtube.com/watch?v={vid}",
             "image": f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg",
         })
