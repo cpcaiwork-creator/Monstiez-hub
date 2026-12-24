@@ -1,15 +1,14 @@
 {
- "updated": "2026-12-24T04:21:43+00:00",
+ "updated": "2026-12-24T04:23:51+00:00",
  "status": {
   "youtube": {
-   "ok": false,
-   "at": "2026-12-24T04:21:43+00:00",
-   "error": "no videos found on channel page",
-   "last_ok": "2026-12-23T21:26:21+00:00"
+   "ok": true,
+   "at": "2026-12-24T04:23:51+00:00",
+   "count": 15
   },
   "yg": {
    "ok": true,
-   "at": "2026-12-24T04:21:43+00:00",
+   "at": "2026-12-24T04:23:51+00:00",
    "count": 10
   },
   "check": {
@@ -387,6 +386,38 @@
    "image": "https://i.ytimg.com/vi/NCG5JRKsRac/hqdefault.jpg"
   },
   {
+   "id": "yt-XWTQoR7nMbs",
+   "source": "youtube",
+   "title": "BABYMONSTER - 'DESERVE' MUSIC SHOW BEHIND",
+   "date": "2026-11-24T04:24:53+00:00",
+   "url": "https://www.youtube.com/watch?v=XWTQoR7nMbs",
+   "image": "https://i.ytimg.com/vi/XWTQoR7nMbs/hqdefault.jpg"
+  },
+  {
+   "id": "yt-M6ylQPjhVgA",
+   "source": "youtube",
+   "title": "🎁 RUKA & PHARITA's 'DESERVE' M/V REACTION",
+   "date": "2026-11-24T04:24:53+00:00",
+   "url": "https://www.youtube.com/watch?v=M6ylQPjhVgA",
+   "image": "https://i.ytimg.com/vi/M6ylQPjhVgA/hqdefault.jpg"
+  },
+  {
+   "id": "yt-ZHbUyyCW-hY",
+   "source": "youtube",
+   "title": "BABYMONSTER - 'DESERVE' M/V MAKING FILM",
+   "date": "2026-11-24T04:24:53+00:00",
+   "url": "https://www.youtube.com/watch?v=ZHbUyyCW-hY",
+   "image": "https://i.ytimg.com/vi/ZHbUyyCW-hY/hqdefault.jpg"
+  },
+  {
+   "id": "yt-mHZKmP58CG4",
+   "source": "youtube",
+   "title": "BABYMONSTER - 'DESERVE' RECORDING BEHIND",
+   "date": "2026-11-24T04:24:53+00:00",
+   "url": "https://www.youtube.com/watch?v=mHZKmP58CG4",
+   "image": "https://i.ytimg.com/vi/mHZKmP58CG4/hqdefault.jpg"
+  },
+  {
    "id": "yt-m_i-GOI4KyM",
    "source": "youtube",
    "title": "2 + 2 = 🖤",
@@ -409,6 +440,46 @@
    "date": "2026-11-20T07:00:20+00:00",
    "url": "https://www.youtube.com/watch?v=UHOzGcvMpzo",
    "image": "https://i.ytimg.com/vi/UHOzGcvMpzo/hqdefault.jpg"
+  },
+  {
+   "id": "yt-oC6brLXQe4I",
+   "source": "youtube",
+   "title": "BABYMONSTER - 'DESERVE' M/V",
+   "date": "2026-10-25T04:24:53+00:00",
+   "url": "https://www.youtube.com/watch?v=oC6brLXQe4I",
+   "image": "https://i.ytimg.com/vi/oC6brLXQe4I/hqdefault.jpg"
+  },
+  {
+   "id": "yt-8Uef8wOBUs0",
+   "source": "youtube",
+   "title": "BABYMONSTER - WORLD TOUR [춤 (CHOOM)] BEHIND in JAPAN #3",
+   "date": "2026-10-25T04:24:53+00:00",
+   "url": "https://www.youtube.com/watch?v=8Uef8wOBUs0",
+   "image": "https://i.ytimg.com/vi/8Uef8wOBUs0/hqdefault.jpg"
+  },
+  {
+   "id": "yt-059FHb5My-0",
+   "source": "youtube",
+   "title": "A Little Bit of ASA's Life ☁️",
+   "date": "2026-10-25T04:24:53+00:00",
+   "url": "https://www.youtube.com/watch?v=059FHb5My-0",
+   "image": "https://i.ytimg.com/vi/059FHb5My-0/hqdefault.jpg"
+  },
+  {
+   "id": "yt-SAipiNiQff4",
+   "source": "youtube",
+   "title": "CHIQUITA’s solo practice vlog 🐈‍⬛❤️",
+   "date": "2026-10-25T04:24:53+00:00",
+   "url": "https://www.youtube.com/watch?v=SAipiNiQff4",
+   "image": "https://i.ytimg.com/vi/SAipiNiQff4/hqdefault.jpg"
+  },
+  {
+   "id": "yt-Znkz1nyaaOA",
+   "source": "youtube",
+   "title": "CHIQUITA’s 5Bite Buldak Challenge 🔥",
+   "date": "2026-10-25T04:24:53+00:00",
+   "url": "https://www.youtube.com/watch?v=Znkz1nyaaOA",
+   "image": "https://i.ytimg.com/vi/Znkz1nyaaOA/hqdefault.jpg"
   },
   {
    "id": "news-deserve",
