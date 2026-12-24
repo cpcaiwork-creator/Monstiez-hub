@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-24T08:51:12+00:00",
+ "updated": "2026-12-24T09:38:52+00:00",
  "status": {
   "youtube": {
    "ok": true,
-   "at": "2026-12-24T08:51:12+00:00",
+   "at": "2026-12-24T09:38:52+00:00",
    "count": 15
   },
   "yg": {
    "ok": true,
-   "at": "2026-12-24T08:51:12+00:00",
+   "at": "2026-12-24T09:38:52+00:00",
    "count": 10
   },
   "check": {
@@ -18,6 +18,14 @@
   }
  },
  "items": [
+  {
+   "id": "yt-_jj_TrEuVFs",
+   "source": "youtube",
+   "title": "RUKA LOG in Osaka 🦥",
+   "date": "2026-12-24T09:00:10+00:00",
+   "url": "https://www.youtube.com/watch?v=_jj_TrEuVFs",
+   "image": "https://i.ytimg.com/vi/_jj_TrEuVFs/hqdefault.jpg"
+  },
   {
    "id": "yt-4jggxakZoCg",
    "source": "youtube",
@@ -488,13 +496,6 @@
    "date": "2026-10-23",
    "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261014/babymonster-to-return-with-slow-tempo-single-deserve",
    "summary": "YG 表示第二張正規專輯預計 2027 年初發行。"
-  },
-  {
-   "id": "wv-39064",
-   "source": "weverse",
-   "title": "台北場 CHOOM 巡演購票公告",
-   "date": "2026-10-01",
-   "url": "https://weverse.io/babymonster/notice/39064"
   }
  ]
 }
