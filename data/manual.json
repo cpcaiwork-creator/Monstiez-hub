@@ -2,10 +2,34 @@
  "note": "Add Weverse, Instagram or news items here. Each needs id, source (weverse, instagram, yg or news), title, date (YYYY-MM-DD) and an https url.",
  "checked": {
   "ok": true,
-  "at": "2026-12-24T08:50:59+00:00",
-  "count": 0
+  "at": "2026-12-24T20:51:50+00:00",
+  "count": 3
  },
  "items": [
+  {
+   "id": "wv-20261224-year-review",
+   "source": "weverse",
+   "title": "Weverse 公開成員「2026 成績單」",
+   "date": "2026-12-24",
+   "url": "https://t.me/BABYMONSTER/9564",
+   "summary": "成員回顧 2026 年的小目標與願望，也邀 MONSTIEZ 寫下自己的成績單（粉絲頻道轉載）。"
+  },
+  {
+   "id": "wv-20261224-xmas-eve",
+   "source": "weverse",
+   "title": "ASA、RORA 在 Weverse 平安夜問候",
+   "date": "2026-12-24",
+   "url": "https://t.me/BABYMONSTER/9560",
+   "summary": "ASA 問 MONSTIEZ 平安夜在做什麼，RORA 也留言問候（粉絲頻道轉載）。"
+  },
+  {
+   "id": "yg-20261223-jp-christmas",
+   "source": "yg",
+   "title": "日本官方粉絲俱樂部聖誕打卡活動",
+   "date": "2026-12-23",
+   "url": "https://babymonster-official.jp/christmas2026/",
+   "summary": "聖誕特設網站 12/23 14:00 至 12/31 23:59（日本時間）開放。"
+  },
   {
    "id": "yg-20261223-japan-live-bluray",
    "source": "yg",
