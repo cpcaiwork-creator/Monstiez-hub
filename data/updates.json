@@ -1,23 +1,31 @@
 {
- "updated": "2026-12-24T09:38:52+00:00",
+ "updated": "2026-12-24T20:52:03+00:00",
  "status": {
   "youtube": {
    "ok": true,
-   "at": "2026-12-24T09:38:52+00:00",
+   "at": "2026-12-24T20:52:03+00:00",
    "count": 15
   },
   "yg": {
    "ok": true,
-   "at": "2026-12-24T09:38:52+00:00",
+   "at": "2026-12-24T20:52:03+00:00",
    "count": 10
   },
   "check": {
    "ok": true,
-   "at": "2026-12-24T08:50:59+00:00",
-   "count": 0
+   "at": "2026-12-24T20:51:50+00:00",
+   "count": 3
   }
  },
  "items": [
+  {
+   "id": "yt-KUwamo6MS0Q",
+   "source": "youtube",
+   "title": "All I want for Christmas is... MONSTIEZ! 🎄❤️",
+   "date": "2026-12-24T10:00:17+00:00",
+   "url": "https://www.youtube.com/watch?v=KUwamo6MS0Q",
+   "image": "https://i.ytimg.com/vi/KUwamo6MS0Q/hqdefault.jpg"
+  },
   {
    "id": "yt-_jj_TrEuVFs",
    "source": "youtube",
@@ -25,6 +33,22 @@
    "date": "2026-12-24T09:00:10+00:00",
    "url": "https://www.youtube.com/watch?v=_jj_TrEuVFs",
    "image": "https://i.ytimg.com/vi/_jj_TrEuVFs/hqdefault.jpg"
+  },
+  {
+   "id": "wv-20261224-year-review",
+   "source": "weverse",
+   "title": "Weverse 公開成員「2026 成績單」",
+   "date": "2026-12-24",
+   "url": "https://t.me/BABYMONSTER/9564",
+   "summary": "成員回顧 2026 年的小目標與願望，也邀 MONSTIEZ 寫下自己的成績單（粉絲頻道轉載）。"
+  },
+  {
+   "id": "wv-20261224-xmas-eve",
+   "source": "weverse",
+   "title": "ASA、RORA 在 Weverse 平安夜問候",
+   "date": "2026-12-24",
+   "url": "https://t.me/BABYMONSTER/9560",
+   "summary": "ASA 問 MONSTIEZ 平安夜在做什麼，RORA 也留言問候（粉絲頻道轉載）。"
   },
   {
    "id": "yt-4jggxakZoCg",
@@ -57,6 +81,14 @@
    "date": "2026-12-23",
    "url": "https://yg-babymonster-official.jp/news/release/2820/",
    "summary": "收錄 9/23 京瓷巨蛋大阪場，現場音源也同步數位上架。"
+  },
+  {
+   "id": "yg-20261223-jp-christmas",
+   "source": "yg",
+   "title": "日本官方粉絲俱樂部聖誕打卡活動",
+   "date": "2026-12-23",
+   "url": "https://babymonster-official.jp/christmas2026/",
+   "summary": "聖誕特設網站 12/23 14:00 至 12/31 23:59（日本時間）開放。"
   },
   {
    "id": "news-20261222-yg-newmusic",
@@ -464,38 +496,6 @@
    "date": "2026-10-25T04:24:53+00:00",
    "url": "https://www.youtube.com/watch?v=8Uef8wOBUs0",
    "image": "https://i.ytimg.com/vi/8Uef8wOBUs0/hqdefault.jpg"
-  },
-  {
-   "id": "yt-059FHb5My-0",
-   "source": "youtube",
-   "title": "A Little Bit of ASA's Life ☁️",
-   "date": "2026-10-25T04:24:53+00:00",
-   "url": "https://www.youtube.com/watch?v=059FHb5My-0",
-   "image": "https://i.ytimg.com/vi/059FHb5My-0/hqdefault.jpg"
-  },
-  {
-   "id": "yt-SAipiNiQff4",
-   "source": "youtube",
-   "title": "CHIQUITA’s solo practice vlog 🐈‍⬛❤️",
-   "date": "2026-10-25T04:24:53+00:00",
-   "url": "https://www.youtube.com/watch?v=SAipiNiQff4",
-   "image": "https://i.ytimg.com/vi/SAipiNiQff4/hqdefault.jpg"
-  },
-  {
-   "id": "yt-Znkz1nyaaOA",
-   "source": "youtube",
-   "title": "CHIQUITA’s 5Bite Buldak Challenge 🔥",
-   "date": "2026-10-25T04:24:53+00:00",
-   "url": "https://www.youtube.com/watch?v=Znkz1nyaaOA",
-   "image": "https://i.ytimg.com/vi/Znkz1nyaaOA/hqdefault.jpg"
-  },
-  {
-   "id": "news-deserve",
-   "source": "news",
-   "title": "BABYMONSTER 發行慢板單曲 DESERVE",
-   "date": "2026-10-23",
-   "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261014/babymonster-to-return-with-slow-tempo-single-deserve",
-   "summary": "YG 表示第二張正規專輯預計 2027 年初發行。"
   }
  ]
 }
