@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-24T04:20:09+00:00",
+ "updated": "2026-12-24T04:21:43+00:00",
  "status": {
   "youtube": {
    "ok": false,
-   "at": "2026-12-24T04:20:09+00:00",
-   "error": "HTTP Error 503: Service Unavailable",
+   "at": "2026-12-24T04:21:43+00:00",
+   "error": "no videos found on channel page",
    "last_ok": "2026-12-23T21:26:21+00:00"
   },
   "yg": {
    "ok": true,
-   "at": "2026-12-24T04:20:09+00:00",
+   "at": "2026-12-24T04:21:43+00:00",
    "count": 10
   },
   "check": {
