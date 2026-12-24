@@ -5,7 +5,7 @@ Fetches the newest videos from the official BABYMONSTER YouTube channel
 (RSS), and merges them with hand-added or
 Claude-added items in data/manual.json. Writes data/updates.json.
 """
-import json, re, sys, urllib.request, xml.etree.ElementTree as ET
+import json, re, sys, time, urllib.request, xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -34,7 +34,67 @@ def channel_id():
 
 
 def youtube():
+    """RSS feed first (exact dates). YouTube's feed sometimes answers 404/503
+    for hours, so retry, then fall back to reading the channel's Videos page."""
     cid = channel_id()
+    err = None
+    for attempt in range(3):
+        try:
+            return youtube_rss(cid)
+        except Exception as e:
+            err = e
+            time.sleep(10 * (attempt + 1))
+    print(f"youtube RSS failed ({err}), using channel page instead", file=sys.stderr)
+    return youtube_page()
+
+
+def ago_to_date(text):
+    m = re.search(r"(\d+)\s+(second|minute|hour|day|week|month|year)", text or "")
+    now = datetime.now(timezone.utc)
+    if not m:
+        return now.isoformat(timespec="seconds")
+    n, unit = int(m.group(1)), m.group(2)
+    secs = {"second": 1, "minute": 60, "hour": 3600, "day": 86400, "week": 604800,
+            "month": 2592000, "year": 31536000}[unit]
+    return datetime.fromtimestamp(now.timestamp() - n * secs, timezone.utc).isoformat(timespec="seconds")
+
+
+def youtube_page():
+    html = get(HANDLE + "/videos")
+    m = re.search(r"var ytInitialData = (\{.*?\});</script>", html)
+    if not m:
+        raise RuntimeError("channel page had no video data")
+    vids = []
+
+    def walk(o):
+        if isinstance(o, dict):
+            if "videoRenderer" in o:
+                vids.append(o["videoRenderer"])
+            for v in o.values():
+                walk(v)
+        elif isinstance(o, list):
+            for v in o:
+                walk(v)
+    walk(json.loads(m.group(1)))
+    items, seen = [], set()
+    for v in vids:
+        vid = v.get("videoId")
+        if not vid or vid in seen:
+            continue
+        seen.add(vid)
+        title = "".join(r.get("text", "") for r in v.get("title", {}).get("runs", [])) or v.get("title", {}).get("simpleText", "")
+        items.append({
+            "id": "yt-" + vid, "source": "youtube", "title": title.strip(),
+            "date": ago_to_date(v.get("publishedTimeText", {}).get("simpleText", "")),
+            "url": f"https://www.youtube.com/watch?v={vid}",
+            "image": f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg",
+        })
+    if not items:
+        raise RuntimeError("no videos found on channel page")
+    return items[:15]
+
+
+def youtube_rss(cid):
     xml = get(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}")
     ns = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015",
           "media": "http://search.yahoo.com/mrss/"}
@@ -100,6 +160,10 @@ def main():
     manual = load(MANUAL, {"items": []}).get("items", [])
     try:
         yt = youtube()
+        known = {i["id"]: i.get("date") for i in old if i.get("source") == "youtube"}
+        for i in yt:  # keep exact dates we already had
+            if known.get(i["id"]):
+                i["date"] = known[i["id"]]
         print(f"youtube: {len(yt)} videos")
         status["youtube"] = {"ok": True, "at": now, "count": len(yt)}
     except Exception as err:  # keep yesterday's videos if YouTube fails
