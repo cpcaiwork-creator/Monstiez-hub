@@ -1,23 +1,39 @@
 {
- "updated": "2026-12-25T09:34:58+00:00",
+ "updated": "2026-12-25T20:51:59+00:00",
  "status": {
   "youtube": {
    "ok": true,
-   "at": "2026-12-25T09:34:58+00:00",
+   "at": "2026-12-25T20:51:59+00:00",
    "count": 15
   },
   "yg": {
    "ok": true,
-   "at": "2026-12-25T09:34:58+00:00",
+   "at": "2026-12-25T20:51:59+00:00",
    "count": 10
   },
   "check": {
    "ok": true,
-   "at": "2026-12-25T08:51:20+00:00",
-   "count": 1
+   "at": "2026-12-25T20:51:25+00:00",
+   "count": 3
   }
  },
  "items": [
+  {
+   "id": "yt-1bYcmNT_Y2k",
+   "source": "youtube",
+   "title": "Once bitten 😝❤️",
+   "date": "2026-12-25T14:00:03+00:00",
+   "url": "https://www.youtube.com/watch?v=1bYcmNT_Y2k",
+   "image": "https://i.ytimg.com/vi/1bYcmNT_Y2k/hqdefault.jpg"
+  },
+  {
+   "id": "yt-JXoHpiAYcBs",
+   "source": "youtube",
+   "title": "santa tell me 🎅🏻",
+   "date": "2026-12-25T13:30:23+00:00",
+   "url": "https://www.youtube.com/watch?v=JXoHpiAYcBs",
+   "image": "https://i.ytimg.com/vi/JXoHpiAYcBs/hqdefault.jpg"
+  },
   {
    "id": "news-20261225-gayo-live-tw",
    "source": "news",
@@ -33,6 +49,30 @@
    "date": "2026-12-25",
    "url": "https://www.starnewskorea.com/pop-culture/2026/12/25/2026122515183529736",
    "summary": "12/25 於高陽 KINTEX 舉行，成員在紅毯上向鏡頭揮手問候。"
+  },
+  {
+   "id": "news-20261225-gayo-stage",
+   "source": "news",
+   "title": "SBS 歌謠大戰演出 CHOOM、SUGAR HONEY ICE TEA",
+   "date": "2026-12-25",
+   "url": "https://www.soompi.com/article/1900481wpp/watch-performances-from-2026-sbs-gayo-daejeon-day-2",
+   "summary": "12/25 第二天於高陽 KINTEX 登台，連唱兩首今年的歌曲。"
+  },
+  {
+   "id": "wv-20261225-xmas-group",
+   "source": "weverse",
+   "title": "團體聖誕問候：感謝 MONSTIEZ 一起度過歌謠大戰",
+   "date": "2026-12-25",
+   "url": "https://t.me/BABYMONSTER/9648",
+   "summary": "官方在 Weverse 發文並附上兩張照片（粉絲頻道轉載）。"
+  },
+  {
+   "id": "wv-20261225-xmas-members",
+   "source": "weverse",
+   "title": "RUKA、ASA、RORA、CHIQUITA 在 Weverse 祝聖誕快樂",
+   "date": "2026-12-25",
+   "url": "https://t.me/BABYMONSTER/9643",
+   "summary": "四位成員分別留言問候，RUKA、ASA 與 RORA 也分享了照片（粉絲頻道轉載）。"
   },
   {
    "id": "yt-KUwamo6MS0Q",
@@ -456,46 +496,6 @@
    "date": "2026-11-24T04:24:53+00:00",
    "url": "https://www.youtube.com/watch?v=XWTQoR7nMbs",
    "image": "https://i.ytimg.com/vi/XWTQoR7nMbs/hqdefault.jpg"
-  },
-  {
-   "id": "yt-M6ylQPjhVgA",
-   "source": "youtube",
-   "title": "🎁 RUKA & PHARITA's 'DESERVE' M/V REACTION",
-   "date": "2026-11-24T04:24:53+00:00",
-   "url": "https://www.youtube.com/watch?v=M6ylQPjhVgA",
-   "image": "https://i.ytimg.com/vi/M6ylQPjhVgA/hqdefault.jpg"
-  },
-  {
-   "id": "yt-ZHbUyyCW-hY",
-   "source": "youtube",
-   "title": "BABYMONSTER - 'DESERVE' M/V MAKING FILM",
-   "date": "2026-11-24T04:24:53+00:00",
-   "url": "https://www.youtube.com/watch?v=ZHbUyyCW-hY",
-   "image": "https://i.ytimg.com/vi/ZHbUyyCW-hY/hqdefault.jpg"
-  },
-  {
-   "id": "yt-mHZKmP58CG4",
-   "source": "youtube",
-   "title": "BABYMONSTER - 'DESERVE' RECORDING BEHIND",
-   "date": "2026-11-24T04:24:53+00:00",
-   "url": "https://www.youtube.com/watch?v=mHZKmP58CG4",
-   "image": "https://i.ytimg.com/vi/mHZKmP58CG4/hqdefault.jpg"
-  },
-  {
-   "id": "yt-m_i-GOI4KyM",
-   "source": "youtube",
-   "title": "2 + 2 = 🖤",
-   "date": "2026-11-23T07:00:06+00:00",
-   "url": "https://www.youtube.com/watch?v=m_i-GOI4KyM",
-   "image": "https://i.ytimg.com/vi/m_i-GOI4KyM/hqdefault.jpg"
-  },
-  {
-   "id": "yt-xPNgOjsMweY",
-   "source": "youtube",
-   "title": "Oh my oh MAMA 지금 이 순간! Thank you MONSTIEZ! 🏆❤️",
-   "date": "2026-11-22T07:00:16+00:00",
-   "url": "https://www.youtube.com/watch?v=xPNgOjsMweY",
-   "image": "https://i.ytimg.com/vi/xPNgOjsMweY/hqdefault.jpg"
   }
  ]
 }
