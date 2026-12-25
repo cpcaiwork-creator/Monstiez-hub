@@ -1,23 +1,31 @@
 {
- "updated": "2026-12-24T21:23:53+00:00",
+ "updated": "2026-12-25T03:51:31+00:00",
  "status": {
   "youtube": {
    "ok": true,
-   "at": "2026-12-24T21:23:53+00:00",
+   "at": "2026-12-25T03:51:31+00:00",
    "count": 15
   },
   "yg": {
    "ok": true,
-   "at": "2026-12-24T21:23:53+00:00",
+   "at": "2026-12-25T03:51:31+00:00",
    "count": 10
   },
   "check": {
    "ok": true,
-   "at": "2026-12-24T20:51:50+00:00",
-   "count": 3
+   "at": "2026-12-25T03:51:18+00:00",
+   "count": 2
   }
  },
  "items": [
+  {
+   "id": "news-20261225-gayo-live-tw",
+   "source": "news",
+   "title": "SBS 歌謠大戰今日登場，台灣 16:30 直播",
+   "date": "2026-12-25",
+   "url": "https://news.tvbs.com.tw/entertainment/jk-pop/4062390",
+   "summary": "台灣時間 13:30 紅毯、16:30 開演，TVBS 42 台與 CATCHPLAY+ 直播，BABYMONSTER 在今日陣容。"
+  },
   {
    "id": "yt-KUwamo6MS0Q",
    "source": "youtube",
@@ -49,6 +57,14 @@
    "date": "2026-12-24",
    "url": "https://t.me/BABYMONSTER/9560",
    "summary": "ASA 問 MONSTIEZ 平安夜在做什麼，RORA 也留言問候（粉絲頻道轉載）。"
+  },
+  {
+   "id": "news-20261224-live-album-itunes",
+   "source": "news",
+   "title": "CHOOM 巡演現場專輯登上 iTunes 全球榜第 19",
+   "date": "2026-12-24",
+   "url": "https://t.me/BABYMONSTER/9571",
+   "summary": "現場專輯首度進榜即排名第 19（粉絲頻道整理）。"
   },
   {
    "id": "yt-4jggxakZoCg",
@@ -480,22 +496,6 @@
    "date": "2026-11-20T07:00:20+00:00",
    "url": "https://www.youtube.com/watch?v=UHOzGcvMpzo",
    "image": "https://i.ytimg.com/vi/UHOzGcvMpzo/hqdefault.jpg"
-  },
-  {
-   "id": "yt-oC6brLXQe4I",
-   "source": "youtube",
-   "title": "BABYMONSTER - 'DESERVE' M/V",
-   "date": "2026-10-25T04:24:53+00:00",
-   "url": "https://www.youtube.com/watch?v=oC6brLXQe4I",
-   "image": "https://i.ytimg.com/vi/oC6brLXQe4I/hqdefault.jpg"
-  },
-  {
-   "id": "yt-8Uef8wOBUs0",
-   "source": "youtube",
-   "title": "BABYMONSTER - WORLD TOUR [춤 (CHOOM)] BEHIND in JAPAN #3",
-   "date": "2026-10-25T04:24:53+00:00",
-   "url": "https://www.youtube.com/watch?v=8Uef8wOBUs0",
-   "image": "https://i.ytimg.com/vi/8Uef8wOBUs0/hqdefault.jpg"
   }
  ]
 }
