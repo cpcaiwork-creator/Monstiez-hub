@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-25T04:41:14+00:00",
+ "updated": "2026-12-25T08:51:33+00:00",
  "status": {
   "youtube": {
    "ok": true,
-   "at": "2026-12-25T04:41:14+00:00",
+   "at": "2026-12-25T08:51:33+00:00",
    "count": 15
   },
   "yg": {
    "ok": true,
-   "at": "2026-12-25T04:41:14+00:00",
+   "at": "2026-12-25T08:51:33+00:00",
    "count": 10
   },
   "check": {
    "ok": true,
-   "at": "2026-12-25T03:51:18+00:00",
-   "count": 2
+   "at": "2026-12-25T08:51:20+00:00",
+   "count": 1
   }
  },
  "items": [
@@ -25,6 +25,14 @@
    "date": "2026-12-25",
    "url": "https://news.tvbs.com.tw/entertainment/jk-pop/4062390",
    "summary": "台灣時間 13:30 紅毯、16:30 開演，TVBS 42 台與 CATCHPLAY+ 直播，BABYMONSTER 在今日陣容。"
+  },
+  {
+   "id": "news-20261225-gayo-redcarpet",
+   "source": "news",
+   "title": "全白造型亮相 SBS 歌謠大戰 30 週年紅毯",
+   "date": "2026-12-25",
+   "url": "https://www.starnewskorea.com/pop-culture/2026/12/25/2026122515183529736",
+   "summary": "12/25 於高陽 KINTEX 舉行，成員在紅毯上向鏡頭揮手問候。"
   },
   {
    "id": "yt-KUwamo6MS0Q",
@@ -488,14 +496,6 @@
    "date": "2026-11-22T07:00:16+00:00",
    "url": "https://www.youtube.com/watch?v=xPNgOjsMweY",
    "image": "https://i.ytimg.com/vi/xPNgOjsMweY/hqdefault.jpg"
-  },
-  {
-   "id": "yt-UHOzGcvMpzo",
-   "source": "youtube",
-   "title": "Ta-da! 🖤💛",
-   "date": "2026-11-20T07:00:20+00:00",
-   "url": "https://www.youtube.com/watch?v=UHOzGcvMpzo",
-   "image": "https://i.ytimg.com/vi/UHOzGcvMpzo/hqdefault.jpg"
   }
  ]
 }
