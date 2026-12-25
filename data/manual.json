@@ -2,10 +2,26 @@
  "note": "Add Weverse, Instagram or news items here. Each needs id, source (weverse, instagram, yg or news), title, date (YYYY-MM-DD) and an https url.",
  "checked": {
   "ok": true,
-  "at": "2026-12-24T20:51:50+00:00",
-  "count": 3
+  "at": "2026-12-25T03:51:18+00:00",
+  "count": 2
  },
  "items": [
+  {
+   "id": "news-20261225-gayo-live-tw",
+   "source": "news",
+   "title": "SBS 歌謠大戰今日登場，台灣 16:30 直播",
+   "date": "2026-12-25",
+   "url": "https://news.tvbs.com.tw/entertainment/jk-pop/4062390",
+   "summary": "台灣時間 13:30 紅毯、16:30 開演，TVBS 42 台與 CATCHPLAY+ 直播，BABYMONSTER 在今日陣容。"
+  },
+  {
+   "id": "news-20261224-live-album-itunes",
+   "source": "news",
+   "title": "CHOOM 巡演現場專輯登上 iTunes 全球榜第 19",
+   "date": "2026-12-24",
+   "url": "https://t.me/BABYMONSTER/9571",
+   "summary": "現場專輯首度進榜即排名第 19（粉絲頻道整理）。"
+  },
   {
    "id": "wv-20261224-year-review",
    "source": "weverse",
