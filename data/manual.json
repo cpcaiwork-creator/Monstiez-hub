@@ -2,10 +2,26 @@
  "note": "Add Weverse, Instagram or news items here. Each needs id, source (weverse, instagram, yg or news), title, date (YYYY-MM-DD) and an https url.",
  "checked": {
   "ok": true,
-  "at": "2026-12-26T08:50:57+00:00",
-  "count": 0
+  "at": "2026-12-26T20:51:27+00:00",
+  "count": 2
  },
  "items": [
+  {
+   "id": "wv-20261226-ahyeon-1000days",
+   "source": "weverse",
+   "title": "AHYEON 在 Weverse 慶祝出道 1000 天",
+   "date": "2026-12-26",
+   "url": "https://t.me/BABYMONSTER/9684",
+   "summary": "她感謝 MONSTIEZ 一路支持，也補上遲來的 1000 天祝賀（粉絲頻道轉載）。"
+  },
+  {
+   "id": "wv-20261226-ahyeon-lastpages",
+   "source": "weverse",
+   "title": "AHYEON 分享今年最後的貼文，補祝聖誕快樂",
+   "date": "2026-12-26",
+   "url": "https://weverse.io/babymonster/artist/0-182273970",
+   "summary": "她在 Weverse 寫下「Last pages of the year」，並向 MONSTIEZ 補上聖誕祝福。"
+  },
   {
    "id": "news-20261226-gayo-views",
    "source": "news",
