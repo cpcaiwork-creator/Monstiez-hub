@@ -1,23 +1,31 @@
 {
- "updated": "2026-12-25T21:23:11+00:00",
+ "updated": "2026-12-26T03:51:13+00:00",
  "status": {
   "youtube": {
    "ok": true,
-   "at": "2026-12-25T21:23:11+00:00",
+   "at": "2026-12-26T03:51:13+00:00",
    "count": 15
   },
   "yg": {
    "ok": true,
-   "at": "2026-12-25T21:23:11+00:00",
+   "at": "2026-12-26T03:51:13+00:00",
    "count": 10
   },
   "check": {
    "ok": true,
-   "at": "2026-12-25T20:51:25+00:00",
-   "count": 3
+   "at": "2026-12-26T03:51:00+00:00",
+   "count": 1
   }
  },
  "items": [
+  {
+   "id": "news-20261226-gayo-views",
+   "source": "news",
+   "title": "歌謠大戰舞台影片 12 小時破 148 萬觀看",
+   "date": "2026-12-26",
+   "url": "https://www.bntnews.co.kr/article/view/bnt202612260093",
+   "summary": "12/25 演出影片觀看數為第二天出演陣容中最高。"
+  },
   {
    "id": "yt-1bYcmNT_Y2k",
    "source": "youtube",
@@ -488,14 +496,6 @@
    "date": "2026-11-24T05:30:22+00:00",
    "url": "https://www.youtube.com/watch?v=NCG5JRKsRac",
    "image": "https://i.ytimg.com/vi/NCG5JRKsRac/hqdefault.jpg"
-  },
-  {
-   "id": "yt-XWTQoR7nMbs",
-   "source": "youtube",
-   "title": "BABYMONSTER - 'DESERVE' MUSIC SHOW BEHIND",
-   "date": "2026-11-24T04:24:53+00:00",
-   "url": "https://www.youtube.com/watch?v=XWTQoR7nMbs",
-   "image": "https://i.ytimg.com/vi/XWTQoR7nMbs/hqdefault.jpg"
   }
  ]
 }
