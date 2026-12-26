@@ -1,23 +1,31 @@
 {
- "updated": "2026-12-26T04:31:58+00:00",
+ "updated": "2026-12-26T08:51:11+00:00",
  "status": {
   "youtube": {
    "ok": true,
-   "at": "2026-12-26T04:31:58+00:00",
+   "at": "2026-12-26T08:51:11+00:00",
    "count": 15
   },
   "yg": {
    "ok": true,
-   "at": "2026-12-26T04:31:58+00:00",
+   "at": "2026-12-26T08:51:11+00:00",
    "count": 10
   },
   "check": {
    "ok": true,
-   "at": "2026-12-26T03:51:00+00:00",
-   "count": 1
+   "at": "2026-12-26T08:50:57+00:00",
+   "count": 0
   }
  },
  "items": [
+  {
+   "id": "yt-_XBGx0ebyBw",
+   "source": "youtube",
+   "title": "Oceania tour memories 📸",
+   "date": "2026-12-26T04:00:09+00:00",
+   "url": "https://www.youtube.com/watch?v=_XBGx0ebyBw",
+   "image": "https://i.ytimg.com/vi/_XBGx0ebyBw/hqdefault.jpg"
+  },
   {
    "id": "news-20261226-gayo-views",
    "source": "news",
@@ -488,14 +496,6 @@
    "date": "2026-11-26T04:32:59+00:00",
    "url": "https://www.youtube.com/watch?v=XWTQoR7nMbs",
    "image": "https://i.ytimg.com/vi/XWTQoR7nMbs/hqdefault.jpg"
-  },
-  {
-   "id": "yt-M6ylQPjhVgA",
-   "source": "youtube",
-   "title": "🎁 RUKA & PHARITA's 'DESERVE' M/V REACTION",
-   "date": "2026-11-26T04:32:59+00:00",
-   "url": "https://www.youtube.com/watch?v=M6ylQPjhVgA",
-   "image": "https://i.ytimg.com/vi/M6ylQPjhVgA/hqdefault.jpg"
   }
  ]
 }
