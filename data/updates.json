@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-26T03:51:13+00:00",
+ "updated": "2026-12-26T04:31:58+00:00",
  "status": {
   "youtube": {
    "ok": true,
-   "at": "2026-12-26T03:51:13+00:00",
+   "at": "2026-12-26T04:31:58+00:00",
    "count": 15
   },
   "yg": {
    "ok": true,
-   "at": "2026-12-26T03:51:13+00:00",
+   "at": "2026-12-26T04:31:58+00:00",
    "count": 10
   },
   "check": {
@@ -482,20 +482,20 @@
    "image": "https://i.ytimg.com/vi/T-IG86NChEw/hqdefault.jpg"
   },
   {
-   "id": "yt-1nDz0VmpjkA",
+   "id": "yt-XWTQoR7nMbs",
    "source": "youtube",
-   "title": "⋆˚⊹ ❥･•",
-   "date": "2026-11-25T09:00:11+00:00",
-   "url": "https://www.youtube.com/watch?v=1nDz0VmpjkA",
-   "image": "https://i.ytimg.com/vi/1nDz0VmpjkA/hqdefault.jpg"
+   "title": "BABYMONSTER - 'DESERVE' MUSIC SHOW BEHIND",
+   "date": "2026-11-26T04:32:59+00:00",
+   "url": "https://www.youtube.com/watch?v=XWTQoR7nMbs",
+   "image": "https://i.ytimg.com/vi/XWTQoR7nMbs/hqdefault.jpg"
   },
   {
-   "id": "yt-NCG5JRKsRac",
+   "id": "yt-M6ylQPjhVgA",
    "source": "youtube",
-   "title": "僕らが創る世界 🦥🐰❣️",
-   "date": "2026-11-24T05:30:22+00:00",
-   "url": "https://www.youtube.com/watch?v=NCG5JRKsRac",
-   "image": "https://i.ytimg.com/vi/NCG5JRKsRac/hqdefault.jpg"
+   "title": "🎁 RUKA & PHARITA's 'DESERVE' M/V REACTION",
+   "date": "2026-11-26T04:32:59+00:00",
+   "url": "https://www.youtube.com/watch?v=M6ylQPjhVgA",
+   "image": "https://i.ytimg.com/vi/M6ylQPjhVgA/hqdefault.jpg"
   }
  ]
 }
