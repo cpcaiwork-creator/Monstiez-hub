@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-27T04:37:08+00:00",
+ "updated": "2026-12-27T08:51:22+00:00",
  "status": {
   "youtube": {
    "ok": true,
-   "at": "2026-12-27T04:37:08+00:00",
+   "at": "2026-12-27T08:51:22+00:00",
    "count": 15
   },
   "yg": {
    "ok": true,
-   "at": "2026-12-27T04:37:08+00:00",
+   "at": "2026-12-27T08:51:22+00:00",
    "count": 10
   },
   "check": {
    "ok": true,
-   "at": "2026-12-27T03:51:35+00:00",
+   "at": "2026-12-27T08:51:09+00:00",
    "count": 1
   }
  },
@@ -25,6 +25,14 @@
    "date": "2026-12-27T03:00:00+00:00",
    "url": "https://yg-babymonster-official.jp/news/live-event/2953/",
    "summary": "YG 日本官網"
+  },
+  {
+   "id": "news-20261227-oppo-pharita-ruka",
+   "source": "news",
+   "title": "OPPO 公開 PHARITA、RUKA 的 Reno17 宣傳短片",
+   "date": "2026-12-27",
+   "url": "https://t.me/BABYMONSTER/9695",
+   "summary": "OPPO Reno17 系列分別釋出兩位成員的短片（粉絲頻道轉載）。"
   },
   {
    "id": "yt-g-nsApo971M",
@@ -489,13 +497,6 @@
    "date": "2026-12-02T08:00:22+00:00",
    "url": "https://www.youtube.com/watch?v=sey5Cgr_9eA",
    "image": "https://i.ytimg.com/vi/sey5Cgr_9eA/hqdefault.jpg"
-  },
-  {
-   "id": "news-20261202-fns",
-   "source": "news",
-   "title": "出演日本 FNS 歌謠祭",
-   "date": "2026-12-02",
-   "url": "https://x.com/forbabymonster/status/2117407858249904429"
   }
  ]
 }
