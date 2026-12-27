@@ -1,23 +1,31 @@
 {
- "updated": "2026-12-26T21:20:04+00:00",
+ "updated": "2026-12-27T03:51:50+00:00",
  "status": {
   "youtube": {
    "ok": true,
-   "at": "2026-12-26T21:20:04+00:00",
+   "at": "2026-12-27T03:51:50+00:00",
    "count": 15
   },
   "yg": {
    "ok": true,
-   "at": "2026-12-26T21:20:04+00:00",
+   "at": "2026-12-27T03:51:50+00:00",
    "count": 10
   },
   "check": {
    "ok": true,
-   "at": "2026-12-26T20:51:27+00:00",
-   "count": 2
+   "at": "2026-12-27T03:51:35+00:00",
+   "count": 1
   }
  },
  "items": [
+  {
+   "id": "ygjp-2953",
+   "source": "yg",
+   "title": "『2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] ENCORE IN JAPAN』MONSTIEZ MOBILE (JP) 会員による先行抽選受付は本日まで！",
+   "date": "2026-12-27T03:00:00+00:00",
+   "url": "https://yg-babymonster-official.jp/news/live-event/2953/",
+   "summary": "YG 日本官網"
+  },
   {
    "id": "yt-g-nsApo971M",
    "source": "youtube",
@@ -217,6 +225,14 @@
    "date": "2026-12-21T11:00:00+00:00",
    "url": "https://yg-babymonster-official.jp/news/release/2944/",
    "summary": "YG 日本官網"
+  },
+  {
+   "id": "news-20261221-oppo-taipei-popup",
+   "source": "news",
+   "title": "OPPO × BABYMONSTER 台北快閃店 12/29 登場",
+   "date": "2026-12-21",
+   "url": "https://news.para-daily.com/2026/12/21/oppo-reno17-babymonster-collab/",
+   "summary": "至 2027/1/4，中山區 PPP 時尚藝文空間，設有 BABYMONSTER 主題拍照區。"
   },
   {
    "id": "news-20261218-baemoniez",
@@ -480,22 +496,6 @@
    "title": "出演日本 FNS 歌謠祭",
    "date": "2026-12-02",
    "url": "https://x.com/forbabymonster/status/2117407858249904429"
-  },
-  {
-   "id": "ygjp-2867",
-   "source": "yg",
-   "title": "THANKS MONSTIEZ POP-UP STORE 開催決定！（12/7追記）",
-   "date": "2026-12-01T09:00:00+00:00",
-   "url": "https://yg-babymonster-official.jp/news/pop-up-store/2867/",
-   "summary": "YG 日本官網"
-  },
-  {
-   "id": "ygjp-2864",
-   "source": "yg",
-   "title": "RUKA、ASAのSNIDEL Holiday Edition 特別ビジュアルが公開！",
-   "date": "2026-12-01T03:00:00+00:00",
-   "url": "https://yg-babymonster-official.jp/news/other/2864/",
-   "summary": "YG 日本官網"
   }
  ]
 }
