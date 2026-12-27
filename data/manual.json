@@ -2,10 +2,18 @@
  "note": "Add Weverse, Instagram or news items here. Each needs id, source (weverse, instagram, yg or news), title, date (YYYY-MM-DD) and an https url.",
  "checked": {
   "ok": true,
-  "at": "2026-12-27T03:51:35+00:00",
+  "at": "2026-12-27T08:51:09+00:00",
   "count": 1
  },
  "items": [
+  {
+   "id": "news-20261227-oppo-pharita-ruka",
+   "source": "news",
+   "title": "OPPO 公開 PHARITA、RUKA 的 Reno17 宣傳短片",
+   "date": "2026-12-27",
+   "url": "https://t.me/BABYMONSTER/9695",
+   "summary": "OPPO Reno17 系列分別釋出兩位成員的短片（粉絲頻道轉載）。"
+  },
   {
    "id": "wv-20261226-ahyeon-1000days",
    "source": "weverse",
