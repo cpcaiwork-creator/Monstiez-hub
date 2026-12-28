@@ -1,23 +1,31 @@
 {
- "updated": "2026-12-28T04:53:16+00:00",
+ "updated": "2026-12-28T08:52:15+00:00",
  "status": {
   "youtube": {
    "ok": true,
-   "at": "2026-12-28T04:53:16+00:00",
+   "at": "2026-12-28T08:52:15+00:00",
    "count": 15
   },
   "yg": {
    "ok": true,
-   "at": "2026-12-28T04:53:16+00:00",
+   "at": "2026-12-28T08:52:15+00:00",
    "count": 10
   },
   "check": {
    "ok": true,
-   "at": "2026-12-28T03:51:24+00:00",
-   "count": 2
+   "at": "2026-12-28T08:51:44+00:00",
+   "count": 3
   }
  },
  "items": [
+  {
+   "id": "yt-klrSTP0VPi0",
+   "source": "youtube",
+   "title": "Everybody CHOOM now 🩷🪽",
+   "date": "2026-12-28T06:00:24+00:00",
+   "url": "https://www.youtube.com/watch?v=klrSTP0VPi0",
+   "image": "https://i.ytimg.com/vi/klrSTP0VPi0/hqdefault.jpg"
+  },
   {
    "id": "yg-20261228-kaohsiung-encore",
    "source": "yg",
@@ -33,6 +41,30 @@
    "date": "2026-12-28",
    "url": "https://www.allkpop.com/article/2026/12/babymonster-top-youtube-views-among-44-acts-at-sbs-gayo-daejeon-for-third-year",
    "summary": "統計至 12/28 上午 9 點（韓國時間），連續第三年拿下 SBS 歌謠大戰觀看數第一。"
+  },
+  {
+   "id": "ig-20261228-ruka-chiquita-choom",
+   "source": "instagram",
+   "title": "RUKA、CHIQUITA 短影片：Everybody choom now",
+   "date": "2026-12-28",
+   "url": "https://t.me/BABYMONSTER/9710",
+   "summary": "影片同步發布於 Instagram、YouTube 與 TikTok（粉絲頻道轉載）。"
+  },
+  {
+   "id": "news-20261228-oppo-reno17-tw",
+   "source": "news",
+   "title": "OPPO Reno17 在台發表，買手機可拿 BABYMONSTER 聯名配件",
+   "date": "2026-12-28",
+   "url": "https://mashdigi.com/oppo-reno17-series-launch-taiwan/",
+   "summary": "1/4 開賣；12/29 起的台北快閃店完成打卡任務，可獲聯名小卡、卡包、隨身鏡或卡套。"
+  },
+  {
+   "id": "news-20261228-oppo-ahyeon-asa",
+   "source": "news",
+   "title": "OPPO 接著公開 AHYEON、ASA 的 Reno17 宣傳內容",
+   "date": "2026-12-28",
+   "url": "https://t.me/BABYMONSTER/9700",
+   "summary": "繼 PHARITA、RUKA 之後，也釋出團體宣傳照（粉絲頻道轉載）。"
   },
   {
    "id": "ygjp-2957",
@@ -465,38 +497,6 @@
    "date": "2026-12-04T09:00:03+00:00",
    "url": "https://www.youtube.com/watch?v=c8zyTHzVTnE",
    "image": "https://i.ytimg.com/vi/c8zyTHzVTnE/hqdefault.jpg"
-  },
-  {
-   "id": "ygjp-2891",
-   "source": "yg",
-   "title": "BABYMONSTER × NAKAKI PANTZ コラボグッズ販売決定！",
-   "date": "2026-12-04T09:00:00+00:00",
-   "url": "https://yg-babymonster-official.jp/news/goods/2891/",
-   "summary": "YG 日本官網"
-  },
-  {
-   "id": "yt-geOOB_XQkbA",
-   "source": "youtube",
-   "title": "베스트 프렌드 이름 대기…🤕",
-   "date": "2026-12-04T06:00:01+00:00",
-   "url": "https://www.youtube.com/watch?v=geOOB_XQkbA",
-   "image": "https://i.ytimg.com/vi/geOOB_XQkbA/hqdefault.jpg"
-  },
-  {
-   "id": "ygjp-2882",
-   "source": "yg",
-   "title": "『2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] ENCORE IN JAPAN』MONSTIEZ (JP) W会員先行抽選受付スタート！",
-   "date": "2026-12-03T09:00:00+00:00",
-   "url": "https://yg-babymonster-official.jp/news/live-event/2882/",
-   "summary": "YG 日本官網"
-  },
-  {
-   "id": "yt-8OvnZI8MXtI",
-   "source": "youtube",
-   "title": "ɪ ᴀᴍ ʏᴏᴜʀ ᴍᴏʀɴɪɴɢ ☀️",
-   "date": "2026-12-03T06:00:28+00:00",
-   "url": "https://www.youtube.com/watch?v=8OvnZI8MXtI",
-   "image": "https://i.ytimg.com/vi/8OvnZI8MXtI/hqdefault.jpg"
   }
  ]
 }
