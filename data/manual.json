@@ -2,10 +2,26 @@
  "note": "Add Weverse, Instagram or news items here. Each needs id, source (weverse, instagram, yg or news), title, date (YYYY-MM-DD) and an https url.",
  "checked": {
   "ok": true,
-  "at": "2026-12-27T20:51:12+00:00",
-  "count": 0
+  "at": "2026-12-28T03:51:24+00:00",
+  "count": 2
  },
  "items": [
+  {
+   "id": "yg-20261228-kaohsiung-encore",
+   "source": "yg",
+   "title": "CHOOM 巡演加開高雄安可場：2027/4/29–30",
+   "date": "2026-12-28",
+   "url": "https://yg-life.com/archives/198383",
+   "summary": "YG 宣布於高雄巨蛋連開兩天，是首次在高雄舉辦單獨演唱會；開演時間與售票資訊尚未公布。"
+  },
+  {
+   "id": "news-20261228-gayo-top",
+   "source": "news",
+   "title": "歌謠大戰舞台影片破 379 萬觀看，44 組中居冠",
+   "date": "2026-12-28",
+   "url": "https://www.allkpop.com/article/2026/12/babymonster-top-youtube-views-among-44-acts-at-sbs-gayo-daejeon-for-third-year",
+   "summary": "統計至 12/28 上午 9 點（韓國時間），連續第三年拿下 SBS 歌謠大戰觀看數第一。"
+  },
   {
    "id": "news-20261227-oppo-pharita-ruka",
    "source": "news",
