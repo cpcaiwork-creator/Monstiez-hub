@@ -2,10 +2,34 @@
  "note": "Add Weverse, Instagram or news items here. Each needs id, source (weverse, instagram, yg or news), title, date (YYYY-MM-DD) and an https url.",
  "checked": {
   "ok": true,
-  "at": "2026-12-28T03:51:24+00:00",
-  "count": 2
+  "at": "2026-12-28T08:51:44+00:00",
+  "count": 3
  },
  "items": [
+  {
+   "id": "ig-20261228-ruka-chiquita-choom",
+   "source": "instagram",
+   "title": "RUKA、CHIQUITA 短影片：Everybody choom now",
+   "date": "2026-12-28",
+   "url": "https://t.me/BABYMONSTER/9710",
+   "summary": "影片同步發布於 Instagram、YouTube 與 TikTok（粉絲頻道轉載）。"
+  },
+  {
+   "id": "news-20261228-oppo-reno17-tw",
+   "source": "news",
+   "title": "OPPO Reno17 在台發表，買手機可拿 BABYMONSTER 聯名配件",
+   "date": "2026-12-28",
+   "url": "https://mashdigi.com/oppo-reno17-series-launch-taiwan/",
+   "summary": "1/4 開賣；12/29 起的台北快閃店完成打卡任務，可獲聯名小卡、卡包、隨身鏡或卡套。"
+  },
+  {
+   "id": "news-20261228-oppo-ahyeon-asa",
+   "source": "news",
+   "title": "OPPO 接著公開 AHYEON、ASA 的 Reno17 宣傳內容",
+   "date": "2026-12-28",
+   "url": "https://t.me/BABYMONSTER/9700",
+   "summary": "繼 PHARITA、RUKA 之後，也釋出團體宣傳照（粉絲頻道轉載）。"
+  },
   {
    "id": "yg-20261228-kaohsiung-encore",
    "source": "yg",
