@@ -1,23 +1,31 @@
 {
- "updated": "2026-12-28T09:46:31+00:00",
+ "updated": "2026-12-28T20:51:30+00:00",
  "status": {
   "youtube": {
    "ok": true,
-   "at": "2026-12-28T09:46:31+00:00",
+   "at": "2026-12-28T20:51:30+00:00",
    "count": 15
   },
   "yg": {
    "ok": true,
-   "at": "2026-12-28T09:46:31+00:00",
+   "at": "2026-12-28T20:51:30+00:00",
    "count": 10
   },
   "check": {
    "ok": true,
-   "at": "2026-12-28T08:51:44+00:00",
-   "count": 3
+   "at": "2026-12-28T20:51:16+00:00",
+   "count": 2
   }
  },
  "items": [
+  {
+   "id": "wv-20261229-ruka-ruala",
+   "source": "weverse",
+   "title": "RUKA 在 Weverse 發文：🐨RUALA🐨",
+   "date": "2026-12-29",
+   "url": "https://t.me/BABYMONSTER/9769",
+   "summary": "RUKA 以無尾熊表情符號更新貼文（粉絲頻道轉載）。"
+  },
   {
    "id": "ygjp-2960",
    "source": "yg",
@@ -73,6 +81,14 @@
    "date": "2026-12-28",
    "url": "https://t.me/BABYMONSTER/9700",
    "summary": "繼 PHARITA、RUKA 之後，也釋出團體宣傳照（粉絲頻道轉載）。"
+  },
+  {
+   "id": "wv-20261228-pharita-photos",
+   "source": "weverse",
+   "title": "PHARITA 在 Weverse 大量更新貼文",
+   "date": "2026-12-28",
+   "url": "https://t.me/BABYMONSTER/9713",
+   "summary": "粉絲頻道分成五篇轉載她當晚的更新內容。"
   },
   {
    "id": "ygjp-2957",
@@ -481,22 +497,6 @@
    "date": "2026-12-08T09:00:02+00:00",
    "url": "https://www.youtube.com/watch?v=D1AoFKNi_lY",
    "image": "https://i.ytimg.com/vi/D1AoFKNi_lY/hqdefault.jpg"
-  },
-  {
-   "id": "ygjp-2898",
-   "source": "yg",
-   "title": "『2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] ENCORE IN JAPAN』MONSTIEZ (JP) W会員による先行抽選受付は本日まで！",
-   "date": "2026-12-07T03:00:00+00:00",
-   "url": "https://yg-babymonster-official.jp/news/live-event/2898/",
-   "summary": "YG 日本官網"
-  },
-  {
-   "id": "ygjp-2895",
-   "source": "yg",
-   "title": "LUCKY BAG 発売決定！",
-   "date": "2026-12-04T10:00:00+00:00",
-   "url": "https://yg-babymonster-official.jp/news/pop-up-store/2895/",
-   "summary": "YG 日本官網"
   }
  ]
 }
