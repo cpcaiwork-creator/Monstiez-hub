@@ -1,23 +1,39 @@
 {
- "updated": "2026-12-27T21:20:31+00:00",
+ "updated": "2026-12-28T03:51:37+00:00",
  "status": {
   "youtube": {
    "ok": true,
-   "at": "2026-12-27T21:20:31+00:00",
+   "at": "2026-12-28T03:51:37+00:00",
    "count": 15
   },
   "yg": {
    "ok": true,
-   "at": "2026-12-27T21:20:31+00:00",
+   "at": "2026-12-28T03:51:37+00:00",
    "count": 10
   },
   "check": {
    "ok": true,
-   "at": "2026-12-27T20:51:12+00:00",
-   "count": 0
+   "at": "2026-12-28T03:51:24+00:00",
+   "count": 2
   }
  },
  "items": [
+  {
+   "id": "yg-20261228-kaohsiung-encore",
+   "source": "yg",
+   "title": "CHOOM 巡演加開高雄安可場：2027/4/29–30",
+   "date": "2026-12-28",
+   "url": "https://yg-life.com/archives/198383",
+   "summary": "YG 宣布於高雄巨蛋連開兩天，是首次在高雄舉辦單獨演唱會；開演時間與售票資訊尚未公布。"
+  },
+  {
+   "id": "news-20261228-gayo-top",
+   "source": "news",
+   "title": "歌謠大戰舞台影片破 379 萬觀看，44 組中居冠",
+   "date": "2026-12-28",
+   "url": "https://www.allkpop.com/article/2026/12/babymonster-top-youtube-views-among-44-acts-at-sbs-gayo-daejeon-for-third-year",
+   "summary": "統計至 12/28 上午 9 點（韓國時間），連續第三年拿下 SBS 歌謠大戰觀看數第一。"
+  },
   {
    "id": "ygjp-2957",
    "source": "yg",
@@ -481,22 +497,6 @@
    "date": "2026-12-03T06:00:28+00:00",
    "url": "https://www.youtube.com/watch?v=8OvnZI8MXtI",
    "image": "https://i.ytimg.com/vi/8OvnZI8MXtI/hqdefault.jpg"
-  },
-  {
-   "id": "ygjp-2878",
-   "source": "yg",
-   "title": "『2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] ENCORE IN JAPAN』が開催決定！",
-   "date": "2026-12-03T03:00:00+00:00",
-   "url": "https://yg-babymonster-official.jp/news/live-event/2878/",
-   "summary": "YG 日本官網"
-  },
-  {
-   "id": "news-20261203-tour2027",
-   "source": "news",
-   "title": "CHOOM 巡演加開拉丁美洲、歐洲與安可場",
-   "date": "2026-12-03",
-   "url": "https://www.koreajoongangdaily.com/entertainment/babymonster-to-embark-on-first-european-latin-american-tour/13004256",
-   "summary": "2027 年 3–4 月首度前往拉美與歐洲，5/7–9 首爾 KSPO Dome 終場。"
   }
  ]
 }
