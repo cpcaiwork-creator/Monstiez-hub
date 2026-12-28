@@ -2,10 +2,26 @@
  "note": "Add Weverse, Instagram or news items here. Each needs id, source (weverse, instagram, yg or news), title, date (YYYY-MM-DD) and an https url.",
  "checked": {
   "ok": true,
-  "at": "2026-12-28T08:51:44+00:00",
-  "count": 3
+  "at": "2026-12-28T20:51:16+00:00",
+  "count": 2
  },
  "items": [
+  {
+   "id": "wv-20261229-ruka-ruala",
+   "source": "weverse",
+   "title": "RUKA 在 Weverse 發文：🐨RUALA🐨",
+   "date": "2026-12-29",
+   "url": "https://t.me/BABYMONSTER/9769",
+   "summary": "RUKA 以無尾熊表情符號更新貼文（粉絲頻道轉載）。"
+  },
+  {
+   "id": "wv-20261228-pharita-photos",
+   "source": "weverse",
+   "title": "PHARITA 在 Weverse 大量更新貼文",
+   "date": "2026-12-28",
+   "url": "https://t.me/BABYMONSTER/9713",
+   "summary": "粉絲頻道分成五篇轉載她當晚的更新內容。"
+  },
   {
    "id": "ig-20261228-ruka-chiquita-choom",
    "source": "instagram",
