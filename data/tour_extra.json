@@ -1,0 +1,4 @@
+{
+ "note": "New tour dates added by the daily check. Each show: [start YYYY-MM-DD, end YYYY-MM-DD, city (English), 地點 (中文, e.g. 台灣・高雄), region (台灣/亞洲/大洋洲/美洲/歐洲), venue, note (中文, e.g. 安可場・售票待公布), info url (https), ticket url (https or empty)]. The app skips a show already in its built-in list (same city and start date).",
+ "shows": []
+}

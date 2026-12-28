@@ -224,7 +224,7 @@ nav a.on b{color:var(--wine)}
   <div class="head"><h2 class="disp">演唱會行程</h2><p>時間皆為當地時間</p></div>
   <div class="filters" id="rf"></div>
   <div id="tourlist"></div>
-  <p class="src">資料來源：<a href="https://yg-babymonster.com/concert/worldtourchoom">YG 官方巡演頁</a>、Weverse、各地售票商與 <a href="https://en.wikipedia.org/wiki/Choom_World_Tour">Wikipedia</a>，2026/12/12 核對。2027 年拉丁美洲、歐洲、Coachella 與安可場已公布，售票資訊見官方公告。</p>
+  <p class="src">資料來源：<a href="https://yg-babymonster.com/concert/worldtourchoom">YG 官方巡演頁</a>、Weverse、各地售票商與 <a href="https://en.wikipedia.org/wiki/Choom_World_Tour">Wikipedia</a>，2026/12/12 核對。2027 年拉丁美洲、歐洲、Coachella 與安可場（埼玉、高雄、首爾）已公布，售票資訊見官方公告。</p>
 </section>
 
 <section id="music">
@@ -283,7 +283,7 @@ nav a.on b{color:var(--wine)}
 const YGT="https://yg-babymonster.com/concert/worldtourchoom",TN="https://www.ticketnews.com/2026/12/babymonster-choom-world-tour-latin-america-europe/",JD="https://www.koreajoongangdaily.com/entertainment/babymonster-to-embark-on-first-european-latin-american-tour/13004256";
 const W="https://weverse.io/babymonster/notice/",JP="https://yg-babymonster-official.jp/live/2026-2027_worldtour_in_japan/";
 const SOLD=["Seoul","Kobe","Fukuoka","Yokohama","Chiba","Nagoya","Manila","Macau","Osaka","Jakarta","Bangkok","Kuala Lumpur","Taipei","Singapore","Auckland","Melbourne","Sydney"];
-const TOUR=[
+let TOUR=[
  ["2026-06-26","2026-06-28","Seoul","韓國・首爾","亞洲","Jamsil Indoor Stadium","06.26 8PM / 06.27 6PM / 06.28 5PM",W+"34281",""],
  ["2026-07-08","2026-07-09","Kobe","日本・神戶","亞洲","Glion Arena Kobe","07.08 6PM / 07.09 6PM",JP,""],
  ["2026-07-28","2026-07-29","Fukuoka","日本・福岡","亞洲","Marine Messe Fukuoka Hall A","07.28 6PM / 07.29 6PM",JP,""],
@@ -312,8 +312,17 @@ const TOUR=[
  ["2027-04-11","2027-04-11","Coachella W1","美國・印第奧","美洲","Coachella Valley Music and Arts Festival","音樂節",YGT,"https://www.coachella.com/"],
  ["2027-04-18","2027-04-18","Coachella W2","美國・印第奧","美洲","Coachella Valley Music and Arts Festival","音樂節",YGT,"https://www.coachella.com/"],
  ["2027-04-24","2027-04-25","Saitama","日本・埼玉","亞洲","GMO Arena Saitama","安可場","https://yg-babymonster-official.jp/live/2027_worldtour_in_japan/",""],
+ ["2027-04-29","2027-04-30","Kaohsiung","台灣・高雄","台灣","Kaohsiung Arena 高雄巨蛋","安可場・開演時間與售票待公布","https://yg-life.com/archives/198383",""],
  ["2027-05-07","2027-05-09","Seoul Finale","韓國・首爾","亞洲","KSPO Dome","安可場・巡演終場・Coming soon",YGT,""]
-].map(([s,e,c,zh,r,v,tm,info,tix])=>({id:"t-"+s+"-"+c.replace(/\W/g,""),s,e,c,zh,r,v,tm,info,tix,so:SOLD.includes(c)}));
+].map(tourRow);
+function tourRow([s,e,c,zh,r,v,tm,info,tix]){return{id:"t-"+s+"-"+c.replace(/\W/g,""),s,e,c,zh,r,v,tm,info,tix,so:SOLD.includes(c)}}
+// new dates found by the daily check (data/tour_extra.json) are added without an app update
+fetch("data/tour_extra.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{
+  const D=/^\d{4}-\d{2}-\d{2}$/,U=x=>!x||/^https:\/\//.test(x),REG=["台灣","亞洲","大洋洲","美洲","歐洲"];
+  const add=(j&&Array.isArray(j.shows)?j.shows:[]).filter(x=>Array.isArray(x)&&x.length===9&&D.test(x[0])&&D.test(x[1])&&x.slice(2,6).every(v=>typeof v==="string"&&v)&&REG.includes(x[4])&&U(x[7])&&U(x[8])).map(tourRow)
+    .filter(t=>!TOUR.some(o=>o.id===t.id||(o.c.toLowerCase()===t.c.toLowerCase()&&o.s===t.s)));
+  if(add.length){TOUR=TOUR.concat(add).sort((a,b)=>a.s<b.s?-1:a.s>b.s?1:0);renderAll()}
+}).catch(()=>{});
 
 const REL=[
  {id:"r-full2",d:"2027",tba:1,n:"NEW ALBUM",k:"第二張正規專輯",x:"YG 預告 2027 年初發行"},
@@ -338,7 +347,7 @@ const MEM=[
  {id:"chiquita",n:"CHIQUITA",b:"2009-02-17",k:"泰國",c:"#d4568a"}
 ];
 
-const APP_VERSION="v17",APP_DATE="2026.12.25"; // bump together with VERSION in sw.js
+const APP_VERSION="v18",APP_DATE="2026.12.28"; // bump together with VERSION in sw.js
 const KEY="bm-tracker-v1";
 let PH={},CV={},TH={stub:"CHOOM 2026—27",glyph:"춤",glyph_font:"serif",art:"",glyph_color:"",band:"",circle:""};
 const okc=c=>/^#[0-9a-fA-F]{3,8}$/.test(c||"")?c:"";
