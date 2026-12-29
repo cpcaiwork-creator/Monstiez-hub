@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-29T05:39:46+00:00",
+ "updated": "2026-12-29T08:52:02+00:00",
  "status": {
   "youtube": {
    "ok": true,
-   "at": "2026-12-29T05:39:46+00:00",
+   "at": "2026-12-29T08:52:02+00:00",
    "count": 15
   },
   "yg": {
    "ok": true,
-   "at": "2026-12-29T05:39:46+00:00",
+   "at": "2026-12-29T08:52:02+00:00",
    "count": 10
   },
   "check": {
    "ok": true,
-   "at": "2026-12-29T03:51:35+00:00",
-   "count": 0
+   "at": "2026-12-29T08:51:20+00:00",
+   "count": 2
   }
  },
  "items": [
@@ -25,6 +25,22 @@
    "date": "2026-12-29",
    "url": "https://t.me/BABYMONSTER/9769",
    "summary": "RUKA 以無尾熊表情符號更新貼文（粉絲頻道轉載）。"
+  },
+  {
+   "id": "news-20261229-oppo-rora-chiquita",
+   "source": "news",
+   "title": "OPPO 公開 RORA、CHIQUITA 的 Reno17 宣傳內容",
+   "date": "2026-12-29",
+   "url": "https://t.me/BABYMONSTER/9774",
+   "summary": "完整影片預告 12/30 公開（粉絲頻道轉載 OPPO 的 Instagram）。"
+  },
+  {
+   "id": "news-20261229-spotify-3b",
+   "source": "news",
+   "title": "Spotify 累計播放約 30 億次，YG 團體中排第 3",
+   "date": "2026-12-29",
+   "url": "https://t.me/BABYMONSTER/9776",
+   "summary": "排在 BLACKPINK 與 BIGBANG 之後（粉絲頻道整理的數據）。"
   },
   {
    "id": "ygjp-2960",
@@ -481,22 +497,6 @@
    "date": "2026-12-10T09:30:39+00:00",
    "url": "https://www.youtube.com/watch?v=hxn6J9-QOf4",
    "image": "https://i.ytimg.com/vi/hxn6J9-QOf4/hqdefault.jpg"
-  },
-  {
-   "id": "ygjp-2918",
-   "source": "yg",
-   "title": "THANKS MONSTIEZ POP-UP STOREにて、エポスカード会員さま向け会場限定特典をプレゼント！",
-   "date": "2026-12-10T08:00:00+00:00",
-   "url": "https://yg-babymonster-official.jp/news/pop-up-store/2918/",
-   "summary": "YG 日本官網"
-  },
-  {
-   "id": "yt-D1AoFKNi_lY",
-   "source": "youtube",
-   "title": "RORA LOG in Shanghai 🐼✈️",
-   "date": "2026-12-08T09:00:02+00:00",
-   "url": "https://www.youtube.com/watch?v=D1AoFKNi_lY",
-   "image": "https://i.ytimg.com/vi/D1AoFKNi_lY/hqdefault.jpg"
   }
  ]
 }
