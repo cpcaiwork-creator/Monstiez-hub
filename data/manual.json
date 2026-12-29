@@ -2,10 +2,26 @@
  "note": "Add Weverse, Instagram or news items here. Each needs id, source (weverse, instagram, yg or news), title, date (YYYY-MM-DD) and an https url.",
  "checked": {
   "ok": true,
-  "at": "2026-12-29T03:51:35+00:00",
-  "count": 0
+  "at": "2026-12-29T08:51:20+00:00",
+  "count": 2
  },
  "items": [
+  {
+   "id": "news-20261229-oppo-rora-chiquita",
+   "source": "news",
+   "title": "OPPO 公開 RORA、CHIQUITA 的 Reno17 宣傳內容",
+   "date": "2026-12-29",
+   "url": "https://t.me/BABYMONSTER/9774",
+   "summary": "完整影片預告 12/30 公開（粉絲頻道轉載 OPPO 的 Instagram）。"
+  },
+  {
+   "id": "news-20261229-spotify-3b",
+   "source": "news",
+   "title": "Spotify 累計播放約 30 億次，YG 團體中排第 3",
+   "date": "2026-12-29",
+   "url": "https://t.me/BABYMONSTER/9776",
+   "summary": "排在 BLACKPINK 與 BIGBANG 之後（粉絲頻道整理的數據）。"
+  },
   {
    "id": "wv-20261229-ruka-ruala",
    "source": "weverse",
