@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-29T09:40:04+00:00",
+ "updated": "2026-12-29T20:51:35+00:00",
  "status": {
   "youtube": {
    "ok": true,
-   "at": "2026-12-29T09:40:04+00:00",
+   "at": "2026-12-29T20:51:35+00:00",
    "count": 15
   },
   "yg": {
    "ok": true,
-   "at": "2026-12-29T09:40:04+00:00",
+   "at": "2026-12-29T20:51:35+00:00",
    "count": 10
   },
   "check": {
    "ok": true,
-   "at": "2026-12-29T08:51:20+00:00",
+   "at": "2026-12-29T20:51:21+00:00",
    "count": 2
   }
  },
@@ -41,6 +41,14 @@
    "date": "2026-12-29",
    "url": "https://t.me/BABYMONSTER/9776",
    "summary": "排在 BLACKPINK 與 BIGBANG 之後（粉絲頻道整理的數據）。"
+  },
+  {
+   "id": "news-20261229-billboard-france",
+   "source": "news",
+   "title": "法國 Billboard：法國串流最多 K-pop 團體第 9 名",
+   "date": "2026-12-29",
+   "url": "https://t.me/BABYMONSTER/9784",
+   "summary": "粉絲頻道轉載，貼文未說明統計期間。"
   },
   {
    "id": "ygjp-2960",
@@ -105,6 +113,14 @@
    "date": "2026-12-28",
    "url": "https://t.me/BABYMONSTER/9713",
    "summary": "粉絲頻道分成五篇轉載她當晚的更新內容。"
+  },
+  {
+   "id": "news-20261228-tccandler",
+   "source": "news",
+   "title": "PHARITA 獲選 TC Candler 2026 百大最美臉孔第 5 名",
+   "date": "2026-12-28",
+   "url": "https://www.koreaboo.com/news/female-idols-made-tc-candlers-100-beautiful-faces-2026/",
+   "summary": "ASA 也進榜，排名第 58。"
   },
   {
    "id": "ygjp-2957",
@@ -481,22 +497,6 @@
    "date": "2026-12-11",
    "url": "https://www.allkpop.com/article/2026/12/babymonster-pass-10-million-views-with-2026-mama-stage-most-viewed-for-second-straight-year",
    "summary": "連續第二年成為 MAMA 觀看次數最高的舞台。"
-  },
-  {
-   "id": "news-20261211-mexico-sale",
-   "source": "news",
-   "title": "墨西哥城場 12/11 開放一般售票",
-   "date": "2026-12-11",
-   "url": "https://www.infobae.com/mexico/2026/12/09/babymonster-en-mexico-precios-y-paquetes-vip-para-el-concierto-de-k-pop-en-el-palacio-de-los-deportes/",
-   "summary": "2027/3/11 Palacio de los Deportes，Ticketmaster 開賣，票價 1,141–5,258 披索。"
-  },
-  {
-   "id": "yt-hxn6J9-QOf4",
-   "source": "youtube",
-   "title": "🐈‍⬛🦥🐰🐶 : 흥 💢",
-   "date": "2026-12-10T09:30:39+00:00",
-   "url": "https://www.youtube.com/watch?v=hxn6J9-QOf4",
-   "image": "https://i.ytimg.com/vi/hxn6J9-QOf4/hqdefault.jpg"
   }
  ]
 }
