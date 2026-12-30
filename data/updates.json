@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-30T09:38:03+00:00",
+ "updated": "2026-12-30T20:51:47+00:00",
  "status": {
   "youtube": {
    "ok": true,
-   "at": "2026-12-30T09:38:03+00:00",
+   "at": "2026-12-30T20:51:47+00:00",
    "count": 15
   },
   "yg": {
    "ok": true,
-   "at": "2026-12-30T09:38:03+00:00",
+   "at": "2026-12-30T20:51:47+00:00",
    "count": 10
   },
   "check": {
    "ok": true,
-   "at": "2026-12-30T08:51:36+00:00",
+   "at": "2026-12-30T20:51:18+00:00",
    "count": 3
   }
  },
@@ -49,6 +49,30 @@
    "date": "2026-12-30",
    "url": "https://t.me/BABYMONSTER/9786",
    "summary": "OPPO 的 Instagram 更新，之後又釋出更多合作照片（粉絲頻道轉載）。"
+  },
+  {
+   "id": "news-20261230-vivi-behind",
+   "source": "news",
+   "title": "BABYMONSTER × ViVi 拍攝花絮照公開",
+   "date": "2026-12-30",
+   "url": "https://t.me/BABYMONSTER/9811",
+   "summary": "日本雜誌 ViVi 的幕後照片（粉絲頻道轉載）。"
+  },
+  {
+   "id": "wv-20261230-asa-gayo",
+   "source": "weverse",
+   "title": "ASA 在 Weverse 分享歌謠大戰照片",
+   "date": "2026-12-30",
+   "url": "https://t.me/BABYMONSTER/9807",
+   "summary": "貼文寫著「Gayo Daejeon 2026 🤍」（粉絲頻道轉載）。"
+  },
+  {
+   "id": "news-20261230-sbs-gayo-photos",
+   "source": "news",
+   "title": "SBS 公開 BABYMONSTER 歌謠大戰照片",
+   "date": "2026-12-30",
+   "url": "https://t.me/BABYMONSTER/9799",
+   "summary": "SBS 在 X（Twitter）更新 30 週年歌謠大戰內容（粉絲頻道轉載）。"
   },
   {
    "id": "wv-20261229-ruka-ruala",
@@ -473,30 +497,6 @@
    "date": "2026-12-15",
    "url": "https://www.tenasia.co.kr/article/2026121500864",
    "summary": "首場巴西演出 3/18 一週內售罄，加場 12/15 當地時間上午 10 點開賣。"
-  },
-  {
-   "id": "yt-84lEPUZFEfA",
-   "source": "youtube",
-   "title": "BABYMONSTER - 2026 MAMA AWARDS BEHIND",
-   "date": "2026-12-14T09:00:13+00:00",
-   "url": "https://www.youtube.com/watch?v=84lEPUZFEfA",
-   "image": "https://i.ytimg.com/vi/84lEPUZFEfA/hqdefault.jpg"
-  },
-  {
-   "id": "news-20261214-oceania-return",
-   "source": "news",
-   "title": "結束澳紐巡演，12/14 返回韓國",
-   "date": "2026-12-14",
-   "url": "https://www.starnewskorea.com/music/2026/12/14/2026121420040479666",
-   "summary": "奧克蘭、墨爾本、雪梨三場結束後，成員於 12/14 下午經仁川機場返韓。"
-  },
-  {
-   "id": "yt-nlq1JeyKZ0w",
-   "source": "youtube",
-   "title": "All set for the stage ✌️*˚",
-   "date": "2026-12-13T04:00:18+00:00",
-   "url": "https://www.youtube.com/watch?v=nlq1JeyKZ0w",
-   "image": "https://i.ytimg.com/vi/nlq1JeyKZ0w/hqdefault.jpg"
   }
  ]
 }
