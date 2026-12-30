@@ -3,17 +3,9 @@
  "checked": {
   "ok": true,
   "at": "2026-12-30T08:51:36+00:00",
-  "count": 4
+  "count": 3
  },
  "items": [
-  {
-   "id": "ig-20261230-ahyeon-fallen",
-   "source": "instagram",
-   "title": "AHYEON 短影片：I’ve fallen in love with you",
-   "date": "2026-12-30",
-   "url": "https://t.me/BABYMONSTER/9785",
-   "summary": "影片同步發布於 Instagram、YouTube 與 TikTok（粉絲頻道轉載）。"
-  },
   {
    "id": "news-20261230-gayo-fancam",
    "source": "news",
@@ -325,6 +317,14 @@
    "date": "2026-12-11",
    "url": "https://www.allkpop.com/article/2026/12/babymonster-pass-10-million-views-with-2026-mama-stage-most-viewed-for-second-straight-year",
    "summary": "連續第二年成為 MAMA 觀看次數最高的舞台。"
+  },
+  {
+   "id": "news-20261203-tour2027",
+   "source": "news",
+   "title": "CHOOM 巡演加開拉丁美洲、歐洲與安可場",
+   "date": "2026-12-03",
+   "url": "https://www.koreajoongangdaily.com/entertainment/babymonster-to-embark-on-first-european-latin-american-tour/13004256",
+   "summary": "2027 年 3–4 月首度前往拉美與歐洲，5/7–9 首爾 KSPO Dome 終場。"
   }
  ]
 }
