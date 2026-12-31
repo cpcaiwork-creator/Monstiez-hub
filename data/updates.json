@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-31T08:51:40+00:00",
+ "updated": "2026-12-31T11:44:08+00:00",
  "status": {
   "youtube": {
    "ok": true,
-   "at": "2026-12-31T08:51:40+00:00",
+   "at": "2026-12-31T11:44:08+00:00",
    "count": 15
   },
   "yg": {
    "ok": true,
-   "at": "2026-12-31T08:51:40+00:00",
+   "at": "2026-12-31T11:44:08+00:00",
    "count": 10
   },
   "check": {
@@ -18,6 +18,14 @@
   }
  },
  "items": [
+  {
+   "id": "yt-aPlbTx6AVmA",
+   "source": "youtube",
+   "title": "BABYMONSTER - MISSION: GIFTS FOR MONSTIEZ 🎁",
+   "date": "2026-12-31T09:00:21+00:00",
+   "url": "https://www.youtube.com/watch?v=aPlbTx6AVmA",
+   "image": "https://i.ytimg.com/vi/aPlbTx6AVmA/hqdefault.jpg"
+  },
   {
    "id": "yt-E8R5EekTZv0",
    "source": "youtube",
@@ -489,14 +497,6 @@
    "date": "2026-12-17",
    "url": "https://www.newspim.com/news/view/20261217000306",
    "summary": "YG 表示加場開賣即售罄，聖保羅兩場、布魯塞爾、阿姆斯特丹皆已完售。"
-  },
-  {
-   "id": "yt-h8WcREdQdrc",
-   "source": "youtube",
-   "title": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] SPOT VIDEO #2",
-   "date": "2026-12-16T13:00:02+00:00",
-   "url": "https://www.youtube.com/watch?v=h8WcREdQdrc",
-   "image": "https://i.ytimg.com/vi/h8WcREdQdrc/hqdefault.jpg"
   }
  ]
 }
