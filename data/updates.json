@@ -1,23 +1,31 @@
 {
- "updated": "2026-12-31T01:25:00+00:00",
+ "updated": "2026-12-31T03:51:33+00:00",
  "status": {
   "youtube": {
    "ok": true,
-   "at": "2026-12-31T01:25:00+00:00",
+   "at": "2026-12-31T03:51:33+00:00",
    "count": 15
   },
   "yg": {
    "ok": true,
-   "at": "2026-12-31T01:25:00+00:00",
+   "at": "2026-12-31T03:51:33+00:00",
    "count": 10
   },
   "check": {
    "ok": true,
-   "at": "2026-12-30T20:51:18+00:00",
-   "count": 3
+   "at": "2026-12-31T03:51:19+00:00",
+   "count": 2
   }
  },
  "items": [
+  {
+   "id": "news-20261231-gayo-5m",
+   "source": "news",
+   "title": "歌謠大戰舞台影片 5 天破 500 萬觀看，44 組中居冠",
+   "date": "2026-12-31",
+   "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027836",
+   "summary": "連續三年拿下 SBS 歌謠大戰單支舞台影片觀看數第一。"
+  },
   {
    "id": "yt-lIVtMvhmt8A",
    "source": "youtube",
@@ -73,6 +81,14 @@
    "date": "2026-12-30",
    "url": "https://t.me/BABYMONSTER/9799",
    "summary": "SBS 在 X（Twitter）更新 30 週年歌謠大戰內容（粉絲頻道轉載）。"
+  },
+  {
+   "id": "news-20261230-yg-2027-album",
+   "source": "news",
+   "title": "YG：BABYMONSTER 新專輯正順利準備中",
+   "date": "2026-12-30",
+   "url": "https://www.soompi.com/article/1901436wpp/yg-announces-plans-to-debut-new-boy-group-and-girl-group-in-2027",
+   "summary": "YG 於 12/30 公布 2027 年新人團計畫時提到，尚未公布發行日期。"
   },
   {
    "id": "wv-20261229-ruka-ruala",
@@ -481,22 +497,6 @@
    "date": "2026-12-15T06:00:02+00:00",
    "url": "https://www.youtube.com/watch?v=nfGnbrOa_24",
    "image": "https://i.ytimg.com/vi/nfGnbrOa_24/hqdefault.jpg"
-  },
-  {
-   "id": "ygjp-2938",
-   "source": "yg",
-   "title": "MTVにてBABYMONSTERのMV特集「今年の主役！BEST ARTIST COLLECTIONː BABYMONSTER」のリピート放送が決定！",
-   "date": "2026-12-15T03:00:00+00:00",
-   "url": "https://yg-babymonster-official.jp/news/media/2938/",
-   "summary": "YG 日本官網"
-  },
-  {
-   "id": "news-20261215-saopaulo-added",
-   "source": "news",
-   "title": "聖保羅場完售，加開 2027/3/19 第二場",
-   "date": "2026-12-15",
-   "url": "https://www.tenasia.co.kr/article/2026121500864",
-   "summary": "首場巴西演出 3/18 一週內售罄，加場 12/15 當地時間上午 10 點開賣。"
   }
  ]
 }
