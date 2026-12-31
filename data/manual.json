@@ -2,10 +2,26 @@
  "note": "Add Weverse, Instagram or news items here. Each needs id, source (weverse, instagram, yg or news), title, date (YYYY-MM-DD) and an https url.",
  "checked": {
   "ok": true,
-  "at": "2026-12-30T20:51:18+00:00",
-  "count": 3
+  "at": "2026-12-31T03:51:19+00:00",
+  "count": 2
  },
  "items": [
+  {
+   "id": "news-20261231-gayo-5m",
+   "source": "news",
+   "title": "歌謠大戰舞台影片 5 天破 500 萬觀看，44 組中居冠",
+   "date": "2026-12-31",
+   "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027836",
+   "summary": "連續三年拿下 SBS 歌謠大戰單支舞台影片觀看數第一。"
+  },
+  {
+   "id": "news-20261230-yg-2027-album",
+   "source": "news",
+   "title": "YG：BABYMONSTER 新專輯正順利準備中",
+   "date": "2026-12-30",
+   "url": "https://www.soompi.com/article/1901436wpp/yg-announces-plans-to-debut-new-boy-group-and-girl-group-in-2027",
+   "summary": "YG 於 12/30 公布 2027 年新人團計畫時提到，尚未公布發行日期。"
+  },
   {
    "id": "news-20261230-vivi-behind",
    "source": "news",
@@ -309,22 +325,6 @@
    "date": "2026-12-16",
    "url": "https://www.tenasia.co.kr/article/2026121637914",
    "summary": "澳紐巡演圓滿落幕，接下來是歌謠大戰、1/8–10 香港場與 4 月 Coachella。"
-  },
-  {
-   "id": "news-20261215-saopaulo-added",
-   "source": "news",
-   "title": "聖保羅場完售，加開 2027/3/19 第二場",
-   "date": "2026-12-15",
-   "url": "https://www.tenasia.co.kr/article/2026121500864",
-   "summary": "首場巴西演出 3/18 一週內售罄，加場 12/15 當地時間上午 10 點開賣。"
-  },
-  {
-   "id": "news-20261214-oceania-return",
-   "source": "news",
-   "title": "結束澳紐巡演，12/14 返回韓國",
-   "date": "2026-12-14",
-   "url": "https://www.starnewskorea.com/music/2026/12/14/2026121420040479666",
-   "summary": "奧克蘭、墨爾本、雪梨三場結束後，成員於 12/14 下午經仁川機場返韓。"
   }
  ]
 }
