@@ -2,10 +2,42 @@
  "note": "Add Weverse, Instagram or news items here. Each needs id, source (weverse, instagram, yg or news), title, date (YYYY-MM-DD) and an https url.",
  "checked": {
   "ok": true,
-  "at": "2026-12-31T08:51:26+00:00",
-  "count": 2
+  "at": "2026-12-31T20:51:08+00:00",
+  "count": 4
  },
  "items": [
+  {
+   "id": "wv-20270101-chiquita",
+   "source": "weverse",
+   "title": "CHIQUITA 在 Weverse 更新多張照片",
+   "date": "2027-01-01",
+   "url": "https://t.me/BABYMONSTER/9843",
+   "summary": "元旦凌晨分兩次發布（粉絲頻道轉載）。"
+  },
+  {
+   "id": "wv-20270101-asa-newyear",
+   "source": "weverse",
+   "title": "ASA 在 Weverse 祝 MONSTIEZ 新年快樂",
+   "date": "2027-01-01",
+   "url": "https://t.me/BABYMONSTER/9839",
+   "summary": "她寫下「Monstiez, Happy New Year!」並附上照片（粉絲頻道轉載）。"
+  },
+  {
+   "id": "wv-20261231-ruka-thankyou",
+   "source": "weverse",
+   "title": "RUKA 在 Weverse 發文：Thank you !! 2026 !!",
+   "date": "2026-12-31",
+   "url": "https://t.me/BABYMONSTER/9826",
+   "summary": "跨年夜分兩篇分享大量照片（粉絲頻道轉載）。"
+  },
+  {
+   "id": "news-20261231-japan-thanks",
+   "source": "news",
+   "title": "日本官方 X 發布影片，感謝粉絲 2026 年的支持",
+   "date": "2026-12-31",
+   "url": "https://t.me/BABYMONSTER/9824",
+   "summary": "約 1 分鐘的影片，也期待 2027 年再相見（粉絲頻道轉載）。"
+  },
   {
    "id": "ig-20261231-ruka-hands",
    "source": "instagram",
@@ -293,38 +325,6 @@
    "date": "2026-12-22",
    "url": "https://www.ibtimes.sg/which-k-pop-artist-ruled-youtube-2026-blackpinks-lisa-bts-illit-babymonster-lead-97883",
    "summary": "截至 12/19，CHOOM 約 2.2 億次排第 5，SUGAR HONEY ICE TEA 約 1.6 億次排第 10。"
-  },
-  {
-   "id": "news-20261222-yg-newmusic",
-   "source": "news",
-   "title": "YG：梁鉉錫正親自製作 BABYMONSTER 新歌",
-   "date": "2026-12-22",
-   "url": "https://www.allkpop.com/article/2026/12/ygs-yang-hyun-suk-skips-year-end-announcement-to-focus-on-two-new-rookie-groups",
-   "summary": "今年不拍年末公告影片，專心在錄音室製作新歌並準備新人團，尚未公布發行日期。"
-  },
-  {
-   "id": "news-20261221-oppo-taipei-popup",
-   "source": "news",
-   "title": "OPPO × BABYMONSTER 台北快閃店 12/29 登場",
-   "date": "2026-12-21",
-   "url": "https://news.para-daily.com/2026/12/21/oppo-reno17-babymonster-collab/",
-   "summary": "至 2027/1/4，中山區 PPP 時尚藝文空間，設有 BABYMONSTER 主題拍照區。"
-  },
-  {
-   "id": "news-20261218-baemoniez",
-   "source": "news",
-   "title": "官方角色「베모니즈」正式推出",
-   "date": "2026-12-18",
-   "url": "https://www.etnews.com/20261219000011",
-   "summary": "由成員親手畫的角色，名字結合「베몬」與「MONSTIEZ」，之後會推出更多內容與周邊。"
-  },
-  {
-   "id": "news-20261217-saopaulo2-soldout",
-   "source": "news",
-   "title": "聖保羅加開第二場（3/19）也全數完售",
-   "date": "2026-12-17",
-   "url": "https://www.newspim.com/news/view/20261217000306",
-   "summary": "YG 表示加場開賣即售罄，聖保羅兩場、布魯塞爾、阿姆斯特丹皆已完售。"
   }
  ]
 }
