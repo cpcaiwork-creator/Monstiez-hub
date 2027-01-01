@@ -1,20 +1,20 @@
 {
- "updated": "2027-01-01T11:57:14+00:00",
+ "updated": "2027-01-01T20:51:46+00:00",
  "status": {
   "youtube": {
    "ok": true,
-   "at": "2027-01-01T11:57:14+00:00",
+   "at": "2027-01-01T20:51:46+00:00",
    "count": 15
   },
   "yg": {
    "ok": true,
-   "at": "2027-01-01T11:57:14+00:00",
+   "at": "2027-01-01T20:51:46+00:00",
    "count": 10
   },
   "check": {
    "ok": true,
-   "at": "2027-01-01T08:51:09+00:00",
-   "count": 2
+   "at": "2027-01-01T20:51:36+00:00",
+   "count": 4
   }
  },
  "items": [
@@ -49,6 +49,38 @@
    "date": "2027-01-01",
    "url": "https://t.me/BABYMONSTER/9859",
    "summary": "她寫下「Happy New Year!」（粉絲頻道轉載）。"
+  },
+  {
+   "id": "wv-20270101-pharita-photos",
+   "source": "weverse",
+   "title": "PHARITA 在 Weverse 更新大量照片",
+   "date": "2027-01-01",
+   "url": "https://t.me/BABYMONSTER/9880",
+   "summary": "元旦深夜分兩篇發布（粉絲頻道轉載）。"
+  },
+  {
+   "id": "wv-20270101-ruka-newyear",
+   "source": "weverse",
+   "title": "RUKA 在 Weverse 發文：HAPPY NEW YEAR 2027",
+   "date": "2027-01-01",
+   "url": "https://t.me/BABYMONSTER/9871",
+   "summary": "元旦傍晚向大家祝賀新年（粉絲頻道轉載）。"
+  },
+  {
+   "id": "wv-20270101-pharita-newyear",
+   "source": "weverse",
+   "title": "PHARITA 在 Weverse 寫下新年感言",
+   "date": "2027-01-01",
+   "url": "https://t.me/BABYMONSTER/9868",
+   "summary": "她感謝粉絲、家人與朋友這一年的陪伴，也祝大家新年快樂（粉絲頻道轉載）。"
+  },
+  {
+   "id": "yg-20270101-jp-newyear",
+   "source": "yg",
+   "title": "日本官方粉絲俱樂部新年活動：成員新年書法",
+   "date": "2027-01-01",
+   "url": "https://babymonster-official.jp/s/ygbm/page/2027_newyear",
+   "summary": "在 X 發布自己的新年書法可抽成員書法貼紙，1/11 截止；限定圖示可領到 1/31。"
   },
   {
    "id": "yt-aPlbTx6AVmA",
@@ -465,38 +497,6 @@
    "date": "2026-12-23T09:00:00+00:00",
    "url": "https://yg-babymonster-official.jp/news/live-event/2951/",
    "summary": "YG 日本官網"
-  },
-  {
-   "id": "ygjp-2948",
-   "source": "yg",
-   "title": "『2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] ENCORE IN JAPAN』MONSTIEZ (JP) 会員による先行抽選受付の当落結果発表のお知らせ",
-   "date": "2026-12-23T03:30:00+00:00",
-   "url": "https://yg-babymonster-official.jp/news/live-event/2948/",
-   "summary": "YG 日本官網"
-  },
-  {
-   "id": "yg-20261223-japan-live-bluray",
-   "source": "yg",
-   "title": "CHOOM 日本巡演 LIVE Blu-ray／現場專輯 CD 發行",
-   "date": "2026-12-23",
-   "url": "https://yg-babymonster-official.jp/news/release/2820/",
-   "summary": "收錄 9/23 京瓷巨蛋大阪場，現場音源也同步數位上架。"
-  },
-  {
-   "id": "yg-20261223-jp-christmas",
-   "source": "yg",
-   "title": "日本官方粉絲俱樂部聖誕打卡活動",
-   "date": "2026-12-23",
-   "url": "https://babymonster-official.jp/christmas2026/",
-   "summary": "聖誕特設網站 12/23 14:00 至 12/31 23:59（日本時間）開放。"
-  },
-  {
-   "id": "news-20261222-yg-newmusic",
-   "source": "news",
-   "title": "YG：梁鉉錫正親自製作 BABYMONSTER 新歌",
-   "date": "2026-12-22",
-   "url": "https://www.allkpop.com/article/2026/12/ygs-yang-hyun-suk-skips-year-end-announcement-to-focus-on-two-new-rookie-groups",
-   "summary": "今年不拍年末公告影片，專心在錄音室製作新歌並準備新人團，尚未公布發行日期。"
   }
  ]
 }
