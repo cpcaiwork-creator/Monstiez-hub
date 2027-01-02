@@ -1,23 +1,31 @@
 {
- "updated": "2027-01-02T03:51:27+00:00",
+ "updated": "2027-01-02T08:51:39+00:00",
  "status": {
   "youtube": {
    "ok": true,
-   "at": "2027-01-02T03:51:27+00:00",
+   "at": "2027-01-02T08:51:39+00:00",
    "count": 15
   },
   "yg": {
    "ok": true,
-   "at": "2027-01-02T03:51:27+00:00",
+   "at": "2027-01-02T08:51:39+00:00",
    "count": 10
   },
   "check": {
    "ok": true,
-   "at": "2027-01-02T03:51:19+00:00",
+   "at": "2027-01-02T08:51:29+00:00",
    "count": 2
   }
  },
  "items": [
+  {
+   "id": "yt-lUcon9R72oY",
+   "source": "youtube",
+   "title": "I loved you dangerously ❥･•",
+   "date": "2027-01-02T04:00:01+00:00",
+   "url": "https://www.youtube.com/watch?v=lUcon9R72oY",
+   "image": "https://i.ytimg.com/vi/lUcon9R72oY/hqdefault.jpg"
+  },
   {
    "id": "news-20270102-hk-soldout",
    "source": "news",
@@ -25,6 +33,22 @@
    "date": "2027-01-02",
    "url": "https://www.dotdotnews.com/a/202701/02/AP6b362a1ae4b0769bc1d217b3.html",
    "summary": "香港《點新聞》報導 CHOOM 巡演香港站三場門票售罄，地點為亞洲國際博覽館。"
+  },
+  {
+   "id": "wv-20270102-ahyeon-cold",
+   "source": "weverse",
+   "title": "AHYEON 在 Weverse 提醒大家別感冒",
+   "date": "2027-01-02",
+   "url": "https://t.me/BABYMONSTER/9901",
+   "summary": "她說天氣太冷，好想窩回溫暖的被子裡，也對大家說我愛你們（粉絲頻道轉載）。"
+  },
+  {
+   "id": "ig-20270102-ahyeon-dangerously",
+   "source": "instagram",
+   "title": "AHYEON 短影片：I loved you dangerously",
+   "date": "2027-01-02",
+   "url": "https://t.me/BABYMONSTER/9900",
+   "summary": "約 9 秒的影片，同步發布於 Instagram、YouTube 與 TikTok（粉絲頻道轉載）。"
   },
   {
    "id": "wv-20270101-chiquita",
@@ -473,30 +497,6 @@
    "date": "2026-12-24T09:00:10+00:00",
    "url": "https://www.youtube.com/watch?v=_jj_TrEuVFs",
    "image": "https://i.ytimg.com/vi/_jj_TrEuVFs/hqdefault.jpg"
-  },
-  {
-   "id": "wv-20261224-year-review",
-   "source": "weverse",
-   "title": "Weverse 公開成員「2026 成績單」",
-   "date": "2026-12-24",
-   "url": "https://t.me/BABYMONSTER/9564",
-   "summary": "成員回顧 2026 年的小目標與願望，也邀 MONSTIEZ 寫下自己的成績單（粉絲頻道轉載）。"
-  },
-  {
-   "id": "wv-20261224-xmas-eve",
-   "source": "weverse",
-   "title": "ASA、RORA 在 Weverse 平安夜問候",
-   "date": "2026-12-24",
-   "url": "https://t.me/BABYMONSTER/9560",
-   "summary": "ASA 問 MONSTIEZ 平安夜在做什麼，RORA 也留言問候（粉絲頻道轉載）。"
-  },
-  {
-   "id": "news-20261224-live-album-itunes",
-   "source": "news",
-   "title": "CHOOM 巡演現場專輯登上 iTunes 全球榜第 19",
-   "date": "2026-12-24",
-   "url": "https://t.me/BABYMONSTER/9571",
-   "summary": "現場專輯首度進榜即排名第 19（粉絲頻道整理）。"
   }
  ]
 }
