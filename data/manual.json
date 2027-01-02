@@ -2,10 +2,26 @@
  "note": "Add Weverse, Instagram or news items here. Each needs id, source (weverse, instagram, yg or news), title, date (YYYY-MM-DD) and an https url.",
  "checked": {
   "ok": true,
-  "at": "2027-01-01T20:51:36+00:00",
-  "count": 4
+  "at": "2027-01-02T03:51:19+00:00",
+  "count": 2
  },
  "items": [
+  {
+   "id": "news-20270102-hk-soldout",
+   "source": "news",
+   "title": "香港演唱會 1/8–10 連唱三天，門票已售罄",
+   "date": "2027-01-02",
+   "url": "https://www.dotdotnews.com/a/202701/02/AP6b362a1ae4b0769bc1d217b3.html",
+   "summary": "香港《點新聞》報導 CHOOM 巡演香港站三場門票售罄，地點為亞洲國際博覽館。"
+  },
+  {
+   "id": "news-20270101-rora-adult",
+   "source": "news",
+   "title": "RORA 等 2008 年生偶像 2027 年正式成年",
+   "date": "2027-01-01",
+   "url": "https://www.allkpop.com/article/2027/01/cortis-martin-babymonsters-rora-and-more-2008-born-idols-become-adults-in-2027",
+   "summary": "allkpop 整理今年在韓國成年的偶像，也提到 RORA 今年將隨團巡演並登上 Coachella。"
+  },
   {
    "id": "wv-20270101-pharita-photos",
    "source": "weverse",
@@ -309,22 +325,6 @@
    "date": "2026-12-25",
    "url": "https://t.me/BABYMONSTER/9643",
    "summary": "四位成員分別留言問候，RUKA、ASA 與 RORA 也分享了照片（粉絲頻道轉載）。"
-  },
-  {
-   "id": "news-20261225-gayo-redcarpet",
-   "source": "news",
-   "title": "全白造型亮相 SBS 歌謠大戰 30 週年紅毯",
-   "date": "2026-12-25",
-   "url": "https://www.starnewskorea.com/pop-culture/2026/12/25/2026122515183529736",
-   "summary": "12/25 於高陽 KINTEX 舉行，成員在紅毯上向鏡頭揮手問候。"
-  },
-  {
-   "id": "news-20261225-gayo-live-tw",
-   "source": "news",
-   "title": "SBS 歌謠大戰今日登場，台灣 16:30 直播",
-   "date": "2026-12-25",
-   "url": "https://news.tvbs.com.tw/entertainment/jk-pop/4062390",
-   "summary": "台灣時間 13:30 紅毯、16:30 開演，TVBS 42 台與 CATCHPLAY+ 直播，BABYMONSTER 在今日陣容。"
   }
  ]
 }
